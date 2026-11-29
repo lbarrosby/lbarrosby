@@ -10468,16 +10468,16 @@
 "org": "openbq-org",
 "title": "[BugFix] `openbb-core`: Build combined certificate path from the file name",
 "url": "https://github.com/openbq-org/OpenBB/pull/7818",
-"status": "open",
+"status": "merged",
 "level": "other",
 "project": "",
 "scope": "",
 "opened": "2026-11-06",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
+"merged": "2026-11-28",
+"merged_by": "dlee-bq",
+"thanks_by": "dlee-bq",
+"thanks": "Thanks for your help!",
+"thanks_url": "https://github.com/openbq-org/OpenBB/pull/7818#pullrequestreview-6100454644"
 },
 {
 "repo": "bloomberg/causal-ts",

@@ -11,7 +11,7 @@ I care about boring, predictable infrastructure: everything in code, every chang
 Contributing upstream across the cloud native ecosystem: CNCF projects like Kubernetes, Envoy, Prometheus, Argo, Crossplane, Headlamp and CoreDNS, plus Terraform providers, Helm charts and AI infrastructure tooling (NVIDIA device plugin, Ray, deepwiki-open).
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/cdfb77d446ffc926.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/00124a43c8fe0af7.svg" alt="Upstream PRs"> <img src="badges/02cd0e35cedc0c6f.svg" alt="Merged"> <img src="badges/24dc85b513d6a318.svg" alt="Projects"> <img src="badges/009f701e2c07284f.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/5bdfe0f26df2cc4f.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/cdfb77d446ffc926.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/00124a43c8fe0af7.svg" alt="Upstream PRs"> <img src="badges/cb4323c3d536c320.svg" alt="Merged"> <img src="badges/24dc85b513d6a318.svg" alt="Projects"> <img src="badges/009f701e2c07284f.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/bf1a9e9cd64ef5c3.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -57,7 +57,7 @@ Contributing upstream across the cloud native ecosystem: CNCF projects like Kube
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 528 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 529 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 19 merged in 8 repos</summary>
 
@@ -114,10 +114,11 @@ Contributing upstream across the cloud native ecosystem: CNCF projects like Kube
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 494 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 495 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | [[BugFix] `openbb-core`: Build combined certificate path from the file name](https://github.com/openbq-org/OpenBB/pull/7818) | 2026-11-28 | [@dlee-bq](https://github.com/dlee-bq) | 🙏 [@dlee-bq](https://github.com/openbq-org/OpenBB/pull/7818#pullrequestreview-6100454644): <i>"Thanks for your help!"</i> |
 | [bpg/terraform-provider-proxmox](https://github.com/bpg/terraform-provider-proxmox) | [fix(vm): keep a cloned VM in state when a later create step fails](https://github.com/bpg/terraform-provider-proxmox/pull/3342) | 2026-11-28 | [@bpg-dev](https://github.com/bpg-dev) | 🙏 [@bpg-dev](https://github.com/bpg/terraform-provider-proxmox/pull/3342#pullrequestreview-6099068515): <i>"Thanks a lot for the fix!"</i> |
 | [openlit/openlit](https://github.com/openlit/openlit) | [fix(go-sdk): read chat and embedding prices from assets/pricing.json](https://github.com/openlit/openlit/pull/1924) | 2026-11-28 | [@AmanAgarwal041](https://github.com/AmanAgarwal041) |  |
 | [adriannovegil/awesome-observability](https://github.com/adriannovegil/awesome-observability) | [Add OpenTelemetry eBPF Instrumentation to Tracing](https://github.com/adriannovegil/awesome-observability/pull/214) | 2026-11-28 | [@adriannovegil](https://github.com/adriannovegil) | 🙏 [@adriannovegil](https://github.com/adriannovegil/awesome-observability/pull/214#issuecomment-7238391857): <i>"Thanks for the contribution — merged and included in the list."</i> |
@@ -132,19 +133,18 @@ Contributing upstream across the cloud native ecosystem: CNCF projects like Kube
 | [elastic/terraform-provider-ec](https://github.com/elastic/terraform-provider-ec) | [Send search_lake data_retention for ec_security_project](https://github.com/elastic/terraform-provider-ec/pull/1125) | 2026-11-26 | [@dimuon](https://github.com/dimuon) | 🙏 [@dimuon](https://github.com/elastic/terraform-provider-ec/pull/1125#pullrequestreview-6072046228): <i>"Thanks for addressing this"</i> |
 | [ansible-collections/community.proxmox](https://github.com/ansible-collections/community.proxmox) | [fix(proxmox_user): compare groups regardless of order](https://github.com/ansible-collections/community.proxmox/pull/568) | 2026-11-26 | [@IamLunchbox](https://github.com/IamLunchbox) |  |
 | [ansible-collections/community.proxmox](https://github.com/ansible-collections/community.proxmox) | [fix(proxmox_backup_schedule): handle jobs without a vmid list](https://github.com/ansible-collections/community.proxmox/pull/567) | 2026-11-26 | [@IamLunchbox](https://github.com/IamLunchbox) |  |
-| [ansible-collections/community.proxmox](https://github.com/ansible-collections/community.proxmox) | [fix: treat tasks that end with warnings as successful](https://github.com/ansible-collections/community.proxmox/pull/566) | 2026-11-26 | [@IamLunchbox](https://github.com/IamLunchbox) |  |
 
-[All 494 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 495 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 378 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 377 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 31 in 15 repos
 - Official CNCF Incubating: 7 in 4 repos
 - Official CNCF Sandbox: 13 in 5 repos
 - CNCF ecosystem: 117 in 60 repos
-- Other: 210 in 133 repos
+- Other: 209 in 132 repos
 
 <!--END_SECTION:activity-->
 
