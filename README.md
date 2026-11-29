@@ -77,7 +77,7 @@ I also write practice exams built from the official exam guides, with an explana
 
 </details>
 
-[All 150 practice exams, including the Portuguese editions →](https://www.udemy.com/user/lucas-barros-194/)
+[All 150 practice exams, including the Portuguese editions](https://www.udemy.com/user/lucas-barros-194/)
 
 
 <!--START_SECTION:activity-->
