@@ -10,7 +10,75 @@ I care about boring, predictable infrastructure: everything in code, every chang
 
 Contributing upstream across the cloud native ecosystem: CNCF projects like Kubernetes, Envoy, Prometheus, Argo, Crossplane, Headlamp and CoreDNS, plus Terraform providers, Helm charts and AI infrastructure tooling (NVIDIA device plugin, Ray, deepwiki-open).
 
-I also write practice exams for the CNCF certifications (KCNA, CKA, CKAD, CKS and PCA) and other cloud exams, built from the official curricula: [Udemy](https://www.udemy.com/user/lucas-barros-194/).
+**Practice exams**
+
+I also write practice exams built from the official exam guides, with an explanation for every option. 150 on Udemy, in English and Brazilian Portuguese. A selection:
+
+<details><summary><b>Kubernetes and CNCF</b> · 7</summary>
+
+- [CKA Kubernetes Administrator](https://www.udemy.com/course/cka-practice-exams-2026-kubernetes-administrator-mock-tests/)
+- [CKAD Kubernetes Application Developer](https://www.udemy.com/course/ckad-practice-exams-2026-kubernetes-application-developer/)
+- [CKS Kubernetes Security Specialist](https://www.udemy.com/course/cks-practice-exams-2026-kubernetes-security-specialist/)
+- [KCNA Kubernetes and Cloud Native Associate](https://www.udemy.com/course/kcna-practice-exams-2026-kubernetes-cloud-native-associate/)
+- [KCSA Kubernetes and Cloud Native Security Associate](https://www.udemy.com/course/kcsa-practice-exams-2026-kubernetes-security-associate/)
+- [PCA Prometheus Certified Associate](https://www.udemy.com/course/pca-practice-exams-2026-prometheus-certified-associate/)
+- [CGOA Certified GitOps Associate](https://www.udemy.com/course/cgoa-practice-exams-2026-certified-gitops-associate/)
+
+</details>
+<details><summary><b>HashiCorp</b> · 2</summary>
+
+- [Terraform Associate (004)](https://www.udemy.com/course/terraform-associate-004-practice-exams-2026/)
+- [Vault Associate (003)](https://www.udemy.com/course/hashicorp-vault-associate-003-practice-exams-2026/)
+
+</details>
+<details><summary><b>AWS</b> · 11</summary>
+
+- [Cloud Practitioner CLF-C02](https://www.udemy.com/course/aws-certified-cloud-practitioner-clf-c02-practice-exams-q/)
+- [Solutions Architect Associate SAA-C03](https://www.udemy.com/course/aws-solutions-architect-associate-saa-c03-practice-exams-kw/)
+- [Developer Associate DVA-C02](https://www.udemy.com/course/aws-developer-associate-dva-c02-practice-exams-2026-e/)
+- [CloudOps Engineer Associate SOA-C03](https://www.udemy.com/course/aws-cloudops-engineer-associate-soa-c03-practice-exams-2026-n/)
+- [Data Engineer Associate DEA-C01](https://www.udemy.com/course/aws-data-engineer-associate-dea-c01-practice-exams-2026-s/)
+- [Machine Learning Engineer Associate MLA-C02](https://www.udemy.com/course/aws-machine-learning-engineer-mla-c02-practice-exams-2026/)
+- [AI Practitioner AIF-C01](https://www.udemy.com/course/aws-certified-ai-practitioner-aif-c01-practice-exams-u/)
+- [Generative AI Developer AIP-C01](https://www.udemy.com/course/aws-generative-ai-developer-aip-c01-practice-exams-2026/)
+- [Solutions Architect Professional SAP-C03](https://www.udemy.com/course/aws-solutions-architect-pro-sap-c03-practice-exams-2026/)
+- [DevOps Engineer Professional DOP-C02](https://www.udemy.com/course/aws-devops-engineer-professional-dop-c02-practice-exams-2026/)
+- [Security Specialty SCS-C03](https://www.udemy.com/course/aws-security-specialty-scs-c03-practice-exams-2026-j/)
+
+</details>
+<details><summary><b>Microsoft Azure</b> · 7</summary>
+
+- [AZ-900 Azure Fundamentals](https://www.udemy.com/course/az-900-microsoft-azure-fundamentals-practice-exams-2026-o/)
+- [AZ-104 Azure Administrator](https://www.udemy.com/course/az-104-microsoft-azure-administrator-practice-exams-2026-e/)
+- [AZ-305 Azure Solutions Architect Expert](https://www.udemy.com/course/az-305-azure-solutions-architect-expert-practice-exams-p/)
+- [AZ-400 Azure DevOps Engineer Expert](https://www.udemy.com/course/az-400-azure-devops-engineer-expert-practice-exams-2026/)
+- [AI-901 Azure AI Fundamentals](https://www.udemy.com/course/ai-901-microsoft-azure-ai-fundamentals-practice-exams-2026/)
+- [AI-103 Azure AI Apps and Agents](https://www.udemy.com/course/ai-103-azure-ai-apps-and-agents-practice-exams-2026-n/)
+- [DP-900 Azure Data Fundamentals](https://www.udemy.com/course/dp-900-azure-data-fundamentals-practice-exams-2026/)
+
+</details>
+<details><summary><b>Google Cloud</b> · 5</summary>
+
+- [Cloud Digital Leader](https://www.udemy.com/course/google-cloud-digital-leader-practice-exams-2026-s/)
+- [Associate Cloud Engineer](https://www.udemy.com/course/google-cloud-associate-cloud-engineer-practice-exams-2026-w/)
+- [Professional Cloud Architect](https://www.udemy.com/course/google-professional-cloud-architect-pca-practice-exams-2026-x/)
+- [Professional Cloud DevOps Engineer](https://www.udemy.com/course/google-cloud-devops-engineer-practice-exams-2026/)
+- [Generative AI Leader](https://www.udemy.com/course/google-generative-ai-leader-practice-exams-2026-g/)
+
+</details>
+<details><summary><b>Security</b> · 6</summary>
+
+- [CompTIA Security+ SY0-801](https://www.udemy.com/course/comptia-security-sy0-801-practice-exams-2026/)
+- [CompTIA CySA+ CS0-004](https://www.udemy.com/course/comptia-cysa-cs0-004-practice-exams-2026/)
+- [CompTIA PenTest+ PT0-003](https://www.udemy.com/course/comptia-pentest-pt0-003-practice-exams-2026-j/)
+- [ISC2 Certified in Cybersecurity (CC)](https://www.udemy.com/course/isc2-certified-in-cybersecurity-cc-practice-exams-2026-u/)
+- [ISC2 CISSP](https://www.udemy.com/course/cissp-practice-exams-2026-200-questions-isc2-outline/)
+- [EC-Council CEH v13 (312-50)](https://www.udemy.com/course/ceh-v13-312-50-practice-exams-2026-certified-ethical-hacker/)
+
+</details>
+
+[All 150 practice exams, including the Portuguese editions →](https://www.udemy.com/user/lucas-barros-194/)
+
 
 <!--START_SECTION:activity-->
 <a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/cdfb77d446ffc926.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/9a9107bd61fa6e68.svg" alt="Upstream PRs"> <img src="badges/cb4323c3d536c320.svg" alt="Merged"> <img src="badges/24dc85b513d6a318.svg" alt="Projects"> <img src="badges/009f701e2c07284f.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/bf1a9e9cd64ef5c3.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
