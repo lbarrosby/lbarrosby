@@ -12,7 +12,7 @@ Contributing upstream across the cloud native ecosystem: CNCF projects like Kube
 
 **Practice exams**
 
-I also write practice exams built from the official exam guides, with an explanation for every option. 150 on Udemy, in English and Brazilian Portuguese. A selection:
+I also write practice exams built from the official exam guides, with an explanation for every option. 254 on Udemy, in English and Brazilian Portuguese. A selection:
 
 <details><summary><b>Kubernetes and CNCF</b> · 7</summary>
 
@@ -76,6 +76,128 @@ I also write practice exams built from the official exam guides, with an explana
 - [EC-Council CEH v13 (312-50)](https://www.udemy.com/course/ceh-v13-312-50-practice-exams-2026-certified-ethical-hacker/)
 
 </details>
+
+<details><summary><b>Concursos públicos (Brazil civil-service exams)</b> · 104</summary>
+
+- [ACS e ACE](https://www.udemy.com/course/simulado-agente-comunitario-de-saude-endemias-acs-ace/)
+- [Administração Geral e Pública Cebraspe](https://www.udemy.com/course/simulado-administracao-geral-publica-cebraspe/)
+- [Aeronáutica EAGS e CFOE](https://www.udemy.com/course/simulado-aeronautica-eags-cfoe/)
+- [AFA](https://www.udemy.com/course/simulado-afa-academia-da-forca-aerea/)
+- [AFO Cebraspe](https://www.udemy.com/course/simulado-afo-concursos-cebraspe/)
+- [Analista de TI Cebraspe e FGV](https://www.udemy.com/course/simulado-analista-de-ti-concursos-cebraspe-fgv/)
+- [Arquivologia Cebraspe](https://www.udemy.com/course/simulado-arquivologia-concursos-cebraspe/)
+- [Auditoria FGV e FCC](https://www.udemy.com/course/simulado-auditoria-concursos-fgv-fcc/)
+- [Banco do Brasil](https://www.udemy.com/course/simulado-banco-do-brasil-escriturario/)
+- [Banrisul, BNB e BASA](https://www.udemy.com/course/simulado-banrisul-bnb-basa-bancarios-cesgranrio/)
+- [Bombeiro Militar Soldado](https://www.udemy.com/course/simulado-bombeiro-militar-soldado-cbm/)
+- [Caixa Engenheiro Civil e Arquiteto](https://www.udemy.com/course/simulado-caixa-engenheiro-civil-arquiteto/)
+- [Caixa Técnico Bancário](https://www.udemy.com/course/simulado-caixa-tecnico-bancario/)
+- [Cambridge A2 Key](https://www.udemy.com/course/simulado-cambridge-a2-key-ingles-a2/)
+- [Cambridge B1 Preliminary](https://www.udemy.com/course/simulado-cambridge-b1-preliminary-ingles-b1/)
+- [Cambridge B2 First](https://www.udemy.com/course/simulado-cambridge-b2-first-ingles-b2/)
+- [CNU (Concurso Nacional Unificado)](https://www.udemy.com/course/simulado-cnu-concurso-nacional-unificado/)
+- [Contabilidade Geral](https://www.udemy.com/course/simulado-contabilidade-geral-concursos/)
+- [Correios Agente](https://www.udemy.com/course/simulado-correios-agente-de-correios-carteiro/)
+- [DELE A1 Espanhol](https://www.udemy.com/course/simulado-dele-a1-espanhol/)
+- [DELE A2 Espanhol](https://www.udemy.com/course/simulado-dele-a2-espanhol/)
+- [DELE B1 Espanhol](https://www.udemy.com/course/simulado-dele-b1-espanhol-siele/)
+- [DELE B2 Espanhol](https://www.udemy.com/course/simulado-dele-b2-espanhol-siele/)
+- [Detran Agente de Trânsito](https://www.udemy.com/course/simulado-detran-agente-de-transito-ctb/)
+- [Direito Administrativo Cebraspe](https://www.udemy.com/course/simulado-direito-administrativo-cebraspe/)
+- [Direito Administrativo FGV](https://www.udemy.com/course/simulado-direito-administrativo-concursos-fgv/)
+- [Direito Ambiental Cebraspe](https://www.udemy.com/course/simulado-direito-ambiental-cebraspe/)
+- [Direito Civil e Processo Civil FGV](https://www.udemy.com/course/simulado-direito-civil-processo-civil-fgv/)
+- [Direito Constitucional Cebraspe](https://www.udemy.com/course/simulado-direito-constitucional-cebraspe/)
+- [Direito Constitucional FGV](https://www.udemy.com/course/simulado-direito-constitucional-concursos-fgv/)
+- [Direito do Consumidor FGV](https://www.udemy.com/course/simulado-direito-do-consumidor-concursos-fgv/)
+- [Direito e Processo do Trabalho](https://www.udemy.com/course/simulado-direito-processo-do-trabalho-fcc/)
+- [Direito Eleitoral FCC](https://www.udemy.com/course/simulado-direito-eleitoral-concursos-fcc/)
+- [Direito Empresarial FGV](https://www.udemy.com/course/simulado-direito-empresarial-concursos-fgv/)
+- [Direito Financeiro FGV](https://www.udemy.com/course/simulado-direito-financeiro-concursos-fgv/)
+- [Direito Penal e Processo Penal](https://www.udemy.com/course/simulado-direito-penal-processo-penal-concursos/)
+- [Direito Previdenciário Cebraspe](https://www.udemy.com/course/simulado-direito-previdenciario-cebraspe/)
+- [Direito Tributário FGV](https://www.udemy.com/course/simulado-direito-tributario-concursos-fgv/)
+- [Direito Urbanístico Vunesp](https://www.udemy.com/course/simulado-direito-urbanistico-concursos-vunesp/)
+- [Direitos Humanos](https://www.udemy.com/course/simulado-direitos-humanos-concursos/)
+- [DPE-PB Técnico da Defensoria](https://www.udemy.com/course/simulado-dpe-pb-tecnico-da-defensoria-fcc/)
+- [EBSERH Enfermeiro](https://www.udemy.com/course/simulado-ebserh-enfermeiro-fgv/)
+- [Economia FGV](https://www.udemy.com/course/simulado-economia-para-concursos-fgv/)
+- [EEAR](https://www.udemy.com/course/simulado-eear-sargento-aeronautica-cfs/)
+- [EFOMM](https://www.udemy.com/course/simulado-efomm-marinha-mercante/)
+- [ESA Sargento](https://www.udemy.com/course/simulado-esa-sargento-essa/)
+- [Escola Naval e Colégio Naval](https://www.udemy.com/course/simulado-escola-naval-colegio-naval/)
+- [Espanhol para Concursos Cebraspe](https://www.udemy.com/course/simulado-espanhol-para-concursos-cebraspe/)
+- [EsPCEx](https://www.udemy.com/course/simulado-espcex-preparatoria-de-cadetes/)
+- [EsSA Área Saúde](https://www.udemy.com/course/simulado-essa-area-saude-sargento-tecnico-enfermagem/)
+- [Estatística](https://www.udemy.com/course/simulado-estatistica-para-concursos/)
+- [Fundamentos de Administração](https://www.udemy.com/course/simulado-fundamentos-de-administracao/)
+- [Física e Química Militares](https://www.udemy.com/course/simulado-fisica-quimica-militares/)
+- [Gestão de Pessoas FGV](https://www.udemy.com/course/simulado-gestao-de-pessoas-concursos-fgv/)
+- [Guarda Civil Municipal](https://www.udemy.com/course/simulado-guarda-civil-municipal-gcm/)
+- [História e Geografia do Brasil](https://www.udemy.com/course/simulado-historia-geografia-do-brasil/)
+- [IBGE Recenseador e APM](https://www.udemy.com/course/simulado-ibge-recenseador-agente-de-pesquisas/)
+- [Informática](https://www.udemy.com/course/simulado-informatica-para-concursos/)
+- [Inglês A1 (QECR/CEFR)](https://www.udemy.com/course/simulado-ingles-a1-qecr-cefr/)
+- [Inglês FGV/Cesgranrio](https://www.udemy.com/course/simulado-ingles-concursos-fgv-cesgranrio/)
+- [INSS Técnico](https://www.udemy.com/course/simulado-inss-tecnico-do-seguro-social/)
+- [ISS São Paulo Auditor Fiscal](https://www.udemy.com/course/simulado-iss-sao-paulo-auditor-fiscal-tributario/)
+- [Legislação do SUS AOCP](https://www.udemy.com/course/simulado-legislacao-do-sus-instituto-aocp/)
+- [Legislação Penal Especial](https://www.udemy.com/course/simulado-legislacao-penal-especial-cebraspe/)
+- [Marinha Fuzileiro e Aprendiz-Marinheiro](https://www.udemy.com/course/simulado-marinha-fuzileiro-naval-aprendiz-marinheiro/)
+- [Matemática Financeira](https://www.udemy.com/course/simulado-matematica-financeira-concursos/)
+- [Matemática Vunesp](https://www.udemy.com/course/simulado-matematica-concursos-vunesp/)
+- [MP Estadual (MPES Agente de Apoio)](https://www.udemy.com/course/simulado-mp-estadual-agente-de-apoio-mpes-fgv/)
+- [MPU Técnico/Analista](https://www.udemy.com/course/simulado-mpu-tecnico-analista-mpf/)
+- [PC Delegado](https://www.udemy.com/course/simulado-delegado-de-policia-civil/)
+- [PC Investigador/Escrivão](https://www.udemy.com/course/simulado-policia-civil-investigador-escrivao/)
+- [PC-MG Escrivão/Investigador](https://www.udemy.com/course/simulado-pc-mg-escrivao-investigador-de-policia/)
+- [PCERJ Inspetor/Oficial](https://www.udemy.com/course/simulado-pcerj-inspetor-oficial-policia-civil/)
+- [Perito Criminal (Polícia Científica)](https://www.udemy.com/course/simulado-perito-criminal-policia-cientifica/)
+- [Petrobras Nível Técnico](https://www.udemy.com/course/simulado-petrobras-nivel-tecnico-operacao-suprimento/)
+- [PF e PCDF Agente Administrativo](https://www.udemy.com/course/simulado-pf-pcdf-agente-administrativo-cebraspe/)
+- [PM-MG Soldado](https://www.udemy.com/course/simulado-pm-mg-soldado-cfsd/)
+- [PM-RJ Soldado](https://www.udemy.com/course/simulado-pm-rj-soldado-pmerj/)
+- [PM-SP Soldado](https://www.udemy.com/course/simulado-pm-sp-soldado-vunesp/)
+- [Policial Penal MG (SEJUSP)](https://www.udemy.com/course/simulado-policial-penal-mg-sejusp-aocp/)
+- [Polícia Federal Agente/Escrivão](https://www.udemy.com/course/simulado-policia-federal-agente-escrivao/)
+- [Polícia Penal](https://www.udemy.com/course/simulado-policia-penal-cebraspe/)
+- [Português Cebraspe (disciplina)](https://www.udemy.com/course/simulado-portugues-concursos-cebraspe/)
+- [Português FGV](https://www.udemy.com/course/simulado-portugues-concursos-fgv/)
+- [Português Vunesp e FCC](https://www.udemy.com/course/simulado-portugues-vunesp-fcc/)
+- [PRF Administrativo](https://www.udemy.com/course/simulado-prf-administrativo-agente-administrativo/)
+- [PRF Policial](https://www.udemy.com/course/simulado-prf-policial-rodoviario-federal/)
+- [Procuradorias AGU/PGFN/PGE/PGM](https://www.udemy.com/course/simulado-procuradorias-agu-pgfn-pge-pgm/)
+- [Professor Educação Básica](https://www.udemy.com/course/simulado-professor-educacao-basica-pedagogia-legislacao/)
+- [Raciocínio Lógico](https://www.udemy.com/course/simulado-raciocinio-logico-para-concursos/)
+- [Raciocínio Lógico Cebraspe C/E](https://www.udemy.com/course/simulado-raciocinio-logico-concursos-cebraspe/)
+- [Receita Federal](https://www.udemy.com/course/simulado-receita-federal-auditor-analista/)
+- [Saúde Pública FGV](https://www.udemy.com/course/simulado-saude-publica-para-concursos-fgv/)
+- [Sefaz Auditor Fiscal](https://www.udemy.com/course/simulado-sefaz-auditor-fiscal-receita-estadual/)
+- [Senado e Câmara Legislativo](https://www.udemy.com/course/simulado-senado-camara-legislativo-fgv/)
+- [STF e STJ Técnico](https://www.udemy.com/course/simulado-stf-stj-tecnico-judiciario-administrativo/)
+- [TCU e TCEs Controle Externo](https://www.udemy.com/course/simulado-tcu-tce-auditor-controle-externo/)
+- [TJ Escrevente/Analista](https://www.udemy.com/course/simulado-tj-escrevente-analista-judiciario/)
+- [TRE e TSE Técnico/Analista](https://www.udemy.com/course/simulado-tre-tse-tecnico-analista-judiciario/)
+- [TRF3 Técnico/Analista](https://www.udemy.com/course/simulado-trf-tecnico-analista-judiciario/)
+- [TRT Técnico/Analista](https://www.udemy.com/course/simulado-trt-tecnico-analista-judiciario/)
+- [Técnico em Enfermagem](https://www.udemy.com/course/simulado-tecnico-em-enfermagem-ebserh-saude/)
+- [Vendas e Atendimento ao Cliente](https://www.udemy.com/course/simulado-vendas-e-atendimento-ao-cliente/)
+- [Ética e Adm. Pública Cebraspe](https://www.udemy.com/course/simulado-etica-administracao-publica-cebraspe/)
+
+</details>
+
+**E-books**
+
+Hands-on guides with real lab output, in Brazilian Portuguese:
+
+- [Kubernetes na Prática: Guia de Laboratório CKA](https://pay.kiwify.com.br/beZtVHy)
+- [Terraform na Prática: Guia de Laboratório Terraform Associate (004)](https://pay.kiwify.com.br/HHe5YqH)
+- [DevOps e SRE na Prática: CI/CD, SLOs, Prometheus e Grafana](https://pay.kiwify.com.br/FAEViz3)
+- [Claude Code na Prática: IA para Profissionais de Tecnologia](https://pay.kiwify.com.br/8Q4mYFg)
+- [Arquitetura AWS em Diagramas e API Gateway na Prática](https://pay.kiwify.com.br/llGSa5a)
+
+Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero* (Terraform Associate 004) are coming to Amazon Kindle.
+
 
 [All 150 practice exams, including the Portuguese editions](https://www.udemy.com/user/lucas-barros-194/)
 
