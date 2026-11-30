@@ -81,7 +81,7 @@ I also write practice exams built from the official exam guides, with an explana
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/cdfb77d446ffc926.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/9a9107bd61fa6e68.svg" alt="Upstream PRs"> <img src="badges/cb4323c3d536c320.svg" alt="Merged"> <img src="badges/24dc85b513d6a318.svg" alt="Projects"> <img src="badges/009f701e2c07284f.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/bf1a9e9cd64ef5c3.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/cdfb77d446ffc926.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/9a9107bd61fa6e68.svg" alt="Upstream PRs"> <img src="badges/342939c0779425b0.svg" alt="Merged"> <img src="badges/24dc85b513d6a318.svg" alt="Projects"> <img src="badges/009f701e2c07284f.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/1fa1bad6d7987146.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -127,7 +127,7 @@ I also write practice exams built from the official exam guides, with an explana
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 529 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 532 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 19 merged in 8 repos</summary>
 
@@ -184,10 +184,13 @@ I also write practice exams built from the official exam guides, with an explana
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 495 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 498 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluent-operator](https://github.com/fluent/fluent-operator) | [fix(fluentbit): render structuredMetadataKeys of the Loki output as structured_metadata_map_keys](https://github.com/fluent/fluent-operator/pull/2150) | 2026-11-29 | [@joshuabaird](https://github.com/joshuabaird) | 🙏 [@joshuabaird](https://github.com/fluent/fluent-operator/pull/2150#pullrequestreview-6104876947): <i>"Thanks for the fix and the detailed write-up."</i> |
+| <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluent-operator](https://github.com/fluent/fluent-operator) | [fix(fluentd): render respondsWithEmptyImg as respond_with_empty_img](https://github.com/fluent/fluent-operator/pull/2139) | 2026-11-29 | [@joshuabaird](https://github.com/joshuabaird) | 🙏 [@joshuabaird](https://github.com/fluent/fluent-operator/pull/2139#pullrequestreview-6104824809): <i>"LGTM, thanks for the fix."</i> |
+| <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluent-operator](https://github.com/fluent/fluent-operator) | [fix(fluentd): render tlsCertLogicalStoreName as tls_cert_logical_store_name](https://github.com/fluent/fluent-operator/pull/2138) | 2026-11-29 | [@joshuabaird](https://github.com/joshuabaird) | 🙏 [@joshuabaird](https://github.com/fluent/fluent-operator/pull/2138#pullrequestreview-6104818141): <i>"LGTM, thanks."</i> |
 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | [[BugFix] `openbb-core`: Build combined certificate path from the file name](https://github.com/openbq-org/OpenBB/pull/7818) | 2026-11-28 | [@dlee-bq](https://github.com/dlee-bq) | 🙏 [@dlee-bq](https://github.com/openbq-org/OpenBB/pull/7818#pullrequestreview-6100454644): <i>"Thanks for your help!"</i> |
 | [bpg/terraform-provider-proxmox](https://github.com/bpg/terraform-provider-proxmox) | [fix(vm): keep a cloned VM in state when a later create step fails](https://github.com/bpg/terraform-provider-proxmox/pull/3342) | 2026-11-28 | [@bpg-dev](https://github.com/bpg-dev) | 🙏 [@bpg-dev](https://github.com/bpg/terraform-provider-proxmox/pull/3342#pullrequestreview-6099068515): <i>"Thanks a lot for the fix!"</i> |
 | [openlit/openlit](https://github.com/openlit/openlit) | [fix(go-sdk): read chat and embedding prices from assets/pricing.json](https://github.com/openlit/openlit/pull/1924) | 2026-11-28 | [@AmanAgarwal041](https://github.com/AmanAgarwal041) |  |
@@ -200,20 +203,17 @@ I also write practice exams built from the official exam guides, with an explana
 | <img src="badges/c8d3be1688bb4bdb.svg" alt="Harbor ecosystem: not the main Harbor repository" title="Harbor ecosystem: not the main Harbor repository"><br>[goharbor/terraform-provider-harbor](https://github.com/goharbor/terraform-provider-harbor) | [fix(project_member_user): return update errors and read member_id](https://github.com/goharbor/terraform-provider-harbor/pull/668) | 2026-11-27 | [@flbla](https://github.com/flbla) |  |
 | <img src="badges/c8d3be1688bb4bdb.svg" alt="Harbor ecosystem: not the main Harbor repository" title="Harbor ecosystem: not the main Harbor repository"><br>[goharbor/terraform-provider-harbor](https://github.com/goharbor/terraform-provider-harbor) | [fix(#650): retention policy replaced on every plan when scope is a plain project ID](https://github.com/goharbor/terraform-provider-harbor/pull/666) | 2026-11-27 | [@flbla](https://github.com/flbla) |  |
 | [jenkinsci/mcp-server-plugin](https://github.com/jenkinsci/mcp-server-plugin) | [Count open SSE and Streamable HTTP clients in /mcp-health activeConnections](https://github.com/jenkinsci/mcp-server-plugin/pull/293) | 2026-11-26 | [@olamy](https://github.com/olamy) |  |
-| [elastic/terraform-provider-ec](https://github.com/elastic/terraform-provider-ec) | [Send search_lake data_retention for ec_security_project](https://github.com/elastic/terraform-provider-ec/pull/1125) | 2026-11-26 | [@dimuon](https://github.com/dimuon) | 🙏 [@dimuon](https://github.com/elastic/terraform-provider-ec/pull/1125#pullrequestreview-6072046228): <i>"Thanks for addressing this"</i> |
-| [ansible-collections/community.proxmox](https://github.com/ansible-collections/community.proxmox) | [fix(proxmox_user): compare groups regardless of order](https://github.com/ansible-collections/community.proxmox/pull/568) | 2026-11-26 | [@IamLunchbox](https://github.com/IamLunchbox) |  |
-| [ansible-collections/community.proxmox](https://github.com/ansible-collections/community.proxmox) | [fix(proxmox_backup_schedule): handle jobs without a vmid list](https://github.com/ansible-collections/community.proxmox/pull/567) | 2026-11-26 | [@IamLunchbox](https://github.com/IamLunchbox) |  |
 
-[All 495 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 498 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 375 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 372 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 31 in 15 repos
 - Official CNCF Incubating: 7 in 4 repos
 - Official CNCF Sandbox: 13 in 5 repos
-- CNCF ecosystem: 117 in 60 repos
+- CNCF ecosystem: 114 in 59 repos
 - Other: 207 in 132 repos
 
 <!--END_SECTION:activity-->

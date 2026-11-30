@@ -1243,6 +1243,30 @@
    "url": "https://github.com/fluent/fluent-operator/pull/2123#pullrequestreview-5851678343"
   }
  },
+ "https://github.com/fluent/fluent-operator/pull/2138": {
+  "merged_by": "joshuabaird",
+  "thanks": {
+   "login": "joshuabaird",
+   "quote": "LGTM, thanks.",
+   "url": "https://github.com/fluent/fluent-operator/pull/2138#pullrequestreview-6104818141"
+  }
+ },
+ "https://github.com/fluent/fluent-operator/pull/2139": {
+  "merged_by": "joshuabaird",
+  "thanks": {
+   "login": "joshuabaird",
+   "quote": "LGTM, thanks for the fix.",
+   "url": "https://github.com/fluent/fluent-operator/pull/2139#pullrequestreview-6104824809"
+  }
+ },
+ "https://github.com/fluent/fluent-operator/pull/2150": {
+  "merged_by": "joshuabaird",
+  "thanks": {
+   "login": "joshuabaird",
+   "quote": "Thanks for the fix and the detailed write-up.",
+   "url": "https://github.com/fluent/fluent-operator/pull/2150#pullrequestreview-6104876947"
+  }
+ },
  "https://github.com/fluent/fluent-plugin-kafka/pull/598": {
   "merged_by": "Watson1978",
   "thanks": {
