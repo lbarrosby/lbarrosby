@@ -81,7 +81,7 @@ I also write practice exams built from the official exam guides, with an explana
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/cdfb77d446ffc926.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/9a9107bd61fa6e68.svg" alt="Upstream PRs"> <img src="badges/342939c0779425b0.svg" alt="Merged"> <img src="badges/24dc85b513d6a318.svg" alt="Projects"> <img src="badges/009f701e2c07284f.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/1fa1bad6d7987146.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/cdfb77d446ffc926.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/9a9107bd61fa6e68.svg" alt="Upstream PRs"> <img src="badges/749f098da648ece0.svg" alt="Merged"> <img src="badges/24dc85b513d6a318.svg" alt="Projects"> <img src="badges/009f701e2c07284f.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/a63dd0a74176447d.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -127,7 +127,7 @@ I also write practice exams built from the official exam guides, with an explana
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 532 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 538 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 19 merged in 8 repos</summary>
 
@@ -184,10 +184,16 @@ I also write practice exams built from the official exam guides, with an explana
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 498 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 504 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| <img src="badges/fec5b9ebc5575a4c.svg" alt="KEDA ecosystem: not the main KEDA repository" title="KEDA ecosystem: not the main KEDA repository"><br>[kedacore/charts](https://github.com/kedacore/charts) | [docs(http-add-on): document priorityClassName and interceptor.watchNamespace](https://github.com/kedacore/charts/pull/927) | 2026-11-30 | [@linkvt](https://github.com/linkvt) | 🙏 [@linkvt](https://github.com/kedacore/charts/pull/927#issuecomment-6735779231): <i>"Hi, thanks for the docs change!"</i> |
+| <img src="badges/fec5b9ebc5575a4c.svg" alt="KEDA ecosystem: not the main KEDA repository" title="KEDA ecosystem: not the main KEDA repository"><br>[kedacore/charts](https://github.com/kedacore/charts) | [fix(http-add-on): keep per-component keys out of the shared securityContext](https://github.com/kedacore/charts/pull/931) | 2026-11-30 | [@linkvt](https://github.com/linkvt) |  |
+| <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluentd-kubernetes-daemonset](https://github.com/fluent/fluentd-kubernetes-daemonset) | [Fix cloudwatch retention_in_days being 0 when RETENTION_IN_DAYS is unset](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1707) | 2026-11-30 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1707#pullrequestreview-6109976367): <i>"Thanks for reverting the two generated files."</i> |
+| <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluentd-kubernetes-daemonset](https://github.com/fluent/fluentd-kubernetes-daemonset) | [Fix azureblob, s3 and cloudwatch settings that are empty when unset](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1703) | 2026-11-30 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1703#pullrequestreview-6010448616): <i>"Thanks for the fix."</i> |
+| [fluent-plugins-nursery/fluent-plugin-remote_syslog](https://github.com/fluent-plugins-nursery/fluent-plugin-remote_syslog) | [Stop sending messages to the local host when a host placeholder expands to an empty string](https://github.com/fluent-plugins-nursery/fluent-plugin-remote_syslog/pull/97) | 2026-11-30 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent-plugins-nursery/fluent-plugin-remote_syslog/pull/97#pullrequestreview-6010602904): <i>"Thank you for the fix."</i> |
+| [fluent-plugins-nursery/fluent-plugin-cloudwatch-logs](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs) | [Fix chunks dropped when ${tag} is a tag that looks like a path](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/313) | 2026-11-30 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/313#pullrequestreview-6010968103): <i>"Thank you for this fix."</i> |
 | <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluent-operator](https://github.com/fluent/fluent-operator) | [fix(fluentbit): render structuredMetadataKeys of the Loki output as structured_metadata_map_keys](https://github.com/fluent/fluent-operator/pull/2150) | 2026-11-29 | [@joshuabaird](https://github.com/joshuabaird) | 🙏 [@joshuabaird](https://github.com/fluent/fluent-operator/pull/2150#pullrequestreview-6104876947): <i>"Thanks for the fix and the detailed write-up."</i> |
 | <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluent-operator](https://github.com/fluent/fluent-operator) | [fix(fluentd): render respondsWithEmptyImg as respond_with_empty_img](https://github.com/fluent/fluent-operator/pull/2139) | 2026-11-29 | [@joshuabaird](https://github.com/joshuabaird) | 🙏 [@joshuabaird](https://github.com/fluent/fluent-operator/pull/2139#pullrequestreview-6104824809): <i>"LGTM, thanks for the fix."</i> |
 | <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluent-operator](https://github.com/fluent/fluent-operator) | [fix(fluentd): render tlsCertLogicalStoreName as tls_cert_logical_store_name](https://github.com/fluent/fluent-operator/pull/2138) | 2026-11-29 | [@joshuabaird](https://github.com/joshuabaird) | 🙏 [@joshuabaird](https://github.com/fluent/fluent-operator/pull/2138#pullrequestreview-6104818141): <i>"LGTM, thanks."</i> |
@@ -197,24 +203,18 @@ I also write practice exams built from the official exam guides, with an explana
 | [adriannovegil/awesome-observability](https://github.com/adriannovegil/awesome-observability) | [Add OpenTelemetry eBPF Instrumentation to Tracing](https://github.com/adriannovegil/awesome-observability/pull/214) | 2026-11-28 | [@adriannovegil](https://github.com/adriannovegil) | 🙏 [@adriannovegil](https://github.com/adriannovegil/awesome-observability/pull/214#issuecomment-7238391857): <i>"Thanks for the contribution — merged and included in the list."</i> |
 | [adriannovegil/awesome-observability](https://github.com/adriannovegil/awesome-observability) | [Add Uptime Kuma to Uptime](https://github.com/adriannovegil/awesome-observability/pull/213) | 2026-11-28 | [@adriannovegil](https://github.com/adriannovegil) | 🙏 [@adriannovegil](https://github.com/adriannovegil/awesome-observability/pull/213#issuecomment-7238391661): <i>"Thanks for the contribution — merged and included in the list."</i> |
 | [adriannovegil/awesome-observability](https://github.com/adriannovegil/awesome-observability) | [Add Pyrra to Alerts](https://github.com/adriannovegil/awesome-observability/pull/209) | 2026-11-28 | [@adriannovegil](https://github.com/adriannovegil) | 🙏 [@adriannovegil](https://github.com/adriannovegil/awesome-observability/pull/209#issuecomment-7238391181): <i>"Thanks for the contribution — merged and included in the list."</i> |
-| [adriannovegil/awesome-observability](https://github.com/adriannovegil/awesome-observability) | [Add OpenObserve to APM](https://github.com/adriannovegil/awesome-observability/pull/208) | 2026-11-28 | [@adriannovegil](https://github.com/adriannovegil) | 🙏 [@adriannovegil](https://github.com/adriannovegil/awesome-observability/pull/208#issuecomment-7238390993): <i>"Thanks for the contribution — merged and included in the list."</i> |
-| <img src="badges/fec5b9ebc5575a4c.svg" alt="KEDA ecosystem: not the main KEDA repository" title="KEDA ecosystem: not the main KEDA repository"><br>[kedacore/http-add-on](https://github.com/kedacore/http-add-on) | [fix(interceptor): fall back to shorter path when route headers do not match](https://github.com/kedacore/http-add-on/pull/1834) | 2026-11-27 | [@linkvt](https://github.com/linkvt) | 🙏 [@linkvt](https://github.com/kedacore/http-add-on/pull/1834#pullrequestreview-5825332556): <i>"Thank you that's a great finding, I only have one comment to improve the test but…"</i> |
-| <img src="badges/c8d3be1688bb4bdb.svg" alt="Harbor ecosystem: not the main Harbor repository" title="Harbor ecosystem: not the main Harbor repository"><br>[goharbor/terraform-provider-harbor](https://github.com/goharbor/terraform-provider-harbor) | [fix: remove harbor_user from state when the user no longer exists](https://github.com/goharbor/terraform-provider-harbor/pull/667) | 2026-11-27 | [@flbla](https://github.com/flbla) |  |
-| <img src="badges/c8d3be1688bb4bdb.svg" alt="Harbor ecosystem: not the main Harbor repository" title="Harbor ecosystem: not the main Harbor repository"><br>[goharbor/terraform-provider-harbor](https://github.com/goharbor/terraform-provider-harbor) | [fix(project_member_user): return update errors and read member_id](https://github.com/goharbor/terraform-provider-harbor/pull/668) | 2026-11-27 | [@flbla](https://github.com/flbla) |  |
-| <img src="badges/c8d3be1688bb4bdb.svg" alt="Harbor ecosystem: not the main Harbor repository" title="Harbor ecosystem: not the main Harbor repository"><br>[goharbor/terraform-provider-harbor](https://github.com/goharbor/terraform-provider-harbor) | [fix(#650): retention policy replaced on every plan when scope is a plain project ID](https://github.com/goharbor/terraform-provider-harbor/pull/666) | 2026-11-27 | [@flbla](https://github.com/flbla) |  |
-| [jenkinsci/mcp-server-plugin](https://github.com/jenkinsci/mcp-server-plugin) | [Count open SSE and Streamable HTTP clients in /mcp-health activeConnections](https://github.com/jenkinsci/mcp-server-plugin/pull/293) | 2026-11-26 | [@olamy](https://github.com/olamy) |  |
 
-[All 498 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 504 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 372 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 366 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 31 in 15 repos
 - Official CNCF Incubating: 7 in 4 repos
 - Official CNCF Sandbox: 13 in 5 repos
-- CNCF ecosystem: 114 in 59 repos
-- Other: 207 in 132 repos
+- CNCF ecosystem: 110 in 59 repos
+- Other: 205 in 131 repos
 
 <!--END_SECTION:activity-->
 

@@ -1019,6 +1019,14 @@
    "url": "https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/312#pullrequestreview-6010593695"
   }
  },
+ "https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/313": {
+  "merged_by": "Watson1978",
+  "thanks": {
+   "login": "Watson1978",
+   "quote": "Thank you for this fix.",
+   "url": "https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/313#pullrequestreview-6010968103"
+  }
+ },
  "https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/157": {
   "merged_by": "Watson1978",
   "thanks": null
@@ -1197,6 +1205,14 @@
    "login": "Watson1978",
    "quote": "Thanks for fixing this.",
    "url": "https://github.com/fluent-plugins-nursery/fluent-plugin-remote_syslog/pull/95#pullrequestreview-5885578382"
+  }
+ },
+ "https://github.com/fluent-plugins-nursery/fluent-plugin-remote_syslog/pull/97": {
+  "merged_by": "Watson1978",
+  "thanks": {
+   "login": "Watson1978",
+   "quote": "Thank you for the fix.",
+   "url": "https://github.com/fluent-plugins-nursery/fluent-plugin-remote_syslog/pull/97#pullrequestreview-6010602904"
   }
  },
  "https://github.com/fluent/fluent-logger-ruby/pull/118": {
@@ -1469,6 +1485,22 @@
    "login": "kenhys",
    "quote": "Thanks.",
    "url": "https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1699#issuecomment-6680727316"
+  }
+ },
+ "https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1703": {
+  "merged_by": "Watson1978",
+  "thanks": {
+   "login": "Watson1978",
+   "quote": "Thanks for the fix.",
+   "url": "https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1703#pullrequestreview-6010448616"
+  }
+ },
+ "https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1707": {
+  "merged_by": "Watson1978",
+  "thanks": {
+   "login": "Watson1978",
+   "quote": "Thanks for reverting the two generated files.",
+   "url": "https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1707#pullrequestreview-6109976367"
   }
  },
  "https://github.com/fluent/fluentd/pull/5596": {
@@ -1766,6 +1798,18 @@
    "quote": "Thanks again!",
    "url": "https://github.com/kedacore/charts/pull/926#issuecomment-6710734132"
   }
+ },
+ "https://github.com/kedacore/charts/pull/927": {
+  "merged_by": "linkvt",
+  "thanks": {
+   "login": "linkvt",
+   "quote": "Hi, thanks for the docs change!",
+   "url": "https://github.com/kedacore/charts/pull/927#issuecomment-6735779231"
+  }
+ },
+ "https://github.com/kedacore/charts/pull/931": {
+  "merged_by": "linkvt",
+  "thanks": null
  },
  "https://github.com/kedacore/http-add-on/pull/1834": {
   "merged_by": "linkvt",
