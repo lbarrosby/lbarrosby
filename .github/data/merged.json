@@ -119,12 +119,24 @@
    "url": "https://github.com/OHF-Voice/wyoming/pull/67#issuecomment-6928916041"
   }
  },
+ "https://github.com/OHF-Voice/wyoming/pull/72": {
+  "merged_by": "synesthesiam",
+  "thanks": null
+ },
  "https://github.com/PrefectHQ/terraform-provider-prefect/pull/735": {
   "merged_by": "mitchnielsen",
   "thanks": {
    "login": "mitchnielsen",
    "quote": "Thanks for the contribution!",
    "url": "https://github.com/PrefectHQ/terraform-provider-prefect/pull/735#issuecomment-6924382921"
+  }
+ },
+ "https://github.com/PrefectHQ/terraform-provider-prefect/pull/737": {
+  "merged_by": "mitchnielsen",
+  "thanks": {
+   "login": "mitchnielsen",
+   "quote": "thanks for this!",
+   "url": "https://github.com/PrefectHQ/terraform-provider-prefect/pull/737#pullrequestreview-6119237911"
   }
  },
  "https://github.com/adriannovegil/awesome-observability/pull/203": {
@@ -3047,8 +3059,16 @@
   "merged_by": "ravilock",
   "thanks": null
  },
+ "https://github.com/tsuru/terraform-provider-tsuru/pull/98": {
+  "merged_by": "ravilock",
+  "thanks": null
+ },
  "https://github.com/tsuru/tsuru-client/pull/283": {
   "merged_by": "ravilock",
+  "thanks": null
+ },
+ "https://github.com/tsuru/tsuru-client/pull/285": {
+  "merged_by": "wpjunior",
   "thanks": null
  },
  "https://github.com/tsuru/tsuru-client/pull/286": {

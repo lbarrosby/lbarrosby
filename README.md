@@ -203,7 +203,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/cdfb77d446ffc926.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/9a9107bd61fa6e68.svg" alt="Upstream PRs"> <img src="badges/749f098da648ece0.svg" alt="Merged"> <img src="badges/24dc85b513d6a318.svg" alt="Projects"> <img src="badges/009f701e2c07284f.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/a63dd0a74176447d.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/cdfb77d446ffc926.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/5579f52e4b32de29.svg" alt="Upstream PRs"> <img src="badges/3709b79ee27134aa.svg" alt="Merged"> <img src="badges/24dc85b513d6a318.svg" alt="Projects"> <img src="badges/009f701e2c07284f.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/6b196108f5bf3b68.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -249,7 +249,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 538 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 542 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 19 merged in 8 repos</summary>
 
@@ -306,10 +306,14 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 504 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 508 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| [tsuru/terraform-provider-tsuru](https://github.com/tsuru/terraform-provider-tsuru) | [fix: drop tsuru_app_cname and tsuru_app_router from state when removed outside terraform](https://github.com/tsuru/terraform-provider-tsuru/pull/98) | 2026-11-30 | [@ravilock](https://github.com/ravilock) |  |
+| [OHF-Voice/wyoming](https://github.com/OHF-Voice/wyoming) | [fix(audio): convert unsigned 8-bit audio to signed before mixing and resampling](https://github.com/OHF-Voice/wyoming/pull/72) | 2026-11-30 | [@synesthesiam](https://github.com/synesthesiam) |  |
+| [tsuru/tsuru-client](https://github.com/tsuru/tsuru-client) | [fix: print an empty JSON array for empty lists with --json](https://github.com/tsuru/tsuru-client/pull/285) | 2026-11-30 | [@wpjunior](https://github.com/wpjunior) |  |
+| [PrefectHQ/terraform-provider-prefect](https://github.com/PrefectHQ/terraform-provider-prefect) | [fix: return when the account or deployment client cannot be created](https://github.com/PrefectHQ/terraform-provider-prefect/pull/737) | 2026-11-30 | [@mitchnielsen](https://github.com/mitchnielsen) | 🙏 [@mitchnielsen](https://github.com/PrefectHQ/terraform-provider-prefect/pull/737#pullrequestreview-6119237911): <i>"thanks for this!"</i> |
 | <img src="badges/fec5b9ebc5575a4c.svg" alt="KEDA ecosystem: not the main KEDA repository" title="KEDA ecosystem: not the main KEDA repository"><br>[kedacore/charts](https://github.com/kedacore/charts) | [docs(http-add-on): document priorityClassName and interceptor.watchNamespace](https://github.com/kedacore/charts/pull/927) | 2026-11-30 | [@linkvt](https://github.com/linkvt) | 🙏 [@linkvt](https://github.com/kedacore/charts/pull/927#issuecomment-6735779231): <i>"Hi, thanks for the docs change!"</i> |
 | <img src="badges/fec5b9ebc5575a4c.svg" alt="KEDA ecosystem: not the main KEDA repository" title="KEDA ecosystem: not the main KEDA repository"><br>[kedacore/charts](https://github.com/kedacore/charts) | [fix(http-add-on): keep per-component keys out of the shared securityContext](https://github.com/kedacore/charts/pull/931) | 2026-11-30 | [@linkvt](https://github.com/linkvt) |  |
 | <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluentd-kubernetes-daemonset](https://github.com/fluent/fluentd-kubernetes-daemonset) | [Fix cloudwatch retention_in_days being 0 when RETENTION_IN_DAYS is unset](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1707) | 2026-11-30 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1707#pullrequestreview-6109976367): <i>"Thanks for reverting the two generated files."</i> |
@@ -321,22 +325,18 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluent-operator](https://github.com/fluent/fluent-operator) | [fix(fluentd): render tlsCertLogicalStoreName as tls_cert_logical_store_name](https://github.com/fluent/fluent-operator/pull/2138) | 2026-11-29 | [@joshuabaird](https://github.com/joshuabaird) | 🙏 [@joshuabaird](https://github.com/fluent/fluent-operator/pull/2138#pullrequestreview-6104818141): <i>"LGTM, thanks."</i> |
 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | [[BugFix] `openbb-core`: Build combined certificate path from the file name](https://github.com/openbq-org/OpenBB/pull/7818) | 2026-11-28 | [@dlee-bq](https://github.com/dlee-bq) | 🙏 [@dlee-bq](https://github.com/openbq-org/OpenBB/pull/7818#pullrequestreview-6100454644): <i>"Thanks for your help!"</i> |
 | [bpg/terraform-provider-proxmox](https://github.com/bpg/terraform-provider-proxmox) | [fix(vm): keep a cloned VM in state when a later create step fails](https://github.com/bpg/terraform-provider-proxmox/pull/3342) | 2026-11-28 | [@bpg-dev](https://github.com/bpg-dev) | 🙏 [@bpg-dev](https://github.com/bpg/terraform-provider-proxmox/pull/3342#pullrequestreview-6099068515): <i>"Thanks a lot for the fix!"</i> |
-| [openlit/openlit](https://github.com/openlit/openlit) | [fix(go-sdk): read chat and embedding prices from assets/pricing.json](https://github.com/openlit/openlit/pull/1924) | 2026-11-28 | [@AmanAgarwal041](https://github.com/AmanAgarwal041) |  |
-| [adriannovegil/awesome-observability](https://github.com/adriannovegil/awesome-observability) | [Add OpenTelemetry eBPF Instrumentation to Tracing](https://github.com/adriannovegil/awesome-observability/pull/214) | 2026-11-28 | [@adriannovegil](https://github.com/adriannovegil) | 🙏 [@adriannovegil](https://github.com/adriannovegil/awesome-observability/pull/214#issuecomment-7238391857): <i>"Thanks for the contribution — merged and included in the list."</i> |
-| [adriannovegil/awesome-observability](https://github.com/adriannovegil/awesome-observability) | [Add Uptime Kuma to Uptime](https://github.com/adriannovegil/awesome-observability/pull/213) | 2026-11-28 | [@adriannovegil](https://github.com/adriannovegil) | 🙏 [@adriannovegil](https://github.com/adriannovegil/awesome-observability/pull/213#issuecomment-7238391661): <i>"Thanks for the contribution — merged and included in the list."</i> |
-| [adriannovegil/awesome-observability](https://github.com/adriannovegil/awesome-observability) | [Add Pyrra to Alerts](https://github.com/adriannovegil/awesome-observability/pull/209) | 2026-11-28 | [@adriannovegil](https://github.com/adriannovegil) | 🙏 [@adriannovegil](https://github.com/adriannovegil/awesome-observability/pull/209#issuecomment-7238391181): <i>"Thanks for the contribution — merged and included in the list."</i> |
 
-[All 504 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 508 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 366 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 361 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 31 in 15 repos
 - Official CNCF Incubating: 7 in 4 repos
 - Official CNCF Sandbox: 13 in 5 repos
 - CNCF ecosystem: 110 in 59 repos
-- Other: 205 in 131 repos
+- Other: 200 in 128 repos
 
 <!--END_SECTION:activity-->
 
