@@ -203,7 +203,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/cdfb77d446ffc926.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/5579f52e4b32de29.svg" alt="Upstream PRs"> <img src="badges/3709b79ee27134aa.svg" alt="Merged"> <img src="badges/24dc85b513d6a318.svg" alt="Projects"> <img src="badges/009f701e2c07284f.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/6b196108f5bf3b68.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/cdfb77d446ffc926.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/592f45dcb929a98b.svg" alt="Upstream PRs"> <img src="badges/7b69063cf78148d9.svg" alt="Merged"> <img src="badges/d337a1642d384598.svg" alt="Projects"> <img src="badges/009f701e2c07284f.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/c091b6a40a3986fd.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -249,7 +249,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 542 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 545 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 19 merged in 8 repos</summary>
 
@@ -306,10 +306,13 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 508 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 511 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| [fluent-plugins-nursery/fluent-plugin-cloudwatch-logs](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs) | [Fix losing a whole chunk when a log group or stream name is not a string](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/298) | 2026-12-01 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/298#pullrequestreview-5855545696): <i>"Thanks for the fix."</i> |
+| [fluent-plugins-nursery/fluent-plugin-concat](https://github.com/fluent-plugins-nursery/fluent-plugin-concat) | [Fix stream state growing without limit when flush_interval is 0](https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/173) | 2026-12-01 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/173#pullrequestreview-5856256622): <i>"Thanks for the fix."</i> |
+| [proxmoxer/proxmoxer](https://github.com/proxmoxer/proxmoxer) | [Fix Tasks.decode_log for log pages that do not start at line 1](https://github.com/proxmoxer/proxmoxer/pull/233) | 2026-11-30 | [@jhollowe](https://github.com/jhollowe) |  |
 | [tsuru/terraform-provider-tsuru](https://github.com/tsuru/terraform-provider-tsuru) | [fix: drop tsuru_app_cname and tsuru_app_router from state when removed outside terraform](https://github.com/tsuru/terraform-provider-tsuru/pull/98) | 2026-11-30 | [@ravilock](https://github.com/ravilock) |  |
 | [OHF-Voice/wyoming](https://github.com/OHF-Voice/wyoming) | [fix(audio): convert unsigned 8-bit audio to signed before mixing and resampling](https://github.com/OHF-Voice/wyoming/pull/72) | 2026-11-30 | [@synesthesiam](https://github.com/synesthesiam) |  |
 | [tsuru/tsuru-client](https://github.com/tsuru/tsuru-client) | [fix: print an empty JSON array for empty lists with --json](https://github.com/tsuru/tsuru-client/pull/285) | 2026-11-30 | [@wpjunior](https://github.com/wpjunior) |  |
@@ -322,21 +325,18 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [fluent-plugins-nursery/fluent-plugin-cloudwatch-logs](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs) | [Fix chunks dropped when ${tag} is a tag that looks like a path](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/313) | 2026-11-30 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/313#pullrequestreview-6010968103): <i>"Thank you for this fix."</i> |
 | <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluent-operator](https://github.com/fluent/fluent-operator) | [fix(fluentbit): render structuredMetadataKeys of the Loki output as structured_metadata_map_keys](https://github.com/fluent/fluent-operator/pull/2150) | 2026-11-29 | [@joshuabaird](https://github.com/joshuabaird) | 🙏 [@joshuabaird](https://github.com/fluent/fluent-operator/pull/2150#pullrequestreview-6104876947): <i>"Thanks for the fix and the detailed write-up."</i> |
 | <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluent-operator](https://github.com/fluent/fluent-operator) | [fix(fluentd): render respondsWithEmptyImg as respond_with_empty_img](https://github.com/fluent/fluent-operator/pull/2139) | 2026-11-29 | [@joshuabaird](https://github.com/joshuabaird) | 🙏 [@joshuabaird](https://github.com/fluent/fluent-operator/pull/2139#pullrequestreview-6104824809): <i>"LGTM, thanks for the fix."</i> |
-| <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluent-operator](https://github.com/fluent/fluent-operator) | [fix(fluentd): render tlsCertLogicalStoreName as tls_cert_logical_store_name](https://github.com/fluent/fluent-operator/pull/2138) | 2026-11-29 | [@joshuabaird](https://github.com/joshuabaird) | 🙏 [@joshuabaird](https://github.com/fluent/fluent-operator/pull/2138#pullrequestreview-6104818141): <i>"LGTM, thanks."</i> |
-| [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | [[BugFix] `openbb-core`: Build combined certificate path from the file name](https://github.com/openbq-org/OpenBB/pull/7818) | 2026-11-28 | [@dlee-bq](https://github.com/dlee-bq) | 🙏 [@dlee-bq](https://github.com/openbq-org/OpenBB/pull/7818#pullrequestreview-6100454644): <i>"Thanks for your help!"</i> |
-| [bpg/terraform-provider-proxmox](https://github.com/bpg/terraform-provider-proxmox) | [fix(vm): keep a cloned VM in state when a later create step fails](https://github.com/bpg/terraform-provider-proxmox/pull/3342) | 2026-11-28 | [@bpg-dev](https://github.com/bpg-dev) | 🙏 [@bpg-dev](https://github.com/bpg/terraform-provider-proxmox/pull/3342#pullrequestreview-6099068515): <i>"Thanks a lot for the fix!"</i> |
 
-[All 508 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 511 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 361 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 353 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 31 in 15 repos
 - Official CNCF Incubating: 7 in 4 repos
 - Official CNCF Sandbox: 13 in 5 repos
 - CNCF ecosystem: 110 in 59 repos
-- Other: 200 in 128 repos
+- Other: 192 in 124 repos
 
 <!--END_SECTION:activity-->
 

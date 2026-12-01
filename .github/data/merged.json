@@ -975,6 +975,14 @@
    "url": "https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/297#pullrequestreview-5854112980"
   }
  },
+ "https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/298": {
+  "merged_by": "Watson1978",
+  "thanks": {
+   "login": "Watson1978",
+   "quote": "Thanks for the fix.",
+   "url": "https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/298#pullrequestreview-5855545696"
+  }
+ },
  "https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/299": {
   "merged_by": "Watson1978",
   "thanks": {
@@ -1073,6 +1081,14 @@
    "login": "Watson1978",
    "quote": "Thanks for the fix.",
    "url": "https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/172#pullrequestreview-5854689801"
+  }
+ },
+ "https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/173": {
+  "merged_by": "Watson1978",
+  "thanks": {
+   "login": "Watson1978",
+   "quote": "Thanks for the fix.",
+   "url": "https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/173#pullrequestreview-5856256622"
   }
  },
  "https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/174": {
@@ -2737,6 +2753,10 @@
  },
  "https://github.com/prometheus-community/prom-label-proxy/pull/456": {
   "merged_by": "simonpasquier",
+  "thanks": null
+ },
+ "https://github.com/proxmoxer/proxmoxer/pull/233": {
+  "merged_by": "jhollowe",
   "thanks": null
  },
  "https://github.com/qdrant/qdrant-helm/pull/531": {
