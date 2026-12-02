@@ -203,14 +203,16 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/cdfb77d446ffc926.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/592f45dcb929a98b.svg" alt="Upstream PRs"> <img src="badges/7b69063cf78148d9.svg" alt="Merged"> <img src="badges/d337a1642d384598.svg" alt="Projects"> <img src="badges/009f701e2c07284f.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/c091b6a40a3986fd.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/73c329efca804054.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/bfa9057bc4d022bf.svg" alt="Upstream PRs"> <img src="badges/a8227746e62b04c9.svg" alt="Merged"> <img src="badges/d337a1642d384598.svg" alt="Projects"> <img src="badges/009f701e2c07284f.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/8affa4d04d3bfc2b.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
-35 pull requests merged across 13 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
+37 pull requests merged across 14 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
 
 | Repository | Pull request | Merged | Approved by |
 |---|---|---|---|
+| [kubernetes-sigs/e2e-framework](https://github.com/kubernetes-sigs/e2e-framework) <sub>SIG subproject</sub> | [conditions: wait for observed generation in DaemonSetReady](https://github.com/kubernetes-sigs/e2e-framework/pull/607) | 2026-12-01 | [@vladimirvivien](https://github.com/vladimirvivien) |
+| [kubernetes-sigs/e2e-framework](https://github.com/kubernetes-sigs/e2e-framework) <sub>SIG subproject</sub> | [utils: use go env to find the go install directory](https://github.com/kubernetes-sigs/e2e-framework/pull/605) | 2026-12-01 | [@vladimirvivien](https://github.com/vladimirvivien) |
 | [kubernetes/autoscaler](https://github.com/kubernetes/autoscaler) <sub>official</sub> | [cluster-autoscaler/chart: keep PDB minAvailable/maxUnavailable with a custom selector](https://github.com/kubernetes/autoscaler/pull/10634) | 2026-11-25 |  |
 | [kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset) <sub>SIG subproject</sub> | [Skip nodeSelector strategy pods in the exclusive placement pod reconciler](https://github.com/kubernetes-sigs/jobset/pull/1396) | 2026-11-18 | [@jianqiaol](https://github.com/jianqiaol) |
 | [kubernetes-sigs/node-feature-discovery](https://github.com/kubernetes-sigs/node-feature-discovery) <sub>SIG subproject</sub> | [fix(kernel): parse version components when the suffix starts with '+'](https://github.com/kubernetes-sigs/node-feature-discovery/pull/2663) | 2026-11-17 |  |
@@ -249,7 +251,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 545 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 553 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 19 merged in 8 repos</summary>
 
@@ -306,10 +308,18 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 511 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 519 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| [samber/awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) | [feat(rules): add Kyverno alerts](https://github.com/samber/awesome-prometheus-alerts/pull/672) | 2026-12-01 | [@samber](https://github.com/samber) |  |
+| [samber/awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) | [fix(rules): match the OpenTelemetry Collector enqueue failure counters](https://github.com/samber/awesome-prometheus-alerts/pull/675) | 2026-12-01 | [@samber](https://github.com/samber) |  |
+| [samber/awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) | [feat(rules): add CloudNativePG alerts](https://github.com/samber/awesome-prometheus-alerts/pull/673) | 2026-12-01 | [@samber](https://github.com/samber) |  |
+| <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/e2e-framework](https://github.com/kubernetes-sigs/e2e-framework) | [conditions: wait for observed generation in DaemonSetReady](https://github.com/kubernetes-sigs/e2e-framework/pull/607) | 2026-12-01 | bot |  |
+| <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/e2e-framework](https://github.com/kubernetes-sigs/e2e-framework) | [utils: use go env to find the go install directory](https://github.com/kubernetes-sigs/e2e-framework/pull/605) | 2026-12-01 | bot | 🙏 [@vladimirvivien](https://github.com/kubernetes-sigs/e2e-framework/pull/605#issuecomment-7320354680): <i>"Thanks for catching this and adding unit tests for goBinDir!"</i> |
+| [gestaogovbr/Ro-dou](https://github.com/gestaogovbr/Ro-dou) | [fix: define securityContext dos pods do Airflow no Helm](https://github.com/gestaogovbr/Ro-dou/pull/380) | 2026-12-01 | [@edulauer](https://github.com/edulauer) |  |
+| [tsuru/terraform-provider-tsuru](https://github.com/tsuru/terraform-provider-tsuru) | [fix: report non-API errors from all retried tsuru calls](https://github.com/tsuru/terraform-provider-tsuru/pull/105) | 2026-12-01 | [@jbragagnolo](https://github.com/jbragagnolo) |  |
+| [tsuru/terraform-provider-tsuru](https://github.com/tsuru/terraform-provider-tsuru) | [feat: add tsuru_pool data source](https://github.com/tsuru/terraform-provider-tsuru/pull/102) | 2026-12-01 | [@wpjunior](https://github.com/wpjunior) |  |
 | [fluent-plugins-nursery/fluent-plugin-cloudwatch-logs](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs) | [Fix losing a whole chunk when a log group or stream name is not a string](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/298) | 2026-12-01 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/298#pullrequestreview-5855545696): <i>"Thanks for the fix."</i> |
 | [fluent-plugins-nursery/fluent-plugin-concat](https://github.com/fluent-plugins-nursery/fluent-plugin-concat) | [Fix stream state growing without limit when flush_interval is 0](https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/173) | 2026-12-01 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/173#pullrequestreview-5856256622): <i>"Thanks for the fix."</i> |
 | [proxmoxer/proxmoxer](https://github.com/proxmoxer/proxmoxer) | [Fix Tasks.decode_log for log pages that do not start at line 1](https://github.com/proxmoxer/proxmoxer/pull/233) | 2026-11-30 | [@jhollowe](https://github.com/jhollowe) |  |
@@ -317,26 +327,18 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [OHF-Voice/wyoming](https://github.com/OHF-Voice/wyoming) | [fix(audio): convert unsigned 8-bit audio to signed before mixing and resampling](https://github.com/OHF-Voice/wyoming/pull/72) | 2026-11-30 | [@synesthesiam](https://github.com/synesthesiam) |  |
 | [tsuru/tsuru-client](https://github.com/tsuru/tsuru-client) | [fix: print an empty JSON array for empty lists with --json](https://github.com/tsuru/tsuru-client/pull/285) | 2026-11-30 | [@wpjunior](https://github.com/wpjunior) |  |
 | [PrefectHQ/terraform-provider-prefect](https://github.com/PrefectHQ/terraform-provider-prefect) | [fix: return when the account or deployment client cannot be created](https://github.com/PrefectHQ/terraform-provider-prefect/pull/737) | 2026-11-30 | [@mitchnielsen](https://github.com/mitchnielsen) | 🙏 [@mitchnielsen](https://github.com/PrefectHQ/terraform-provider-prefect/pull/737#pullrequestreview-6119237911): <i>"thanks for this!"</i> |
-| <img src="badges/fec5b9ebc5575a4c.svg" alt="KEDA ecosystem: not the main KEDA repository" title="KEDA ecosystem: not the main KEDA repository"><br>[kedacore/charts](https://github.com/kedacore/charts) | [docs(http-add-on): document priorityClassName and interceptor.watchNamespace](https://github.com/kedacore/charts/pull/927) | 2026-11-30 | [@linkvt](https://github.com/linkvt) | 🙏 [@linkvt](https://github.com/kedacore/charts/pull/927#issuecomment-6735779231): <i>"Hi, thanks for the docs change!"</i> |
-| <img src="badges/fec5b9ebc5575a4c.svg" alt="KEDA ecosystem: not the main KEDA repository" title="KEDA ecosystem: not the main KEDA repository"><br>[kedacore/charts](https://github.com/kedacore/charts) | [fix(http-add-on): keep per-component keys out of the shared securityContext](https://github.com/kedacore/charts/pull/931) | 2026-11-30 | [@linkvt](https://github.com/linkvt) |  |
-| <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluentd-kubernetes-daemonset](https://github.com/fluent/fluentd-kubernetes-daemonset) | [Fix cloudwatch retention_in_days being 0 when RETENTION_IN_DAYS is unset](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1707) | 2026-11-30 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1707#pullrequestreview-6109976367): <i>"Thanks for reverting the two generated files."</i> |
-| <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluentd-kubernetes-daemonset](https://github.com/fluent/fluentd-kubernetes-daemonset) | [Fix azureblob, s3 and cloudwatch settings that are empty when unset](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1703) | 2026-11-30 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1703#pullrequestreview-6010448616): <i>"Thanks for the fix."</i> |
-| [fluent-plugins-nursery/fluent-plugin-remote_syslog](https://github.com/fluent-plugins-nursery/fluent-plugin-remote_syslog) | [Stop sending messages to the local host when a host placeholder expands to an empty string](https://github.com/fluent-plugins-nursery/fluent-plugin-remote_syslog/pull/97) | 2026-11-30 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent-plugins-nursery/fluent-plugin-remote_syslog/pull/97#pullrequestreview-6010602904): <i>"Thank you for the fix."</i> |
-| [fluent-plugins-nursery/fluent-plugin-cloudwatch-logs](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs) | [Fix chunks dropped when ${tag} is a tag that looks like a path](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/313) | 2026-11-30 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/313#pullrequestreview-6010968103): <i>"Thank you for this fix."</i> |
-| <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluent-operator](https://github.com/fluent/fluent-operator) | [fix(fluentbit): render structuredMetadataKeys of the Loki output as structured_metadata_map_keys](https://github.com/fluent/fluent-operator/pull/2150) | 2026-11-29 | [@joshuabaird](https://github.com/joshuabaird) | 🙏 [@joshuabaird](https://github.com/fluent/fluent-operator/pull/2150#pullrequestreview-6104876947): <i>"Thanks for the fix and the detailed write-up."</i> |
-| <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluent-operator](https://github.com/fluent/fluent-operator) | [fix(fluentd): render respondsWithEmptyImg as respond_with_empty_img](https://github.com/fluent/fluent-operator/pull/2139) | 2026-11-29 | [@joshuabaird](https://github.com/joshuabaird) | 🙏 [@joshuabaird](https://github.com/fluent/fluent-operator/pull/2139#pullrequestreview-6104824809): <i>"LGTM, thanks for the fix."</i> |
 
-[All 511 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 519 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 353 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 342 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 31 in 15 repos
 - Official CNCF Incubating: 7 in 4 repos
 - Official CNCF Sandbox: 13 in 5 repos
-- CNCF ecosystem: 110 in 59 repos
-- Other: 192 in 124 repos
+- CNCF ecosystem: 108 in 59 repos
+- Other: 183 in 123 repos
 
 <!--END_SECTION:activity-->
 

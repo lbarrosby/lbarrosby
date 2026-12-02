@@ -1583,6 +1583,10 @@
   "merged_by": "edulauer",
   "thanks": null
  },
+ "https://github.com/gestaogovbr/Ro-dou/pull/380": {
+  "merged_by": "edulauer",
+  "thanks": null
+ },
  "https://github.com/gestaogovbr/Ro-dou/pull/381": {
   "merged_by": "edulauer",
   "thanks": null
@@ -2116,6 +2120,18 @@
   "thanks": null
  },
  "https://github.com/kubernetes-sigs/dra-example-driver/pull/298": {
+  "merged_by": "kubernetes-prow[bot]",
+  "thanks": null
+ },
+ "https://github.com/kubernetes-sigs/e2e-framework/pull/605": {
+  "merged_by": "kubernetes-prow[bot]",
+  "thanks": {
+   "login": "vladimirvivien",
+   "quote": "Thanks for catching this and adding unit tests for goBinDir!",
+   "url": "https://github.com/kubernetes-sigs/e2e-framework/pull/605#issuecomment-7320354680"
+  }
+ },
+ "https://github.com/kubernetes-sigs/e2e-framework/pull/607": {
   "merged_by": "kubernetes-prow[bot]",
   "thanks": null
  },
@@ -2871,6 +2887,18 @@
   "merged_by": "samber",
   "thanks": null
  },
+ "https://github.com/samber/awesome-prometheus-alerts/pull/672": {
+  "merged_by": "samber",
+  "thanks": null
+ },
+ "https://github.com/samber/awesome-prometheus-alerts/pull/673": {
+  "merged_by": "samber",
+  "thanks": null
+ },
+ "https://github.com/samber/awesome-prometheus-alerts/pull/675": {
+  "merged_by": "samber",
+  "thanks": null
+ },
  "https://github.com/sentry-kubernetes/charts/pull/2327": {
   "merged_by": "Mokto",
   "thanks": null
@@ -3077,6 +3105,14 @@
  },
  "https://github.com/tsuru/charts/pull/55": {
   "merged_by": "ravilock",
+  "thanks": null
+ },
+ "https://github.com/tsuru/terraform-provider-tsuru/pull/102": {
+  "merged_by": "wpjunior",
+  "thanks": null
+ },
+ "https://github.com/tsuru/terraform-provider-tsuru/pull/105": {
+  "merged_by": "jbragagnolo",
   "thanks": null
  },
  "https://github.com/tsuru/terraform-provider-tsuru/pull/98": {
