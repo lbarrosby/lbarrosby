@@ -2511,6 +2511,10 @@
   "merged_by": "mergify[bot]",
   "thanks": null
  },
+ "https://github.com/openebs/lvm-localpv/pull/537": {
+  "merged_by": "mergify[bot]",
+  "thanks": null
+ },
  "https://github.com/openebs/lvm-localpv/pull/538": {
   "merged_by": "mergify[bot]",
   "thanks": {

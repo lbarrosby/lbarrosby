@@ -203,7 +203,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/73c329efca804054.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/bfa9057bc4d022bf.svg" alt="Upstream PRs"> <img src="badges/a8227746e62b04c9.svg" alt="Merged"> <img src="badges/d337a1642d384598.svg" alt="Projects"> <img src="badges/009f701e2c07284f.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/8affa4d04d3bfc2b.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/73c329efca804054.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/bfa9057bc4d022bf.svg" alt="Upstream PRs"> <img src="badges/910a572cc9a8d3d5.svg" alt="Merged"> <img src="badges/d337a1642d384598.svg" alt="Projects"> <img src="badges/009f701e2c07284f.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/8affa4d04d3bfc2b.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -251,7 +251,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 553 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 554 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 19 merged in 8 repos</summary>
 
@@ -308,10 +308,11 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 519 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 520 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| <img src="badges/538cd57f124b2e61.svg" alt="OpenEBS ecosystem: not the main OpenEBS repository" title="OpenEBS ecosystem: not the main OpenEBS repository"><br>[openebs/lvm-localpv](https://github.com/openebs/lvm-localpv) | [fix(lvmnode): report volume groups that hold an inactive thin pool](https://github.com/openebs/lvm-localpv/pull/537) | 2026-12-02 | bot |  |
 | [samber/awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) | [feat(rules): add Kyverno alerts](https://github.com/samber/awesome-prometheus-alerts/pull/672) | 2026-12-01 | [@samber](https://github.com/samber) |  |
 | [samber/awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) | [fix(rules): match the OpenTelemetry Collector enqueue failure counters](https://github.com/samber/awesome-prometheus-alerts/pull/675) | 2026-12-01 | [@samber](https://github.com/samber) |  |
 | [samber/awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) | [feat(rules): add CloudNativePG alerts](https://github.com/samber/awesome-prometheus-alerts/pull/673) | 2026-12-01 | [@samber](https://github.com/samber) |  |
@@ -326,18 +327,17 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [tsuru/terraform-provider-tsuru](https://github.com/tsuru/terraform-provider-tsuru) | [fix: drop tsuru_app_cname and tsuru_app_router from state when removed outside terraform](https://github.com/tsuru/terraform-provider-tsuru/pull/98) | 2026-11-30 | [@ravilock](https://github.com/ravilock) |  |
 | [OHF-Voice/wyoming](https://github.com/OHF-Voice/wyoming) | [fix(audio): convert unsigned 8-bit audio to signed before mixing and resampling](https://github.com/OHF-Voice/wyoming/pull/72) | 2026-11-30 | [@synesthesiam](https://github.com/synesthesiam) |  |
 | [tsuru/tsuru-client](https://github.com/tsuru/tsuru-client) | [fix: print an empty JSON array for empty lists with --json](https://github.com/tsuru/tsuru-client/pull/285) | 2026-11-30 | [@wpjunior](https://github.com/wpjunior) |  |
-| [PrefectHQ/terraform-provider-prefect](https://github.com/PrefectHQ/terraform-provider-prefect) | [fix: return when the account or deployment client cannot be created](https://github.com/PrefectHQ/terraform-provider-prefect/pull/737) | 2026-11-30 | [@mitchnielsen](https://github.com/mitchnielsen) | 🙏 [@mitchnielsen](https://github.com/PrefectHQ/terraform-provider-prefect/pull/737#pullrequestreview-6119237911): <i>"thanks for this!"</i> |
 
-[All 519 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 520 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 342 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 341 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 31 in 15 repos
 - Official CNCF Incubating: 7 in 4 repos
 - Official CNCF Sandbox: 13 in 5 repos
-- CNCF ecosystem: 108 in 59 repos
+- CNCF ecosystem: 107 in 59 repos
 - Other: 183 in 123 repos
 
 <!--END_SECTION:activity-->
