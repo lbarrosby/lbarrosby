@@ -1972,13 +1972,13 @@
 "org": "opentelekomcloud",
 "title": "[Fix] SMN: remove deleted subscriptions and message templates from state on read",
 "url": "https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud/pull/3633",
-"status": "open",
+"status": "merged",
 "level": "other",
 "project": "",
 "scope": "",
 "opened": "2026-11-14",
-"merged": "",
-"merged_by": "",
+"merged": "2026-12-03",
+"merged_by": "bot",
 "thanks_by": "",
 "thanks": "",
 "thanks_url": ""
@@ -7920,22 +7920,6 @@
 "thanks_url": ""
 },
 {
-"repo": "OHF-Voice/piper1-gpl",
-"org": "OHF-Voice",
-"title": "Put the --sentence-silence pause between lines of input too",
-"url": "https://github.com/OHF-Voice/piper1-gpl/pull/354",
-"status": "open",
-"level": "other",
-"project": "",
-"scope": "",
-"opened": "2026-11-07",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
-},
-{
 "repo": "Comfy-Org/ComfyUI",
 "org": "Comfy-Org",
 "title": "Honor --disable-metadata in Save WEBM and Save SVG",
@@ -11936,22 +11920,6 @@
 "thanks_url": ""
 },
 {
-"repo": "DataDog/integrations-extras",
-"org": "DataDog",
-"title": "Add vLLM Production Stack integration",
-"url": "https://github.com/DataDog/integrations-extras/pull/3272",
-"status": "open",
-"level": "other",
-"project": "",
-"scope": "",
-"opened": "2026-11-05",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
-},
-{
 "repo": "kubernetes-sigs/aws-ebs-csi-driver",
 "org": "kubernetes-sigs",
 "title": "Honor leaderElection values for csi-resizer and allow lease tuning in the chart schema",
@@ -11984,22 +11952,6 @@
 "thanks_url": ""
 },
 {
-"repo": "DataDog/integrations-extras",
-"org": "DataDog",
-"title": "Add Volcano integration",
-"url": "https://github.com/DataDog/integrations-extras/pull/3271",
-"status": "open",
-"level": "other",
-"project": "",
-"scope": "",
-"opened": "2026-11-05",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
-},
-{
 "repo": "argoproj/argo-helm",
 "org": "argoproj",
 "title": "fix(argo-cd): render server.service.externalIPs as a list",
@@ -12011,22 +11963,6 @@
 "opened": "2026-11-05",
 "merged": "2026-11-07",
 "merged_by": "tico24",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
-},
-{
-"repo": "DataDog/integrations-extras",
-"org": "DataDog",
-"title": "Add Hugging Face TEI integration",
-"url": "https://github.com/DataDog/integrations-extras/pull/3270",
-"status": "open",
-"level": "other",
-"project": "",
-"scope": "",
-"opened": "2026-11-05",
-"merged": "",
-"merged_by": "",
 "thanks_by": "",
 "thanks": "",
 "thanks_url": ""

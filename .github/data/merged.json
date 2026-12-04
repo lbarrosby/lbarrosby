@@ -2635,6 +2635,10 @@
   "merged_by": "otc-zuul-prod[bot]",
   "thanks": null
  },
+ "https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud/pull/3633": {
+  "merged_by": "otc-zuul-prod[bot]",
+  "thanks": null
+ },
  "https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud/pull/3636": {
   "merged_by": "otc-zuul-prod[bot]",
   "thanks": null
