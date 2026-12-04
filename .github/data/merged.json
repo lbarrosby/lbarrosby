@@ -2075,6 +2075,10 @@
   "merged_by": "kubernetes-prow[bot]",
   "thanks": null
  },
+ "https://github.com/kubernetes-sigs/aws-ebs-csi-driver/pull/3101": {
+  "merged_by": "kubernetes-prow[bot]",
+  "thanks": null
+ },
  "https://github.com/kubernetes-sigs/cluster-inventory-api/pull/100": {
   "merged_by": "kubernetes-prow[bot]",
   "thanks": {
@@ -2640,6 +2644,10 @@
   "thanks": null
  },
  "https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud/pull/3636": {
+  "merged_by": "otc-zuul-prod[bot]",
+  "thanks": null
+ },
+ "https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud/pull/3645": {
   "merged_by": "otc-zuul-prod[bot]",
   "thanks": null
  },
