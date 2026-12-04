@@ -203,7 +203,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/85e4c44247f78030.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/996c55749891982a.svg" alt="Upstream PRs"> <img src="badges/5963ee221145d0ee.svg" alt="Merged"> <img src="badges/d337a1642d384598.svg" alt="Projects"> <img src="badges/009f701e2c07284f.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/8affa4d04d3bfc2b.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/85e4c44247f78030.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/996c55749891982a.svg" alt="Upstream PRs"> <img src="badges/3d3b5f2d86281cfc.svg" alt="Merged"> <img src="badges/d337a1642d384598.svg" alt="Projects"> <img src="badges/009f701e2c07284f.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/4d76684ed57e1664.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -252,7 +252,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 557 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 559 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 19 merged in 8 repos</summary>
 
@@ -309,10 +309,12 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 523 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 525 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| [aziontech/lib](https://github.com/aziontech/lib) | [fix(utils): keep '=' in cookie values in parseRequest](https://github.com/aziontech/lib/pull/495) | 2026-12-04 | [@jose-filho-azion](https://github.com/jose-filho-azion) | 🙏 [@jose-filho-azion](https://github.com/aziontech/lib/pull/495#issuecomment-7422662124): <i>"'Thanks for the contribution!"</i> |
+| [aziontech/lib](https://github.com/aziontech/lib) | [fix(utils): treat paths with a dot in a parent segment as routes](https://github.com/aziontech/lib/pull/494) | 2026-12-04 | [@jose-filho-azion](https://github.com/jose-filho-azion) | 🙏 [@jose-filho-azion](https://github.com/aziontech/lib/pull/494#issuecomment-7422634593): <i>"'Thanks for the contribution!"</i> |
 | <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/aws-ebs-csi-driver](https://github.com/kubernetes-sigs/aws-ebs-csi-driver) | [Honor leaderElection values for csi-resizer and allow lease tuning in the chart schema](https://github.com/kubernetes-sigs/aws-ebs-csi-driver/pull/3101) | 2026-12-04 | bot |  |
 | [opentelekomcloud/terraform-provider-opentelekomcloud](https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud) | [[Fix] CFW: remove deleted address and service groups from state on read](https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud/pull/3645) | 2026-12-04 | bot |  |
 | [opentelekomcloud/terraform-provider-opentelekomcloud](https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud) | [[Fix] SMN: remove deleted subscriptions and message templates from state on read](https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud/pull/3633) | 2026-12-03 | bot |  |
@@ -326,20 +328,18 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [tsuru/terraform-provider-tsuru](https://github.com/tsuru/terraform-provider-tsuru) | [fix: report non-API errors from all retried tsuru calls](https://github.com/tsuru/terraform-provider-tsuru/pull/105) | 2026-12-01 | [@jbragagnolo](https://github.com/jbragagnolo) |  |
 | [tsuru/terraform-provider-tsuru](https://github.com/tsuru/terraform-provider-tsuru) | [feat: add tsuru_pool data source](https://github.com/tsuru/terraform-provider-tsuru/pull/102) | 2026-12-01 | [@wpjunior](https://github.com/wpjunior) |  |
 | [fluent-plugins-nursery/fluent-plugin-cloudwatch-logs](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs) | [Fix losing a whole chunk when a log group or stream name is not a string](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/298) | 2026-12-01 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/pull/298#pullrequestreview-5855545696): <i>"Thanks for the fix."</i> |
-| [fluent-plugins-nursery/fluent-plugin-concat](https://github.com/fluent-plugins-nursery/fluent-plugin-concat) | [Fix stream state growing without limit when flush_interval is 0](https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/173) | 2026-12-01 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/173#pullrequestreview-5856256622): <i>"Thanks for the fix."</i> |
-| [proxmoxer/proxmoxer](https://github.com/proxmoxer/proxmoxer) | [Fix Tasks.decode_log for log pages that do not start at line 1](https://github.com/proxmoxer/proxmoxer/pull/233) | 2026-11-30 | [@jhollowe](https://github.com/jhollowe) |  |
 
-[All 523 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 525 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 334 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 332 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 31 in 15 repos
 - Official CNCF Incubating: 7 in 4 repos
 - Official CNCF Sandbox: 13 in 5 repos
 - CNCF ecosystem: 106 in 58 repos
-- Other: 177 in 122 repos
+- Other: 175 in 121 repos
 
 <!--END_SECTION:activity-->
 
