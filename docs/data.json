@@ -10384,22 +10384,6 @@
 "thanks_url": ""
 },
 {
-"repo": "sergelogvinov/helm-charts",
-"org": "sergelogvinov",
-"title": "fix(mongodb-backup): apply podLabels to job pods",
-"url": "https://github.com/sergelogvinov/helm-charts/pull/541",
-"status": "open",
-"level": "other",
-"project": "",
-"scope": "",
-"opened": "2026-11-06",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
-},
-{
 "repo": "fluent/fluentd-kubernetes-daemonset",
 "org": "fluent",
 "title": "Fix kafka, kafka2 and kinesis settings that are empty when unset",
