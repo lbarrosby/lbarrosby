@@ -1399,6 +1399,14 @@
    "url": "https://github.com/fluent/fluent-plugin-kafka/pull/638#pullrequestreview-6010616344"
   }
  },
+ "https://github.com/fluent/fluent-plugin-kafka/pull/639": {
+  "merged_by": "Watson1978",
+  "thanks": {
+   "login": "Watson1978",
+   "quote": "Thanks for the fix.",
+   "url": "https://github.com/fluent/fluent-plugin-kafka/pull/639#pullrequestreview-6010668423"
+  }
+ },
  "https://github.com/fluent/fluent-plugin-opensearch/pull/201": {
   "merged_by": "Watson1978",
   "thanks": {
@@ -1531,12 +1539,28 @@
    "url": "https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1699#issuecomment-6680727316"
   }
  },
+ "https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1702": {
+  "merged_by": "Watson1978",
+  "thanks": {
+   "login": "Watson1978",
+   "quote": "Thanks for reverting the generated files.",
+   "url": "https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1702#pullrequestreview-6109882303"
+  }
+ },
  "https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1703": {
   "merged_by": "Watson1978",
   "thanks": {
    "login": "Watson1978",
    "quote": "Thanks for the fix.",
    "url": "https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1703#pullrequestreview-6010448616"
+  }
+ },
+ "https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1706": {
+  "merged_by": "Watson1978",
+  "thanks": {
+   "login": "Watson1978",
+   "quote": "Thanks for reverting the generated files.",
+   "url": "https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1706#pullrequestreview-6109962802"
   }
  },
  "https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1707": {
@@ -1593,6 +1617,14 @@
    "login": "Watson1978",
    "quote": "Thanks for the fix.",
    "url": "https://github.com/fluent/fluentd/pull/5635#pullrequestreview-5913937246"
+  }
+ },
+ "https://github.com/fluent/fluentd/pull/5636": {
+  "merged_by": "Watson1978",
+  "thanks": {
+   "login": "Watson1978",
+   "quote": "Thank you for the fix and the clear reproduction.",
+   "url": "https://github.com/fluent/fluentd/pull/5636#pullrequestreview-5914013583"
   }
  },
  "https://github.com/gestaogovbr/Ro-dou/pull/379": {
