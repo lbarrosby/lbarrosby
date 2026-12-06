@@ -8480,22 +8480,6 @@
 "thanks_url": ""
 },
 {
-"repo": "bitnami/charts",
-"org": "bitnami",
-"title": "[bitnami/mongodb] Render commonAnnotations on the NetworkPolicy",
-"url": "https://github.com/bitnami/charts/pull/36645",
-"status": "open",
-"level": "other",
-"project": "",
-"scope": "",
-"opened": "2026-11-07",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
-},
-{
 "repo": "crossplane-contrib/provider-helm",
 "org": "crossplane-contrib",
 "title": "fix(release): report a release available right after upgrading it",
