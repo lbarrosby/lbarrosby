@@ -83,6 +83,14 @@
   "merged_by": "Flux159",
   "thanks": null
  },
+ "https://github.com/Flux159/mcp-server-kubernetes/pull/400": {
+  "merged_by": "rr-paras-patel",
+  "thanks": {
+   "login": "rr-paras-patel",
+   "quote": "Thanks for the fix, the owner-reference lookup is the right approach.",
+   "url": "https://github.com/Flux159/mcp-server-kubernetes/pull/400#issuecomment-6889050365"
+  }
+ },
  "https://github.com/MagaluCloud/terraform-provider-mgc/pull/328": {
   "merged_by": "alanfranciscos",
   "thanks": null
@@ -709,6 +717,10 @@
  },
  "https://github.com/czerwonk/junos_exporter/pull/411": {
   "merged_by": "czerwonk",
+  "thanks": null
+ },
+ "https://github.com/dbt-labs/terraform-provider-dbtcloud/pull/797": {
+  "merged_by": "majalegac",
   "thanks": null
  },
  "https://github.com/deliveryhero/helm-charts/pull/819": {
@@ -2355,6 +2367,14 @@
   "merged_by": "AkihiroSuda",
   "thanks": null
  },
+ "https://github.com/lima-vm/lima/pull/5746": {
+  "merged_by": "AkihiroSuda",
+  "thanks": {
+   "login": "jandubois",
+   "quote": "Thanks, LGTM I think the two checks with if kubeconfig!= '' in this file will now…",
+   "url": "https://github.com/lima-vm/lima/pull/5746#pullrequestreview-5909268682"
+  }
+ },
  "https://github.com/lima-vm/lima/pull/5747": {
   "merged_by": "jandubois",
   "thanks": {
@@ -2822,6 +2842,14 @@
  "https://github.com/prometheus-community/helm-charts/pull/7544": {
   "merged_by": "monotek",
   "thanks": null
+ },
+ "https://github.com/prometheus-community/helm-charts/pull/7545": {
+  "merged_by": "andriikushch",
+  "thanks": {
+   "login": "andriikushch",
+   "quote": "Hi and @somaz94 👋 Thanks for the clean PR!",
+   "url": "https://github.com/prometheus-community/helm-charts/pull/7545#issuecomment-7099186162"
+  }
  },
  "https://github.com/prometheus-community/helm-charts/pull/7562": {
   "merged_by": "zeritti",
