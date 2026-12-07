@@ -1776,22 +1776,6 @@
 "thanks_url": "https://github.com/nicolargo/glances/pull/3851#issuecomment-6891361974"
 },
 {
-"repo": "influxdata/telegraf",
-"org": "influxdata",
-"title": "fix(inputs.mdstat): Report the first component of inactive arrays",
-"url": "https://github.com/influxdata/telegraf/pull/20146",
-"status": "open",
-"level": "other",
-"project": "",
-"scope": "",
-"opened": "2026-11-14",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
-},
-{
 "repo": "nektos/act",
 "org": "nektos",
 "title": "fix(runner): skip whitespace-only values when masking secrets",
@@ -5940,16 +5924,16 @@
 "org": "kubernetes-sigs",
 "title": "🐛 (API): bind the fallback flags of external plugins so the user args can be parsed",
 "url": "https://github.com/kubernetes-sigs/kubebuilder/pull/6169",
-"status": "open",
+"status": "merged",
 "level": "ecosystem",
 "project": "Kubernetes",
 "scope": "sig",
 "opened": "2026-11-08",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
+"merged": "2026-12-07",
+"merged_by": "bot",
+"thanks_by": "camilamacedo86",
+"thanks": "Thank you so much!!!",
+"thanks_url": "https://github.com/kubernetes-sigs/kubebuilder/pull/6169#issuecomment-6859785651"
 },
 {
 "repo": "knative/eventing",

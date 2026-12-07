@@ -507,14 +507,15 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/85e4c44247f78030.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/972ab99c1c16d9b8.svg" alt="Upstream PRs"> <img src="badges/1444d471081cf9f9.svg" alt="Merged"> <img src="badges/5ed81f0de4b4af71.svg" alt="Projects"> <img src="badges/af40d47c8e3ab0e7.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/308ca93800af6100.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/a7189b7afee19432.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/cbac743eeabe52ca.svg" alt="Upstream PRs"> <img src="badges/b2c91696b5c0003e.svg" alt="Merged"> <img src="badges/9ca09e303ca50f3d.svg" alt="Projects"> <img src="badges/af40d47c8e3ab0e7.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/72018f7771e716fe.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
-38 pull requests merged across 15 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
+39 pull requests merged across 15 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
 
 | Repository | Pull request | Merged | Approved by |
 |---|---|---|---|
+| [kubernetes-sigs/kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) <sub>SIG subproject</sub> | [🐛 (API): bind the fallback flags of external plugins so the user args can be parsed](https://github.com/kubernetes-sigs/kubebuilder/pull/6169) | 2026-12-07 |  |
 | [kubernetes-sigs/aws-ebs-csi-driver](https://github.com/kubernetes-sigs/aws-ebs-csi-driver) <sub>SIG subproject</sub> | [Honor leaderElection values for csi-resizer and allow lease tuning in the chart schema](https://github.com/kubernetes-sigs/aws-ebs-csi-driver/pull/3101) | 2026-12-04 | [@ConnorJC3](https://github.com/ConnorJC3) |
 | [kubernetes-sigs/e2e-framework](https://github.com/kubernetes-sigs/e2e-framework) <sub>SIG subproject</sub> | [conditions: wait for observed generation in DaemonSetReady](https://github.com/kubernetes-sigs/e2e-framework/pull/607) | 2026-12-01 | [@vladimirvivien](https://github.com/vladimirvivien) |
 | [kubernetes-sigs/e2e-framework](https://github.com/kubernetes-sigs/e2e-framework) <sub>SIG subproject</sub> | [utils: use go env to find the go install directory](https://github.com/kubernetes-sigs/e2e-framework/pull/605) | 2026-12-01 | [@vladimirvivien](https://github.com/vladimirvivien) |
@@ -556,7 +557,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 568 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 569 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 20 merged in 8 repos</summary>
 
@@ -615,10 +616,11 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 532 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 533 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) | [🐛 (API): bind the fallback flags of external plugins so the user args can be parsed](https://github.com/kubernetes-sigs/kubebuilder/pull/6169) | 2026-12-07 | bot | 🙏 [@camilamacedo86](https://github.com/kubernetes-sigs/kubebuilder/pull/6169#issuecomment-6859785651): <i>"Thank you so much!!!"</i> |
 | [dbt-labs/terraform-provider-dbtcloud](https://github.com/dbt-labs/terraform-provider-dbtcloud) | [fix: remove databricks and spark credentials from state on 404](https://github.com/dbt-labs/terraform-provider-dbtcloud/pull/797) | 2026-12-07 | [@majalegac](https://github.com/majalegac) |  |
 | <img src="badges/9de60dc7c3e0f898.svg" alt="Prometheus ecosystem: not the main Prometheus repository" title="Prometheus ecosystem: not the main Prometheus repository"><br>[prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) | [[prometheus-yet-another-cloudwatch-exporter] Add dnsPolicy and dnsConfig](https://github.com/prometheus-community/helm-charts/pull/7545) | 2026-12-07 | [@andriikushch](https://github.com/andriikushch) | 🙏 [@andriikushch](https://github.com/prometheus-community/helm-charts/pull/7545#issuecomment-7099186162): <i>"Hi and @somaz94 👋 Thanks for the clean PR!"</i> |
 | [Flux159/mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes) | [fix: find the jobs of a cronjob in kubectl_logs](https://github.com/Flux159/mcp-server-kubernetes/pull/400) | 2026-12-07 | [@rr-paras-patel](https://github.com/rr-paras-patel) | 🙏 [@rr-paras-patel](https://github.com/Flux159/mcp-server-kubernetes/pull/400#issuecomment-6889050365): <i>"Thanks for the fix, the owner-reference lookup is the right approach."</i> |
@@ -633,19 +635,18 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [opentelekomcloud/terraform-provider-opentelekomcloud](https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud) | [[Fix] SMN: remove deleted subscriptions and message templates from state on read](https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud/pull/3633) | 2026-12-03 | bot |  |
 | <img src="badges/538cd57f124b2e61.svg" alt="OpenEBS ecosystem: not the main OpenEBS repository" title="OpenEBS ecosystem: not the main OpenEBS repository"><br>[openebs/lvm-localpv](https://github.com/openebs/lvm-localpv) | [fix(lvmnode): report volume groups that hold an inactive thin pool](https://github.com/openebs/lvm-localpv/pull/537) | 2026-12-02 | bot |  |
 | [samber/awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) | [feat(rules): add Kyverno alerts](https://github.com/samber/awesome-prometheus-alerts/pull/672) | 2026-12-01 | [@samber](https://github.com/samber) |  |
-| [samber/awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) | [fix(rules): match the OpenTelemetry Collector enqueue failure counters](https://github.com/samber/awesome-prometheus-alerts/pull/675) | 2026-12-01 | [@samber](https://github.com/samber) |  |
 
-[All 532 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 533 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 321 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 319 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 30 in 14 repos
 - Official CNCF Incubating: 6 in 4 repos
 - Official CNCF Sandbox: 13 in 5 repos
-- CNCF ecosystem: 102 in 56 repos
-- Other: 170 in 117 repos
+- CNCF ecosystem: 101 in 55 repos
+- Other: 169 in 116 repos
 
 <!--END_SECTION:activity-->
 

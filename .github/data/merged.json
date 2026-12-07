@@ -2299,6 +2299,14 @@
    "url": "https://github.com/kubernetes-sigs/kubebuilder/pull/6168#issuecomment-6799462991"
   }
  },
+ "https://github.com/kubernetes-sigs/kubebuilder/pull/6169": {
+  "merged_by": "kubernetes-prow[bot]",
+  "thanks": {
+   "login": "camilamacedo86",
+   "quote": "Thank you so much!!!",
+   "url": "https://github.com/kubernetes-sigs/kubebuilder/pull/6169#issuecomment-6859785651"
+  }
+ },
  "https://github.com/kubernetes-sigs/kubebuilder/pull/6170": {
   "merged_by": "camilamacedo86",
   "thanks": {
