@@ -12,9 +12,9 @@ Contributing upstream across the cloud native ecosystem: CNCF projects like Kube
 
 **Practice exams**
 
-I also write practice exams built from the official exam guides, with an explanation for every option. 350 on Udemy: 121 in English, 103 in Brazilian Portuguese for IT certifications, and 126 for Brazilian civil-service and other exams.
+I also write practice exams built from the official exam guides, with an explanation for every option. 376 on Udemy: 136 in English, 114 in Brazilian Portuguese for IT certifications, and 126 for Brazilian civil-service and other exams.
 
-<details><summary><b>English editions</b> · 121</summary>
+<details><summary><b>English editions</b> · 136</summary>
 
 <details><summary><b>Kubernetes and CNCF</b> · 10</summary>
 
@@ -102,12 +102,14 @@ I also write practice exams built from the official exam guides, with an explana
 - [Professional Cloud DevOps Engineer](https://www.udemy.com/course/google-cloud-devops-engineer-practice-exams-2026/)
 
 </details>
-<details><summary><b>Data and AI</b> · 13</summary>
+<details><summary><b>Data and AI</b> · 15</summary>
 
+- [Claude Architect Professional CCAR-P](https://www.udemy.com/course/claude-architect-professional-ccar-p-practice-exams-2026/)
 - [Claude Certified Architect Foundations](https://www.udemy.com/course/claude-certified-architect-foundations-practice-exams-o/)
 - [Claude Certified Associate CCAO-F](https://www.udemy.com/course/claude-certified-associate-ccao-f-practice-exams-2026/)
 - [Claude Certified Developer CCDV-F](https://www.udemy.com/course/claude-certified-developer-ccdv-f-practice-exams-2026/)
 - [Claude Code in Practice: Knowledge Tests 2026](https://www.udemy.com/course/claude-code-in-practice-knowledge-tests/)
+- [Claude Developer Professional CCDV-P](https://www.udemy.com/course/claude-developer-professional-ccdv-p-practice-exams/)
 - [Databricks Data Engineer Associate](https://www.udemy.com/course/databricks-data-engineer-associate-practice-exams-2026-g/)
 - [Databricks GenAI Engineer Associate](https://www.udemy.com/course/databricks-generative-ai-engineer-associate-practice-exams-2026/)
 - [Gemini CLI and Code Assist in Practice: Test 2026](https://www.udemy.com/course/gemini-cli-and-code-assist-in-practice-test-2026/)
@@ -119,32 +121,45 @@ I also write practice exams built from the official exam guides, with an explana
 - [Splunk Core Certified User SPLK-1001](https://www.udemy.com/course/splunk-core-certified-user-splk-1001-practice-exams-2026/)
 
 </details>
-<details><summary><b>Security and governance</b> · 15</summary>
+<details><summary><b>Security and governance</b> · 27</summary>
 
+- [Check Point CCSA R82 156-215.82](https://www.udemy.com/course/check-point-ccsa-r82-156-215-82-practice-exams-2026/)
 - [Cisco 200-201 CBROPS Cybersecurity](https://www.udemy.com/course/cisco-200-201-cbrops-cybersecurity-practice-exams-2026/)
+- [Cisco 300-715 SISE (ISE)](https://www.udemy.com/course/cisco-300-715-sise-identity-services-engine-practice-exams-2026/)
 - [Cisco 350-701 SCOR CCNP Security](https://www.udemy.com/course/cisco-350-701-scor-ccnp-security-practice-exams-2026/)
 - [Cisco CCST Cybersecurity 100-160](https://www.udemy.com/course/cisco-ccst-cybersecurity-100-160-practice-exams-2026/)
 - [CISM Practice Exams 2026: ISACA 2026 Exam Content Outline](https://www.udemy.com/course/cism-practice-exams-2026-isaca-2026-exam-content-outline/)
 - [CompTIA CySA+ CS0-004](https://www.udemy.com/course/comptia-cysa-cs0-004-practice-exams-2026/)
 - [CompTIA PenTest+ PT0-003](https://www.udemy.com/course/comptia-pentest-pt0-003-practice-exams-2026-j/)
+- [CompTIA SecAI+ CY0-001](https://www.udemy.com/course/comptia-secai-cy0-001-practice-exams-2026/)
 - [CompTIA Security+ SY0-801](https://www.udemy.com/course/comptia-security-sy0-801-practice-exams-2026/)
 - [CompTIA SecurityX CAS-005](https://www.udemy.com/course/securityx-cas-005-comptia-practice-exams-2026/)
 - [EC-Council CEH v13 (312-50)](https://www.udemy.com/course/ceh-v13-312-50-practice-exams-2026-certified-ethical-hacker/)
+- [Fortinet NSE 4 FortiOS 8.0 Administrator](https://www.udemy.com/course/fortinet-nse4-fortios-8-0-administrator-practice-exams-2026/)
+- [Fortinet NSE 7 Secure Networking 7.6](https://www.udemy.com/course/fortinet-nse-7-secure-networking-7-6-architect-practice-exams-2026/)
+- [Fortinet NSE 7 Security Operations 7.6](https://www.udemy.com/course/fortinet-nse-7-security-operations-7-6-architect-practice-exams-2026/)
+- [IAPP AIGP AI Governance Professional](https://www.udemy.com/course/iapp-aigp-ai-governance-professional-practice-tests-2026/)
+- [ISACA AAIA Advanced in AI Audit](https://www.udemy.com/course/isaca-aaia-advanced-in-ai-audit-practice-exams-2026/)
+- [ISACA AAISM AI Security Management](https://www.udemy.com/course/isaca-aaism-advanced-in-ai-security-management-practice-exams-2026/)
 - [ISACA CISA: Practice Exams 2026 (IS Auditor)](https://www.udemy.com/course/isaca-cisa-certified-information-systems-auditor-practice-exams-2026/)
 - [ISACA CRISC: Practice Exams 2026 (IT Risk Management)](https://www.udemy.com/course/isaca-crisc-risk-and-information-systems-control-practice-exams-2026/)
 - [ISC2 CCSP Cloud Security](https://www.udemy.com/course/isc2-ccsp-cloud-security-professional-practice-exams-2026/)
 - [ISC2 Certified in Cybersecurity (CC)](https://www.udemy.com/course/isc2-certified-in-cybersecurity-cc-practice-exams-2026-u/)
 - [ISC2 CISSP](https://www.udemy.com/course/cissp-practice-exams-2026-200-questions-isc2-outline/)
+- [ISC2 CSSLP Secure Software Lifecycle](https://www.udemy.com/course/isc2-csslp-secure-software-lifecycle-practice-exams-2026/)
 - [ISC2 SSCP: Practice Exams 2026 (Security Practitioner)](https://www.udemy.com/course/isc2-sscp-systems-security-certified-practitioner-practice-exams-2026/)
+- [Palo Alto Network Security Professional](https://www.udemy.com/course/palo-alto-networks-network-security-professional-practice-exams-2026/)
+- [Palo Alto NGFW Engineer](https://www.udemy.com/course/palo-alto-networks-ngfw-engineer-practice-exams-2026/)
 
 </details>
-<details><summary><b>Networking and virtualization</b> · 8</summary>
+<details><summary><b>Networking and virtualization</b> · 9</summary>
 
 - [CCNP ENARSI 300-410 v1.1](https://www.udemy.com/course/cisco-ccnp-enarsi-300-410-v1-1-practice-exams-2026/)
 - [CCNP ENCOR 350-401 v1.2](https://www.udemy.com/course/cisco-ccnp-encor-350-401-practice-exams-2026/)
 - [Cisco CCNA 200-301](https://www.udemy.com/course/cisco-ccna-200-301-practice-exams-2026/)
 - [Cisco CCST Networking 100-150](https://www.udemy.com/course/cisco-ccst-networking-100-150-practice-exams-2026/)
 - [CompTIA Network+ N10-009](https://www.udemy.com/course/comptia-network-n10-009-practice-exams-2026-h/)
+- [CWNP CWNA-110 Wireless Network Administrator](https://www.udemy.com/course/cwna-110-wireless-network-administrator-practice-exams-2026/)
 - [Juniper JNCIA-Junos JN0-106](https://www.udemy.com/course/juniper-jncia-junos-jn0-106-practice-exams/)
 - [Juniper JNCIS-ENT JN0-352](https://www.udemy.com/course/juniper-jncis-ent-jn0-352-practice-exams/)
 - [VMware VCP-VVF 2V0-16.25](https://www.udemy.com/course/vmware-vsphere-foundation-9-vcp-vvf-admin-practice-exams/)
@@ -184,7 +199,7 @@ I also write practice exams built from the official exam guides, with an explana
 
 </details>
 
-<details><summary><b>Portuguese editions: IT certifications</b> · 103</summary>
+<details><summary><b>Portuguese editions: IT certifications</b> · 114</summary>
 
 <details><summary><b>Kubernetes and CNCF</b> · 7</summary>
 
@@ -263,11 +278,13 @@ I also write practice exams built from the official exam guides, with an explana
 - [Google Professional Cloud Architect](https://www.udemy.com/course/simulado-google-professional-cloud-architect-em-portugues/)
 
 </details>
-<details><summary><b>Data and AI</b> · 13</summary>
+<details><summary><b>Data and AI</b> · 15</summary>
 
 - [Claude Certified Architect CCAR-F](https://www.udemy.com/course/simulado-claude-certified-architect-ccar-f-em-portugues/)
+- [Claude Certified Architect CCAR-P](https://www.udemy.com/course/simulado-claude-certified-architect-ccar-p-portugues/)
 - [Claude Certified Associate CCAO-F](https://www.udemy.com/course/simulado-claude-certified-associate-ccao-f-em-portugues/)
 - [Claude Certified Developer CCDV-F](https://www.udemy.com/course/simulado-claude-certified-developer-ccdv-f-em-portugues/)
+- [Claude Certified Developer CCDV-P](https://www.udemy.com/course/simulado-claude-certified-developer-ccdv-p-portugues/)
 - [Claude Code na Prática: Simulado de Conhecimento](https://www.udemy.com/course/simulado-claude-code-na-pratica-conhecimento/)
 - [Codex na Prática: Teste de Conhecimento](https://www.udemy.com/course/codex-na-pratica-teste-de-conhecimento-2026/)
 - [Databricks Data Engineer Associate](https://www.udemy.com/course/simulado-databricks-data-engineer-associate-em-portugues/)
@@ -280,9 +297,10 @@ I also write practice exams built from the official exam guides, with an explana
 - [Splunk Core Certified User SPLK-1001](https://www.udemy.com/course/simulado-splunk-core-certified-user-splk-1001-em-portugues/)
 
 </details>
-<details><summary><b>Security and governance</b> · 13</summary>
+<details><summary><b>Security and governance</b> · 22</summary>
 
 - [CEH v13 312-50 2026: Ethical Hacker](https://www.udemy.com/course/simulado-ceh-v13-312-50-2026-ethical-hacker-em-portugues/)
+- [Check Point CCSA R82 156-215.82](https://www.udemy.com/course/simulado-checkpoint-ccsa-r82-156-215-82-portugues/)
 - [Cisco 200-201 CBROPS Cybersecurity](https://www.udemy.com/course/simulado-cisco-200-201-cbrops-cybersecurity-portugues/)
 - [Cisco 350-701 SCOR CCNP Security](https://www.udemy.com/course/simulado-cisco-350-701-scor-ccnp-security-portugues/)
 - [Cisco CCST Cybersecurity 100-160](https://www.udemy.com/course/simulado-cisco-ccst-cybersecurity-100-160-em-portugues/)
@@ -290,11 +308,19 @@ I also write practice exams built from the official exam guides, with an explana
 - [CISSP 2026: ISC2](https://www.udemy.com/course/simulado-cissp-2026-isc2-em-portugues/)
 - [CompTIA CySA+ CS0-004](https://www.udemy.com/course/simulado-comptia-cysa-cs0-004-2026-em-portugues/)
 - [CompTIA PenTest+ PT0-003](https://www.udemy.com/course/simulado-comptia-pentest-pt0-003-2026-em-portugues/)
+- [CompTIA SecAI+ CY0-001](https://www.udemy.com/course/simulado-comptia-secai-cy0-001-seguranca-ia-portugues/)
 - [CompTIA Security+ SY0-801](https://www.udemy.com/course/simulado-comptia-security-sy0-801-2026-em-portugues/)
 - [CompTIA SecurityX CAS-005](https://www.udemy.com/course/simulado-comptia-securityx-cas-005-portugues/)
+- [Fortinet NSE 4 FortiOS 8.0](https://www.udemy.com/course/simulado-fortinet-nse4-fortios-8-0-administrator-portugues/)
+- [Fortinet NSE 7 Secure Networking 7.6](https://www.udemy.com/course/simulado-fortinet-nse7-secure-networking-76-architect-portugues/)
+- [Fortinet NSE 7 Security Operations 7.6](https://www.udemy.com/course/simulado-fortinet-nse7-security-operations-76-architect-portugues/)
+- [IAPP AIGP Governança de IA](https://www.udemy.com/course/simulado-iapp-aigp-ai-governance-professional-portugues/)
+- [IAPP CIPM Gestão de Privacidade](https://www.udemy.com/course/simulado-iapp-cipm-gestao-de-privacidade-portugues/)
+- [ISACA AAISM Segurança de IA](https://www.udemy.com/course/simulado-isaca-aaism-ai-security-management-portugues/)
 - [ISC2 CC Certified in Cybersecurity](https://www.udemy.com/course/simulado-isc2-cc-certified-in-cybersecurity-em-portugues/)
 - [ISC2 SSCP](https://www.udemy.com/course/simulado-isc2-sscp-portugues-2026/)
 - [Palo Alto Network Security Analyst](https://www.udemy.com/course/simulado-palo-alto-network-security-analyst-portugues/)
+- [Palo Alto NGFW Engineer](https://www.udemy.com/course/simulado-palo-alto-ngfw-engineer-2026-portugues/)
 
 </details>
 <details><summary><b>Networking and virtualization</b> · 9</summary>
