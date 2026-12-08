@@ -1655,6 +1655,10 @@
   "merged_by": "edulauer",
   "thanks": null
  },
+ "https://github.com/goauthentik/terraform-provider-authentik/pull/1008": {
+  "merged_by": "BeryJu",
+  "thanks": null
+ },
  "https://github.com/goharbor/terraform-provider-harbor/pull/666": {
   "merged_by": "flbla",
   "thanks": null
@@ -2397,6 +2401,14 @@
    "login": "jandubois",
    "quote": "Thanks, LGTM",
    "url": "https://github.com/lima-vm/lima/pull/5751#pullrequestreview-5908833280"
+  }
+ },
+ "https://github.com/lima-vm/lima/pull/5776": {
+  "merged_by": "jandubois",
+  "thanks": {
+   "login": "jandubois",
+   "quote": "Thanks, LGTM Please squash commits and rebase on top of master once #5822 has been…",
+   "url": "https://github.com/lima-vm/lima/pull/5776#pullrequestreview-5948702622"
   }
  },
  "https://github.com/linode/linode-cloud-controller-manager/pull/654": {
