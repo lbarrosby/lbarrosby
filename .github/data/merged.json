@@ -3223,6 +3223,10 @@
   "merged_by": "ravilock",
   "thanks": null
  },
+ "https://github.com/tsuru/kubernetes-router/pull/60": {
+  "merged_by": "wpjunior",
+  "thanks": null
+ },
  "https://github.com/tsuru/terraform-provider-tsuru/pull/102": {
   "merged_by": "wpjunior",
   "thanks": null
