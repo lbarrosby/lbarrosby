@@ -507,7 +507,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/a7189b7afee19432.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/937e77e1814105c0.svg" alt="Upstream PRs"> <img src="badges/1b56cd31f7af479f.svg" alt="Merged"> <img src="badges/a389d2aca155a378.svg" alt="Projects"> <img src="badges/af40d47c8e3ab0e7.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/90790f4d1e0a7837.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/a7189b7afee19432.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/3892ee206a5f21d5.svg" alt="Upstream PRs"> <img src="badges/b2c91696b5c0003e.svg" alt="Merged"> <img src="badges/1f67b4fdacfffb81.svg" alt="Projects"> <img src="badges/af40d47c8e3ab0e7.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/72018f7771e716fe.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -557,7 +557,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 570 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 569 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 20 merged in 8 repos</summary>
 
@@ -617,7 +617,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 533 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 532 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
@@ -637,7 +637,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [opentelekomcloud/terraform-provider-opentelekomcloud](https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud) | [[Fix] CFW: remove deleted address and service groups from state on read](https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud/pull/3645) | 2026-12-04 | bot |  |
 | [opentelekomcloud/terraform-provider-opentelekomcloud](https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud) | [[Fix] SMN: remove deleted subscriptions and message templates from state on read](https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud/pull/3633) | 2026-12-03 | bot |  |
 
-[All 533 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 532 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 

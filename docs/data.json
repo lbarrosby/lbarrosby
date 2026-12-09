@@ -10848,22 +10848,6 @@
 "thanks_url": "https://github.com/civo/terraform-provider-civo/pull/437#issuecomment-6742236517"
 },
 {
-"repo": "latitudesh/agent",
-"org": "latitudesh",
-"title": "fix(client): time out API requests so a stalled call can't freeze the sync loop",
-"url": "https://github.com/latitudesh/agent/pull/33",
-"status": "merged",
-"level": "other",
-"project": "",
-"scope": "",
-"opened": "2026-11-05",
-"merged": "2026-11-09",
-"merged_by": "leandroh",
-"thanks_by": "leandroh",
-"thanks": "Nice catch!",
-"thanks_url": "https://github.com/latitudesh/agent/pull/33#pullrequestreview-5830558918"
-},
-{
 "repo": "kubevirt/containerized-data-importer",
 "org": "kubevirt",
 "title": "importer: derive the S3 region from dual-stack and FIPS endpoints",
