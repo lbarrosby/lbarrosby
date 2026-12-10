@@ -12,9 +12,9 @@ Contributing upstream across the cloud native ecosystem: CNCF projects like Kube
 
 **Practice exams**
 
-I also write practice exams built from the official exam guides, with an explanation for every option. 376 on Udemy: 136 in English, 114 in Brazilian Portuguese for IT certifications, and 126 for Brazilian civil-service and other exams.
+I also write practice exams built from the official exam guides, with an explanation for every option. 395 on Udemy: 147 in English, 116 in Brazilian Portuguese for IT certifications, and 132 for Brazilian civil-service and other exams.
 
-<details><summary><b>English editions</b> · 136</summary>
+<details><summary><b>English editions</b> · 147</summary>
 
 <details><summary><b>Kubernetes and CNCF</b> · 10</summary>
 
@@ -30,7 +30,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [PCA Prometheus Certified Associate](https://www.udemy.com/course/pca-practice-exams-2026-prometheus-certified-associate/)
 
 </details>
-<details><summary><b>DevOps, Linux and tooling</b> · 15</summary>
+<details><summary><b>DevOps, Linux and tooling</b> · 16</summary>
 
 - [CompTIA Linux+ XK0-006](https://www.udemy.com/course/comptia-linux-xk0-006-practice-exams-2026/)
 - [Docker Certified Associate DCA](https://www.udemy.com/course/docker-certified-associate-dca-practice-exams-2026/)
@@ -43,6 +43,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [LPIC-1 Exam 101-500](https://www.udemy.com/course/lpic-1-exam-101-500-practice-exams-2026/)
 - [LPIC-1 Exam 102-500](https://www.udemy.com/course/lpic-1-exam-102-500-practice-exams-2026/)
 - [LPIC-2 201-450 Linux Administrator](https://www.udemy.com/course/lpic-2-201-450-linux-administrator-practice-exams/)
+- [Oracle Java SE 21 Developer 1Z0-830](https://www.udemy.com/course/oracle-java-se-21-developer-professional-1z0-830-practice-exams-2026/)
 - [RHCSA EX200 RHEL 10: Concepts and Commands Practice](https://www.udemy.com/course/rhcsa-ex200-rhel-10-concepts-and-commands-practice-tests/)
 - [Terraform Associate (004)](https://www.udemy.com/course/terraform-associate-004-practice-exams-2026/)
 - [Terraform Pro (Infrastructure Engineer 002)](https://www.udemy.com/course/terraform-professional-infrastructure-engineer-002-practice-exams/)
@@ -64,9 +65,10 @@ I also write practice exams built from the official exam guides, with an explana
 - [Solutions Architect Professional SAP-C03](https://www.udemy.com/course/aws-solutions-architect-pro-sap-c03-practice-exams-2026/)
 
 </details>
-<details><summary><b>Microsoft Azure and 365</b> · 20</summary>
+<details><summary><b>Microsoft Azure and 365</b> · 22</summary>
 
 - [AB-650 Microsoft 365 AI Services Admin](https://www.udemy.com/course/ab-650-microsoft-365-ai-services-admin-practice-exams-2026/)
+- [AB-900 Copilot and Agent Administration](https://www.udemy.com/course/microsoft-ab-900-copilot-agent-administration-practice-exams-2026/)
 - [AI-103 Azure AI Apps and Agents](https://www.udemy.com/course/ai-103-azure-ai-apps-and-agents-practice-exams-2026-n/)
 - [AI-200 Azure AI Cloud Developer](https://www.udemy.com/course/ai-200-azure-ai-cloud-developer-associate-practice-exams-2026/)
 - [AI-901 Azure AI Fundamentals](https://www.udemy.com/course/ai-901-microsoft-azure-ai-fundamentals-practice-exams-2026/)
@@ -75,6 +77,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [AZ-400 Azure DevOps Engineer Expert](https://www.udemy.com/course/az-400-azure-devops-engineer-expert-practice-exams-2026/)
 - [AZ-700 Azure Networking Engineer](https://www.udemy.com/course/az-700-azure-networking-engineer-practice-exams/)
 - [AZ-900 Azure Fundamentals](https://www.udemy.com/course/az-900-microsoft-azure-fundamentals-practice-exams-2026-o/)
+- [DP-300 Azure SQL Administrator](https://www.udemy.com/course/dp-300-azure-sql-administrator-practice-exams-2026/)
 - [DP-600 Fabric Analytics Engineer](https://www.udemy.com/course/dp-600-fabric-analytics-engineer-exam-prep-4-practice-tests/)
 - [DP-700 Fabric Data Engineer](https://www.udemy.com/course/dp-700-fabric-data-engineer-associate-practice-exams-2026/)
 - [DP-900 Azure Data Fundamentals](https://www.udemy.com/course/dp-900-azure-data-fundamentals-practice-exams-2026/)
@@ -102,7 +105,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Professional Cloud DevOps Engineer](https://www.udemy.com/course/google-cloud-devops-engineer-practice-exams-2026/)
 
 </details>
-<details><summary><b>Data and AI</b> · 15</summary>
+<details><summary><b>Data and AI</b> · 16</summary>
 
 - [Claude Architect Professional CCAR-P](https://www.udemy.com/course/claude-architect-professional-ccar-p-practice-exams-2026/)
 - [Claude Certified Architect Foundations](https://www.udemy.com/course/claude-certified-architect-foundations-practice-exams-o/)
@@ -110,6 +113,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Claude Certified Developer CCDV-F](https://www.udemy.com/course/claude-certified-developer-ccdv-f-practice-exams-2026/)
 - [Claude Code in Practice: Knowledge Tests 2026](https://www.udemy.com/course/claude-code-in-practice-knowledge-tests/)
 - [Claude Developer Professional CCDV-P](https://www.udemy.com/course/claude-developer-professional-ccdv-p-practice-exams/)
+- [Confluent CCDAK Kafka Developer](https://www.udemy.com/course/confluent-ccdak-kafka-developer-practice-exams-2026/)
 - [Databricks Data Engineer Associate](https://www.udemy.com/course/databricks-data-engineer-associate-practice-exams-2026-g/)
 - [Databricks GenAI Engineer Associate](https://www.udemy.com/course/databricks-generative-ai-engineer-associate-practice-exams-2026/)
 - [Gemini CLI and Code Assist in Practice: Test 2026](https://www.udemy.com/course/gemini-cli-and-code-assist-in-practice-test-2026/)
@@ -121,9 +125,10 @@ I also write practice exams built from the official exam guides, with an explana
 - [Splunk Core Certified User SPLK-1001](https://www.udemy.com/course/splunk-core-certified-user-splk-1001-practice-exams-2026/)
 
 </details>
-<details><summary><b>Security and governance</b> · 27</summary>
+<details><summary><b>Security and governance</b> · 32</summary>
 
 - [Check Point CCSA R82 156-215.82](https://www.udemy.com/course/check-point-ccsa-r82-156-215-82-practice-exams-2026/)
+- [Check Point CCSE R82](https://www.udemy.com/course/check-point-ccse-r82-156-315-82-practice-exams-2026/)
 - [Cisco 200-201 CBROPS Cybersecurity](https://www.udemy.com/course/cisco-200-201-cbrops-cybersecurity-practice-exams-2026/)
 - [Cisco 300-715 SISE (ISE)](https://www.udemy.com/course/cisco-300-715-sise-identity-services-engine-practice-exams-2026/)
 - [Cisco 350-701 SCOR CCNP Security](https://www.udemy.com/course/cisco-350-701-scor-ccnp-security-practice-exams-2026/)
@@ -136,11 +141,14 @@ I also write practice exams built from the official exam guides, with an explana
 - [CompTIA SecurityX CAS-005](https://www.udemy.com/course/securityx-cas-005-comptia-practice-exams-2026/)
 - [EC-Council CEH v13 (312-50)](https://www.udemy.com/course/ceh-v13-312-50-practice-exams-2026-certified-ethical-hacker/)
 - [Fortinet NSE 4 FortiOS 8.0 Administrator](https://www.udemy.com/course/fortinet-nse4-fortios-8-0-administrator-practice-exams-2026/)
+- [Fortinet NSE 5 SD-WAN 7.6](https://www.udemy.com/course/fortinet-nse-5-sd-wan-7-6-core-administrator-practice-exams-2026/)
 - [Fortinet NSE 7 Secure Networking 7.6](https://www.udemy.com/course/fortinet-nse-7-secure-networking-7-6-architect-practice-exams-2026/)
 - [Fortinet NSE 7 Security Operations 7.6](https://www.udemy.com/course/fortinet-nse-7-security-operations-7-6-architect-practice-exams-2026/)
 - [IAPP AIGP AI Governance Professional](https://www.udemy.com/course/iapp-aigp-ai-governance-professional-practice-tests-2026/)
+- [IAPP CIPP/E European Data Protection](https://www.udemy.com/course/iapp-cipp-e-european-data-protection-gdpr-practice-exams-2026/)
 - [ISACA AAIA Advanced in AI Audit](https://www.udemy.com/course/isaca-aaia-advanced-in-ai-audit-practice-exams-2026/)
 - [ISACA AAISM AI Security Management](https://www.udemy.com/course/isaca-aaism-advanced-in-ai-security-management-practice-exams-2026/)
+- [ISACA CGEIT Governance of Enterprise IT](https://www.udemy.com/course/isaca-cgeit-governance-of-enterprise-it-practice-exams-2026/)
 - [ISACA CISA: Practice Exams 2026 (IS Auditor)](https://www.udemy.com/course/isaca-cisa-certified-information-systems-auditor-practice-exams-2026/)
 - [ISACA CRISC: Practice Exams 2026 (IT Risk Management)](https://www.udemy.com/course/isaca-crisc-risk-and-information-systems-control-practice-exams-2026/)
 - [ISC2 CCSP Cloud Security](https://www.udemy.com/course/isc2-ccsp-cloud-security-professional-practice-exams-2026/)
@@ -148,15 +156,17 @@ I also write practice exams built from the official exam guides, with an explana
 - [ISC2 CISSP](https://www.udemy.com/course/cissp-practice-exams-2026-200-questions-isc2-outline/)
 - [ISC2 CSSLP Secure Software Lifecycle](https://www.udemy.com/course/isc2-csslp-secure-software-lifecycle-practice-exams-2026/)
 - [ISC2 SSCP: Practice Exams 2026 (Security Practitioner)](https://www.udemy.com/course/isc2-sscp-systems-security-certified-practitioner-practice-exams-2026/)
+- [ISO/IEC 27001 Lead Implementer](https://www.udemy.com/course/iso-iec-27001-lead-implementer-practice-exams-2026/)
 - [Palo Alto Network Security Professional](https://www.udemy.com/course/palo-alto-networks-network-security-professional-practice-exams-2026/)
 - [Palo Alto NGFW Engineer](https://www.udemy.com/course/palo-alto-networks-ngfw-engineer-practice-exams-2026/)
 
 </details>
-<details><summary><b>Networking and virtualization</b> · 9</summary>
+<details><summary><b>Networking and virtualization</b> · 10</summary>
 
 - [CCNP ENARSI 300-410 v1.1](https://www.udemy.com/course/cisco-ccnp-enarsi-300-410-v1-1-practice-exams-2026/)
 - [CCNP ENCOR 350-401 v1.2](https://www.udemy.com/course/cisco-ccnp-encor-350-401-practice-exams-2026/)
 - [Cisco CCNA 200-301](https://www.udemy.com/course/cisco-ccna-200-301-practice-exams-2026/)
+- [Cisco CCNA Automation 200-901](https://www.udemy.com/course/cisco-ccna-automation-200-901-ccnaauto-practice-exams-2026/)
 - [Cisco CCST Networking 100-150](https://www.udemy.com/course/cisco-ccst-networking-100-150-practice-exams-2026/)
 - [CompTIA Network+ N10-009](https://www.udemy.com/course/comptia-network-n10-009-practice-exams-2026-h/)
 - [CWNP CWNA-110 Wireless Network Administrator](https://www.udemy.com/course/cwna-110-wireless-network-administrator-practice-exams-2026/)
@@ -165,10 +175,11 @@ I also write practice exams built from the official exam guides, with an explana
 - [VMware VCP-VVF 2V0-16.25](https://www.udemy.com/course/vmware-vsphere-foundation-9-vcp-vvf-admin-practice-exams/)
 
 </details>
-<details><summary><b>Project management and ITSM</b> · 5</summary>
+<details><summary><b>Project management and ITSM</b> · 6</summary>
 
 - [CAPM Certification Practice Exams 2026 (PMI CAPM)](https://www.udemy.com/course/capm-certification-practice-exams-2026-pmi-capm/)
 - [ITIL Foundation Version 5 Practice Exams 2026 (ITIL 5)](https://www.udemy.com/course/itil-foundation-version-5-practice-exams-2026-itil-5/)
+- [PMI-ACP Agile Certified Practitioner](https://www.udemy.com/course/pmi-acp-agile-certified-practitioner-practice-exams-2026/)
 - [PMP Exam Practice Tests 2026: 180 PMP Questions](https://www.udemy.com/course/pmp-exam-practice-tests-2026-180-pmp-questions/)
 - [PSM I Scrum Master Practice Exams 2026 (PSM 1)](https://www.udemy.com/course/psm-i-scrum-master-practice-exams-2026-psm-1/)
 - [PSPO I Product Owner Practice Exams 2026 (PSPO 1)](https://www.udemy.com/course/pspo-i-product-owner-practice-exams-2026-pspo-1/)
@@ -199,7 +210,7 @@ I also write practice exams built from the official exam guides, with an explana
 
 </details>
 
-<details><summary><b>Portuguese editions: IT certifications</b> · 114</summary>
+<details><summary><b>Portuguese editions: IT certifications</b> · 116</summary>
 
 <details><summary><b>Kubernetes and CNCF</b> · 7</summary>
 
@@ -245,9 +256,10 @@ I also write practice exams built from the official exam guides, with an explana
 - [AWS Solutions Architect SAA-C03](https://www.udemy.com/course/simulado-aws-solutions-architect-saa-c03-2026-em-portugues/)
 
 </details>
-<details><summary><b>Microsoft Azure and 365</b> · 18</summary>
+<details><summary><b>Microsoft Azure and 365</b> · 19</summary>
 
 - [AB-650 Microsoft 365 AI Services Admin](https://www.udemy.com/course/simulado-ab-650-microsoft-365-ai-services-admin-em-portugues/)
+- [AB-900 Copilot and Agent Administration](https://www.udemy.com/course/simulado-ab-900-copilot-agent-administration-portugues/)
 - [AI-103 Azure AI Apps and Agents](https://www.udemy.com/course/simulado-ai-103-azure-ai-apps-and-agents-2026-em-portugues/)
 - [AI-200 Azure AI Cloud Developer](https://www.udemy.com/course/simulado-ai-200-azure-ai-cloud-developer-portugues/)
 - [AI-901 Azure AI Fundamentals](https://www.udemy.com/course/simulado-ai-901-azure-ai-fundamentals-2026-em-portugues/)
@@ -336,12 +348,13 @@ I also write practice exams built from the official exam guides, with an explana
 - [VMware VCP-VVF 2V0-16.25](https://www.udemy.com/course/simulado-vmware-vcp-vvf-2v0-1625-2026-em-portugues/)
 
 </details>
-<details><summary><b>Project management and ITSM</b> · 5</summary>
+<details><summary><b>Project management and ITSM</b> · 6</summary>
 
 - [CAPM 2026: PMI](https://www.udemy.com/course/simulado-capm-2026-pmi-em-portugues/)
 - [ITIL Foundation Version 5](https://www.udemy.com/course/simulado-itil-foundation-version-5-2026-em-portugues/)
 - [PMP 2026: 180 Questões](https://www.udemy.com/course/simulado-pmp-2026-180-questoes-em-portugues/)
 - [PSM I Professional Scrum Master](https://www.udemy.com/course/simulado-psm-i-professional-scrum-master-2026-em-portugues/)
+- [PSM II Professional Scrum Master](https://www.udemy.com/course/simulado-psm-ii-professional-scrum-master-2026-portugues/)
 - [PSPO I Product Owner](https://www.udemy.com/course/simulado-pspo-i-product-owner-2026-em-portugues/)
 
 </details>
@@ -358,7 +371,7 @@ I also write practice exams built from the official exam guides, with an explana
 
 </details>
 
-<details><summary><b>Concursos públicos (Brazil civil-service exams) and other Brazilian exams</b> · 126</summary>
+<details><summary><b>Concursos públicos (Brazil civil-service exams) and other Brazilian exams</b> · 132</summary>
 
 - [ACS e ACE](https://www.udemy.com/course/simulado-agente-comunitario-de-saude-endemias-acs-ace/)
 - [Administração Geral e Pública Cebraspe](https://www.udemy.com/course/simulado-administracao-geral-publica-cebraspe/)
@@ -376,6 +389,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Bombeiro Militar Soldado](https://www.udemy.com/course/simulado-bombeiro-militar-soldado-cbm/)
 - [C-Pro I Anbima 2026: Investimentos (160 questões)](https://www.udemy.com/course/simulado-c-pro-i-anbima-certificacao-profissional-investimentos/)
 - [C-Pro R ANBIMA](https://www.udemy.com/course/simulado-c-pro-r-anbima-2026-em-portugues/)
+- [CACD Diplomata, Primeira Fase](https://www.udemy.com/course/simulado-cacd-2026-diplomata-primeira-fase-cebraspe/)
 - [Caixa Engenheiro Civil e Arquiteto](https://www.udemy.com/course/simulado-caixa-engenheiro-civil-arquiteto/)
 - [Caixa Técnico Bancário](https://www.udemy.com/course/simulado-caixa-tecnico-bancario/)
 - [Cambridge A2 Key](https://www.udemy.com/course/simulado-cambridge-a2-key-ingles-a2/)
@@ -384,6 +398,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [CAP Marinha 2026: Administração | 4 Provas](https://www.udemy.com/course/simulado-cap-marinha-2026-administracao/)
 - [CNH 2026: Prova Teórica do Detran | 6 Provas](https://www.udemy.com/course/simulado-cnh-2026-prova-teorica-detran/)
 - [CNU (Concurso Nacional Unificado)](https://www.udemy.com/course/simulado-cnu-concurso-nacional-unificado/)
+- [Colégio Naval CPACN](https://www.udemy.com/course/simulado-colegio-naval-cpacn-2026/)
 - [Contabilidade Geral](https://www.udemy.com/course/simulado-contabilidade-geral-concursos/)
 - [Correios Agente](https://www.udemy.com/course/simulado-correios-agente-de-correios-carteiro/)
 - [CPA ANBIMA 2026 em Português (nova CPA)](https://www.udemy.com/course/simulado-cpa-anbima-2026-portugues/)
@@ -418,7 +433,9 @@ I also write practice exams built from the official exam guides, with an explana
 - [ENEM 2027 Completo: 4 Provas de 90 Questões](https://www.udemy.com/course/simulado-enem-2027-completo/)
 - [ENEM 2027 Linguagens e Códigos: 180 Questões](https://www.udemy.com/course/simulado-enem-2027-linguagens/)
 - [ENEM 2027 Matemática: 180 Questões Comentadas](https://www.udemy.com/course/simulado-enem-2027-matematica/)
+- [EPCAR Cadetes do Ar](https://www.udemy.com/course/simulado-epcar-2027-cadetes-do-ar-cpcar/)
 - [ESA Sargento](https://www.udemy.com/course/simulado-esa-sargento-essa/)
+- [Escola Naval CPAEN](https://www.udemy.com/course/simulado-escola-naval-cpaen-2026-marinha/)
 - [Escola Naval e Colégio Naval](https://www.udemy.com/course/simulado-escola-naval-colegio-naval/)
 - [Espanhol para Concursos Cebraspe](https://www.udemy.com/course/simulado-espanhol-para-concursos-cebraspe/)
 - [EsPCEx](https://www.udemy.com/course/simulado-espcex-preparatoria-de-cadetes/)
@@ -438,8 +455,10 @@ I also write practice exams built from the official exam guides, with an explana
 - [ISS São Paulo Auditor Fiscal](https://www.udemy.com/course/simulado-iss-sao-paulo-auditor-fiscal-tributario/)
 - [Legislação do SUS AOCP](https://www.udemy.com/course/simulado-legislacao-do-sus-instituto-aocp/)
 - [Legislação Penal Especial](https://www.udemy.com/course/simulado-legislacao-penal-especial-cebraspe/)
+- [Marinha Aprendiz-Marinheiro EAM](https://www.udemy.com/course/simulado-eam-2026-aprendiz-marinheiro-marinha/)
 - [Marinha Fuzileiro e Aprendiz-Marinheiro](https://www.udemy.com/course/simulado-marinha-fuzileiro-naval-aprendiz-marinheiro/)
 - [Marinha SMV: Oficiais e Praças | 4 Provas](https://www.udemy.com/course/simulado-marinha-smv-oficiais-e-pracas/)
+- [Marinha Soldado Fuzileiro Naval](https://www.udemy.com/course/simulado-soldado-fuzileiro-naval-2027-c-fsd-fn/)
 - [Matemática Financeira](https://www.udemy.com/course/simulado-matematica-financeira-concursos/)
 - [Matemática Vunesp](https://www.udemy.com/course/simulado-matematica-concursos-vunesp/)
 - [MP Estadual (MPES Agente de Apoio)](https://www.udemy.com/course/simulado-mp-estadual-agente-de-apoio-mpes-fgv/)
@@ -503,7 +522,7 @@ Hands-on guides with real lab output, in Brazilian Portuguese:
 Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero* (Terraform Associate 004) are coming to Amazon Kindle.
 
 
-[All 350 practice exams on Udemy](https://www.udemy.com/user/lucas-barros-194/)
+[All 395 practice exams on Udemy](https://www.udemy.com/user/lucas-barros-194/)
 
 
 <!--START_SECTION:activity-->
