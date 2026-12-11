@@ -1131,6 +1131,14 @@
    "url": "https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/174#pullrequestreview-5856871144"
   }
  },
+ "https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/175": {
+  "merged_by": "Watson1978",
+  "thanks": {
+   "login": "Watson1978",
+   "quote": "Thanks for this.",
+   "url": "https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/175#pullrequestreview-5884834057"
+  }
+ },
  "https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/176": {
   "merged_by": "Watson1978",
   "thanks": {
@@ -1217,6 +1225,14 @@
    "login": "Watson1978",
    "quote": "Thanks for the fix and the clear description.",
    "url": "https://github.com/fluent-plugins-nursery/fluent-plugin-out-http/pull/96#pullrequestreview-5839358667"
+  }
+ },
+ "https://github.com/fluent-plugins-nursery/fluent-plugin-out-http/pull/97": {
+  "merged_by": "Watson1978",
+  "thanks": {
+   "login": "Watson1978",
+   "quote": "Thanks for the fix.",
+   "url": "https://github.com/fluent-plugins-nursery/fluent-plugin-out-http/pull/97#issuecomment-6790119046"
   }
  },
  "https://github.com/fluent-plugins-nursery/fluent-plugin-out-http/pull/98": {
