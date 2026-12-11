@@ -855,6 +855,10 @@
   "merged_by": "ramseydsilva",
   "thanks": null
  },
+ "https://github.com/equinix/cli/pull/92": {
+  "merged_by": "ctreatma",
+  "thanks": null
+ },
  "https://github.com/equinix/terraform-provider-equinix/pull/1100": {
   "merged_by": "ctreatma",
   "thanks": {
