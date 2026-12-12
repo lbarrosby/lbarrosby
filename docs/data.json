@@ -5650,22 +5650,6 @@
 {
 "repo": "kubevirt/kubevirt",
 "org": "kubevirt",
-"title": "storage, admitters: Handle VMSnapshot without status in restore",
-"url": "https://github.com/kubevirt/kubevirt/pull/19841",
-"status": "open",
-"level": "graduated",
-"project": "KubeVirt",
-"scope": "core",
-"opened": "2026-11-09",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
-},
-{
-"repo": "kubevirt/kubevirt",
-"org": "kubevirt",
 "title": "virtctl, memorydump: Fail fast when the memory dump failed",
 "url": "https://github.com/kubevirt/kubevirt/pull/19840",
 "status": "open",
@@ -10050,7 +10034,7 @@
 {
 "repo": "kubernetes/autoscaler",
 "org": "kubernetes",
-"title": "hetzner: map initializing, off and deleting servers to an instance state",
+"title": "hetzner: map initializing and deleting servers to a state",
 "url": "https://github.com/kubernetes/autoscaler/pull/10633",
 "status": "open",
 "level": "graduated",
