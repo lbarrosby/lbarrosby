@@ -12,9 +12,9 @@ Contributing upstream across the cloud native ecosystem: CNCF projects like Kube
 
 **Practice exams**
 
-I also write practice exams built from the official exam guides, with an explanation for every option. 680 on Udemy: 380 in English, 123 in Brazilian Portuguese for IT certifications, and 177 for Brazilian civil-service and other exams.
+I also write practice exams built from the official exam guides, with an explanation for every option. 681 on Udemy: 381 in English, 123 in Brazilian Portuguese for IT certifications, and 177 for Brazilian civil-service and other exams.
 
-<details><summary><b>English editions</b> · 380</summary>
+<details><summary><b>English editions</b> · 381</summary>
 
 <details><summary><b>Kubernetes and CNCF</b> · 17</summary>
 
@@ -307,7 +307,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Zscaler ZDTA](https://www.udemy.com/course/zscaler-zdta-digital-transformation-administrator-practice-exams-2026/)
 
 </details>
-<details><summary><b>Networking and virtualization</b> · 88</summary>
+<details><summary><b>Networking and virtualization</b> · 89</summary>
 
 - [BGP: Path Selection, iBGP and eBGP](https://www.udemy.com/course/bgp-practice-tests-2027-path-selection-ibgp-ebgp/)
 - [CCNP ENARSI 300-410 v1.1](https://www.udemy.com/course/cisco-ccnp-enarsi-300-410-v1-1-practice-exams-2026/)
@@ -333,6 +333,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Cisco 350-501 SPCOR](https://www.udemy.com/course/cisco-350-501-spcor-practice-exams-2026/)
 - [Cisco 350-601 DCCOR](https://www.udemy.com/course/cisco-350-601-dccor-practice-exams-2026/)
 - [Cisco 350-801 CLCOR](https://www.udemy.com/course/cisco-350-801-clcor-practice-exams-2026/)
+- [Cisco 350-901 AUTOCOR Automation](https://www.udemy.com/course/cisco-350-901-autocor-practice-exams-2027/)
 - [Cisco CCDE 400-007 Written](https://www.udemy.com/course/cisco-ccde-400-007-written-practice-exams-2027/)
 - [Cisco CCNA 200-301](https://www.udemy.com/course/cisco-ccna-200-301-practice-exams-2026/)
 - [Cisco CCNA 200-301 OSPF VLAN STP](https://www.udemy.com/course/cisco-ccna-200-301-ospf-vlan-stp-practice-exams-2026/)
@@ -806,7 +807,7 @@ Hands-on guides with real lab output, in Brazilian Portuguese:
 Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero* (Terraform Associate 004) are coming to Amazon Kindle.
 
 
-[All 680 practice exams on Udemy](https://www.udemy.com/user/lucas-barros-194/)
+[All 681 practice exams on Udemy](https://www.udemy.com/user/lucas-barros-194/)
 
 
 <!--START_SECTION:activity-->
