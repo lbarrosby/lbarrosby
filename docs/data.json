@@ -656,22 +656,6 @@
 "thanks_url": ""
 },
 {
-"repo": "equinix/cli",
-"org": "equinix",
-"title": "fix: reject an unknown equinix api --format before the request",
-"url": "https://github.com/equinix/cli/pull/91",
-"status": "open",
-"level": "other",
-"project": "",
-"scope": "",
-"opened": "2026-11-21",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
-},
-{
 "repo": "CloudPirates-io/helm-charts",
 "org": "CloudPirates-io",
 "title": "[mariadb] Accept a list for topologySpreadConstraints",
