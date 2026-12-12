@@ -12,9 +12,9 @@ Contributing upstream across the cloud native ecosystem: CNCF projects like Kube
 
 **Practice exams**
 
-I also write practice exams built from the official exam guides, with an explanation for every option. 679 on Udemy: 379 in English, 123 in Brazilian Portuguese for IT certifications, and 177 for Brazilian civil-service and other exams.
+I also write practice exams built from the official exam guides, with an explanation for every option. 680 on Udemy: 380 in English, 123 in Brazilian Portuguese for IT certifications, and 177 for Brazilian civil-service and other exams.
 
-<details><summary><b>English editions</b> · 379</summary>
+<details><summary><b>English editions</b> · 380</summary>
 
 <details><summary><b>Kubernetes and CNCF</b> · 17</summary>
 
@@ -188,7 +188,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Splunk Core Certified User SPLK-1001](https://www.udemy.com/course/splunk-core-certified-user-splk-1001-practice-exams-2026/)
 
 </details>
-<details><summary><b>Security and governance</b> · 114</summary>
+<details><summary><b>Security and governance</b> · 115</summary>
 
 - [Associate Google Workspace Administrator](https://www.udemy.com/course/associate-google-workspace-administrator-practice-exams-2026/)
 - [BGP Security RPKI and ROV](https://www.udemy.com/course/bgp-security-rpki-practice-exams-2027/)
@@ -201,6 +201,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Cisco 350-201 CBRCOR Cybersecurity](https://www.udemy.com/course/cisco-350-201-cbrcor-practice-exams-2026/)
 - [Cisco 350-701 SCOR CCNP Security](https://www.udemy.com/course/cisco-350-701-scor-ccnp-security-practice-exams-2026/)
 - [Cisco 800-150 FLDTEC CCT](https://www.udemy.com/course/cisco-800-150-fldtec-cct-practice-exams-2027/)
+- [Cisco 810-115 OT Security](https://www.udemy.com/course/cisco-810-115-ot-security-practice-exams-2027/)
 - [Cisco CCNA 200-301 Security Services](https://www.udemy.com/course/cisco-ccna-200-301-security-services-practice-exams-2026/)
 - [Cisco CCST Cybersecurity 100-160](https://www.udemy.com/course/cisco-ccst-cybersecurity-100-160-practice-exams-2026/)
 - [Cisco CCST Cybersecurity 100-160 Set 2](https://www.udemy.com/course/cisco-ccst-cybersecurity-100-160-set-2-practice-exams-2026/)
@@ -805,7 +806,7 @@ Hands-on guides with real lab output, in Brazilian Portuguese:
 Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero* (Terraform Associate 004) are coming to Amazon Kindle.
 
 
-[All 679 practice exams on Udemy](https://www.udemy.com/user/lucas-barros-194/)
+[All 680 practice exams on Udemy](https://www.udemy.com/user/lucas-barros-194/)
 
 
 <!--START_SECTION:activity-->
