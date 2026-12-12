@@ -12,9 +12,9 @@ Contributing upstream across the cloud native ecosystem: CNCF projects like Kube
 
 **Practice exams**
 
-I also write practice exams built from the official exam guides, with an explanation for every option. 684 on Udemy: 384 in English, 123 in Brazilian Portuguese for IT certifications, and 177 for Brazilian civil-service and other exams.
+I also write practice exams built from the official exam guides, with an explanation for every option. 685 on Udemy: 385 in English, 123 in Brazilian Portuguese for IT certifications, and 177 for Brazilian civil-service and other exams.
 
-<details><summary><b>English editions</b> · 384</summary>
+<details><summary><b>English editions</b> · 385</summary>
 
 <details><summary><b>Kubernetes and CNCF</b> · 17</summary>
 
@@ -308,7 +308,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Zscaler ZDTA](https://www.udemy.com/course/zscaler-zdta-digital-transformation-administrator-practice-exams-2026/)
 
 </details>
-<details><summary><b>Networking and virtualization</b> · 91</summary>
+<details><summary><b>Networking and virtualization</b> · 92</summary>
 
 - [BGP: Path Selection, iBGP and eBGP](https://www.udemy.com/course/bgp-practice-tests-2027-path-selection-ibgp-ebgp/)
 - [CCNP ENARSI 300-410 v1.1](https://www.udemy.com/course/cisco-ccnp-enarsi-300-410-v1-1-practice-exams-2026/)
@@ -324,6 +324,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Cisco 300-445 ENNA](https://www.udemy.com/course/cisco-300-445-enna-practice-exams-2027/)
 - [Cisco 300-510 SPRI](https://www.udemy.com/course/cisco-300-510-spri-practice-exams-2026/)
 - [Cisco 300-515 SPVI](https://www.udemy.com/course/cisco-300-515-spvi-practice-exams-2027/)
+- [Cisco 300-540 SPCNI](https://www.udemy.com/course/cisco-300-540-spcni-practice-exams-2027/)
 - [Cisco 300-610 DCID](https://www.udemy.com/course/cisco-300-610-dcid-practice-exams-2026/)
 - [Cisco 300-615 DCIT](https://www.udemy.com/course/cisco-300-615-dcit-troubleshooting-practice-exams-2027/)
 - [Cisco 300-620 DCACI](https://www.udemy.com/course/cisco-300-620-dcaci-practice-exams-2026/)
@@ -810,7 +811,7 @@ Hands-on guides with real lab output, in Brazilian Portuguese:
 Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero* (Terraform Associate 004) are coming to Amazon Kindle.
 
 
-[All 684 practice exams on Udemy](https://www.udemy.com/user/lucas-barros-194/)
+[All 685 practice exams on Udemy](https://www.udemy.com/user/lucas-barros-194/)
 
 
 <!--START_SECTION:activity-->
