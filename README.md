@@ -815,7 +815,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/a7189b7afee19432.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/0be82c4aee6713f2.svg" alt="Upstream PRs"> <img src="badges/a6b2713856936903.svg" alt="Merged"> <img src="badges/2532499551fddb80.svg" alt="Projects"> <img src="badges/af40d47c8e3ab0e7.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/092d0263c5206238.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/a7189b7afee19432.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/0be82c4aee6713f2.svg" alt="Upstream PRs"> <img src="badges/a12b309761789b3b.svg" alt="Merged"> <img src="badges/2532499551fddb80.svg" alt="Projects"> <img src="badges/af40d47c8e3ab0e7.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/092d0263c5206238.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -865,7 +865,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 573 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 574 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 20 merged in 8 repos</summary>
 
@@ -925,10 +925,11 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 536 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 537 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| [kubecolor/kubecolor](https://github.com/kubecolor/kubecolor) | [feat: resolve kuberc aliases to color the command they run](https://github.com/kubecolor/kubecolor/pull/409) | 2026-12-12 | [@applejag](https://github.com/applejag) |  |
 | [gestaogovbr/Ro-dou](https://github.com/gestaogovbr/Ro-dou) | [fix: codifica usuário e senha do PostgreSQL nas conexões do Helm](https://github.com/gestaogovbr/Ro-dou/pull/384) | 2026-12-11 | [@edulauer](https://github.com/edulauer) |  |
 | [fluent-plugins-nursery/fluent-plugin-concat](https://github.com/fluent-plugins-nursery/fluent-plugin-concat) | [Remove the partial fields from records flushed by timeout or at shutdown](https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/175) | 2026-12-11 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/175#pullrequestreview-5884834057): <i>"Thanks for this."</i> |
 | [fluent-plugins-nursery/fluent-plugin-out-http](https://github.com/fluent-plugins-nursery/fluent-plugin-out-http) | [Expand endpoint_url placeholders for every chunk](https://github.com/fluent-plugins-nursery/fluent-plugin-out-http/pull/97) | 2026-12-11 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent-plugins-nursery/fluent-plugin-out-http/pull/97#issuecomment-6790119046): <i>"Thanks for the fix."</i> |
@@ -943,19 +944,18 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluent-plugin-kafka](https://github.com/fluent/fluent-plugin-kafka) | [out_kafka: Fix the record that hit BufferOverflow being dropped](https://github.com/fluent/fluent-plugin-kafka/pull/639) | 2026-12-05 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent/fluent-plugin-kafka/pull/639#pullrequestreview-6010668423): <i>"Thanks for the fix."</i> |
 | <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluentd-kubernetes-daemonset](https://github.com/fluent/fluentd-kubernetes-daemonset) | [Fix startupscript pos_file ignoring FLUENT_POS_EXTRA_DIR](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1706) | 2026-12-05 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1706#pullrequestreview-6109962802): <i>"Thanks for reverting the generated files."</i> |
 | <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluentd-kubernetes-daemonset](https://github.com/fluent/fluentd-kubernetes-daemonset) | [Fix opensearch https failing with ENOENT when client cert env vars are unset](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1702) | 2026-12-05 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1702#pullrequestreview-6109882303): <i>"Thanks for reverting the generated files."</i> |
-| [aziontech/lib](https://github.com/aziontech/lib) | [fix(utils): keep '=' in cookie values in parseRequest](https://github.com/aziontech/lib/pull/495) | 2026-12-04 | [@jose-filho-azion](https://github.com/jose-filho-azion) | 🙏 [@jose-filho-azion](https://github.com/aziontech/lib/pull/495#issuecomment-7422662124): <i>"'Thanks for the contribution!"</i> |
 
-[All 536 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 537 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 302 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 301 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 29 in 14 repos
 - Official CNCF Incubating: 5 in 4 repos
 - Official CNCF Sandbox: 13 in 5 repos
 - CNCF ecosystem: 100 in 54 repos
-- Other: 155 in 105 repos
+- Other: 154 in 104 repos
 
 <!--END_SECTION:activity-->
 

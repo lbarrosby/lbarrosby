@@ -2139,6 +2139,10 @@
    "url": "https://github.com/kubecolor/kubecolor/pull/408#pullrequestreview-6011972113"
   }
  },
+ "https://github.com/kubecolor/kubecolor/pull/409": {
+  "merged_by": "applejag",
+  "thanks": null
+ },
  "https://github.com/kubernetes-sigs/agent-sandbox/pull/2202": {
   "merged_by": "kubernetes-prow[bot]",
   "thanks": null
