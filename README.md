@@ -6,6 +6,23 @@ Over the last years that meant running a fleet of 330 clusters behind ArgoCD, At
 
 I care about boring, predictable infrastructure: everything in code, every change reviewed, upgrades that nobody notices.
 
+**Research**
+
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--8488--3597-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0001-8488-3597)
+[![Zenodo](https://img.shields.io/badge/Zenodo-papers%20%26%20data-1682D4?logo=zenodo&logoColor=white)](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A0009-0001-8488-3597)
+[![Articles](https://img.shields.io/badge/GitHub-articles-181717?logo=github)](https://github.com/lbarrosby/articles)
+
+Empirical studies of how Kubernetes behaves in production: cost, networking, upgrades and API drift. Every paper ships with the data and the scripts that produce each number.
+
+| Paper | Finding | DOI |
+|---|---|---|
+| [Removed but Still Shipped](https://github.com/lbarrosby/articles/tree/main/2026-removed-but-still-shipped) | 6.3% of public Helm charts still emit an API that Kubernetes 1.35 no longer serves | [10.5281/zenodo.25136605](https://doi.org/10.5281/zenodo.25136605) |
+| [How Fast Must You Upgrade?](https://github.com/lbarrosby/articles/tree/main/2026-kubernetes-version-lifecycles) | Staying supported costs about 3 upgrades per year on EKS, AKS, GKE, OKE and DOKS (under review at JISA) | [10.5281/zenodo.25129015](https://doi.org/10.5281/zenodo.25129015) |
+| [Same Cluster, Different Bill](https://github.com/lbarrosby/articles/tree/main/2026-same-cluster-different-bill) | The region alone works as a near-fixed price multiplier; São Paulo pays +59% on AWS and Azure | [10.5281/zenodo.25134120](https://doi.org/10.5281/zenodo.25134120) |
+| [What Does a NetworkPolicy Cost?](https://github.com/lbarrosby/articles/tree/main/2026-networkpolicy-iptables-vs-ebpf) | On a small virtualized cluster, eBPF was not faster than iptables but propagated policies faster | [10.5281/zenodo.25126415](https://doi.org/10.5281/zenodo.25126415) |
+
+[All papers, data and scripts](https://github.com/lbarrosby/articles)
+
 **Open source**
 
 Contributing upstream across the cloud native ecosystem: CNCF projects like Kubernetes, Envoy, Prometheus, Argo, Crossplane, Headlamp and CoreDNS, plus Terraform providers, Helm charts and AI infrastructure tooling (NVIDIA device plugin, Ray, deepwiki-open).
