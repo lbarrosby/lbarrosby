@@ -12,9 +12,9 @@ Contributing upstream across the cloud native ecosystem: CNCF projects like Kube
 
 **Practice exams**
 
-I also write practice exams built from the official exam guides, with an explanation for every option. 681 on Udemy: 381 in English, 123 in Brazilian Portuguese for IT certifications, and 177 for Brazilian civil-service and other exams.
+I also write practice exams built from the official exam guides, with an explanation for every option. 684 on Udemy: 384 in English, 123 in Brazilian Portuguese for IT certifications, and 177 for Brazilian civil-service and other exams.
 
-<details><summary><b>English editions</b> · 381</summary>
+<details><summary><b>English editions</b> · 384</summary>
 
 <details><summary><b>Kubernetes and CNCF</b> · 17</summary>
 
@@ -188,7 +188,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Splunk Core Certified User SPLK-1001](https://www.udemy.com/course/splunk-core-certified-user-splk-1001-practice-exams-2026/)
 
 </details>
-<details><summary><b>Security and governance</b> · 115</summary>
+<details><summary><b>Security and governance</b> · 116</summary>
 
 - [Associate Google Workspace Administrator](https://www.udemy.com/course/associate-google-workspace-administrator-practice-exams-2026/)
 - [BGP Security RPKI and ROV](https://www.udemy.com/course/bgp-security-rpki-practice-exams-2027/)
@@ -228,6 +228,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Fortinet NSE 4 FortiOS 8.0](https://www.udemy.com/course/fortinet-nse4-fortios-8-0-extra-practice-exams-2027/)
 - [Fortinet NSE 4 FortiOS 8.0 Administrator](https://www.udemy.com/course/fortinet-nse4-fortios-8-0-administrator-practice-exams-2026/)
 - [Fortinet NSE 5 FortiAnalyzer 7.6](https://www.udemy.com/course/fortinet-nse-5-fortianalyzer-7-6-analyst-practice-exams-2026/)
+- [Fortinet NSE 5 FortiSandbox Admin](https://www.udemy.com/course/fortinet-nse5-fortisandbox-admin-practice-exams-2027/)
 - [Fortinet NSE 5 FortiSASE SD-WAN 26](https://www.udemy.com/course/fortinet-nse-5-fortisase-sd-wan-26-practice-exams-2027/)
 - [Fortinet NSE 5 FortiSwitch 7.6](https://www.udemy.com/course/fortinet-nse5-fortiswitch-76-practice-exams-2027/)
 - [Fortinet NSE 5 FortiWeb 8.0 Admin](https://www.udemy.com/course/fortinet-nse-5-fortiweb-80-admin-practice-exams-2026/)
@@ -307,7 +308,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Zscaler ZDTA](https://www.udemy.com/course/zscaler-zdta-digital-transformation-administrator-practice-exams-2026/)
 
 </details>
-<details><summary><b>Networking and virtualization</b> · 89</summary>
+<details><summary><b>Networking and virtualization</b> · 91</summary>
 
 - [BGP: Path Selection, iBGP and eBGP](https://www.udemy.com/course/bgp-practice-tests-2027-path-selection-ibgp-ebgp/)
 - [CCNP ENARSI 300-410 v1.1](https://www.udemy.com/course/cisco-ccnp-enarsi-300-410-v1-1-practice-exams-2026/)
@@ -329,6 +330,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Cisco 300-635 DCNAUTO](https://www.udemy.com/course/cisco-300-635-dcnauto-practice-exams-2027/)
 - [Cisco 300-745 SDSI](https://www.udemy.com/course/cisco-300-745-sdsi-practice-exams-2027/)
 - [Cisco 300-815 CLACC](https://www.udemy.com/course/cisco-300-815-clacc-practice-exams-2026/)
+- [Cisco 300-830 CLCCE](https://www.udemy.com/course/cisco-300-830-clcce-practice-exams-2027/)
 - [Cisco 350-101 WLCOR](https://www.udemy.com/course/cisco-350-101-wlcor-practice-exams-2027/)
 - [Cisco 350-501 SPCOR](https://www.udemy.com/course/cisco-350-501-spcor-practice-exams-2026/)
 - [Cisco 350-601 DCCOR](https://www.udemy.com/course/cisco-350-601-dccor-practice-exams-2026/)
@@ -343,6 +345,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Cisco CCST IT Support 100-140](https://www.udemy.com/course/cisco-ccst-it-support-100-140-practice-exams-2027/)
 - [Cisco CCST Networking 100-150](https://www.udemy.com/course/cisco-ccst-networking-100-150-extra-practice-exams-2026/)
 - [Cisco CCST Networking 100-150](https://www.udemy.com/course/cisco-ccst-networking-100-150-practice-exams-2026/)
+- [Cisco Meraki 500-220 ECMS](https://www.udemy.com/course/cisco-meraki-500-220-ecms-practice-exams-2027/)
 - [Cisco SSCA 300-740](https://www.udemy.com/course/cisco-300-740-ssca-secure-cloud-access-practice-exams-2026/)
 - [CompTIA Network+ N10-009](https://www.udemy.com/course/comptia-network-n10-009-practice-exams-2026-h/)
 - [CWNP CWAP-405 Wireless Analysis](https://www.udemy.com/course/cwap-405-wireless-analysis-practice-exams-2027/)
@@ -807,7 +810,7 @@ Hands-on guides with real lab output, in Brazilian Portuguese:
 Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero* (Terraform Associate 004) are coming to Amazon Kindle.
 
 
-[All 681 practice exams on Udemy](https://www.udemy.com/user/lucas-barros-194/)
+[All 684 practice exams on Udemy](https://www.udemy.com/user/lucas-barros-194/)
 
 
 <!--START_SECTION:activity-->
