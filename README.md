@@ -20,8 +20,8 @@ Empirical studies of how Kubernetes behaves in production: cost, networking, upg
 | [How Fast Must You Upgrade?](https://github.com/lbarrosby/articles/tree/main/2026-kubernetes-version-lifecycles) | Staying supported costs about 3 upgrades per year on EKS, AKS, GKE, OKE and DOKS (under review at JISA) | [10.5281/zenodo.25129015](https://doi.org/10.5281/zenodo.25129015) |
 | [Same Cluster, Different Bill](https://github.com/lbarrosby/articles/tree/main/2026-same-cluster-different-bill) | The region alone works as a near-fixed price multiplier; São Paulo pays +59% on AWS and Azure | [10.5281/zenodo.25134120](https://doi.org/10.5281/zenodo.25134120) |
 | [What Does a NetworkPolicy Cost?](https://github.com/lbarrosby/articles/tree/main/2026-networkpolicy-iptables-vs-ebpf) | On a small virtualized cluster, eBPF was not faster than iptables but propagated policies faster | [10.5281/zenodo.25126415](https://doi.org/10.5281/zenodo.25126415) |
-| [Do Kubernetes-Native Guardrails Contain Small LLM Operators?](https://github.com/lbarrosby/articles/tree/main/2026-kubernetes-llm-guardrails) | Small LLM agents with kubectl resolved 3.6% of 450 incidents; RBAC and admission policy blocked every out-of-scope action | preprint |
-| [Measured, Not Assumed](https://github.com/lbarrosby/articles/tree/main/2026-measured-not-assumed) | Client-side measurements of node failure, drain and rollout, with a portable test kit | preprint |
+| [Do Kubernetes-Native Guardrails Contain Small LLM Operators?](https://github.com/lbarrosby/articles/tree/main/2026-kubernetes-llm-guardrails) | Small LLM agents with kubectl resolved 3.6% of 450 incidents; RBAC and admission policy blocked every out-of-scope action | [10.5281/zenodo.25140310](https://doi.org/10.5281/zenodo.25140310) |
+| [Measured, Not Assumed](https://github.com/lbarrosby/articles/tree/main/2026-measured-not-assumed) | Client-side measurements of node failure, drain and rollout, with a portable test kit | [10.5281/zenodo.25140312](https://doi.org/10.5281/zenodo.25140312) |
 
 [All papers, data and scripts](https://github.com/lbarrosby/articles)
 
