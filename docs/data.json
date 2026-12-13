@@ -1,5 +1,21 @@
 [
 {
+"repo": "cloudevents/sdk-go",
+"org": "cloudevents",
+"title": "client: do not let Finish mask the handler error in receiveInvoker",
+"url": "https://github.com/cloudevents/sdk-go/pull/1396",
+"status": "open",
+"level": "ecosystem",
+"project": "CloudEvents",
+"scope": "org",
+"opened": "2026-12-13",
+"merged": "",
+"merged_by": "",
+"thanks_by": "",
+"thanks": "",
+"thanks_url": ""
+},
+{
 "repo": "fluxcd/source-controller",
 "org": "fluxcd",
 "title": "Reverify tag signature for an unchanged commit",
