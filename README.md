@@ -31,9 +31,9 @@ Contributing upstream across the cloud native ecosystem: CNCF projects like Kube
 
 **Practice exams**
 
-I also write practice exams built from the official exam guides, with an explanation for every option. 685 on Udemy: 385 in English, 123 in Brazilian Portuguese for IT certifications, and 177 for Brazilian civil-service and other exams.
+I also write practice exams built from the official exam guides, with an explanation for every option. 699 on Udemy: 398 in English, 124 in Brazilian Portuguese for IT certifications, and 177 for Brazilian civil-service and other exams.
 
-<details><summary><b>English editions</b> · 385</summary>
+<details><summary><b>English editions</b> · 398</summary>
 
 <details><summary><b>Kubernetes and CNCF</b> · 17</summary>
 
@@ -56,7 +56,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [PCA Prometheus Certified Associate](https://www.udemy.com/course/pca-practice-exams-2026-prometheus-certified-associate/)
 
 </details>
-<details><summary><b>DevOps, Linux and tooling</b> · 29</summary>
+<details><summary><b>DevOps, Linux and tooling</b> · 31</summary>
 
 - [CompTIA Linux+ XK0-006](https://www.udemy.com/course/comptia-linux-xk0-006-practice-exams-2026/)
 - [Docker Certified Associate DCA](https://www.udemy.com/course/docker-certified-associate-dca-practice-exams-2026/)
@@ -66,6 +66,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [GH-900 GitHub Foundations](https://www.udemy.com/course/gh-900-github-foundations-practice-exams-2026-c/)
 - [ISTQB CT-GenAI Testing with GenAI](https://www.udemy.com/course/istqb-ct-genai-testing-with-genai-practice-exams-2026/)
 - [ISTQB CTFL v4.0 Foundation Level](https://www.udemy.com/course/istqb-ctfl-v4-foundation-level-practice-exams-2026/)
+- [LFCS Linux Foundation Sysadmin](https://www.udemy.com/course/lfcs-linux-foundation-sysadmin-practice-exams-2027/)
 - [Linux Foundation LFCA](https://www.udemy.com/course/linux-foundation-lfca-practice-exams-2026/)
 - [LPI 030-100 Web Development Essentials](https://www.udemy.com/course/lpi-030-100-web-development-essentials-practice-exams-2027/)
 - [LPI DevOps Tools Engineer 701-200](https://www.udemy.com/course/lpi-devops-tools-engineer-701-200-practice-exams-2026/)
@@ -86,6 +87,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Salesforce Platform Developer I PD1](https://www.udemy.com/course/salesforce-platform-developer-i-pd1-practice-exams-2026/)
 - [Terraform Associate (004)](https://www.udemy.com/course/terraform-associate-004-practice-exams-2026/)
 - [Terraform Pro (Infrastructure Engineer 002)](https://www.udemy.com/course/terraform-professional-infrastructure-engineer-002-practice-exams/)
+- [Ubiquiti UniFi UFSP Full-Stack](https://www.udemy.com/course/ubiquiti-unifi-ufsp-full-stack-professional-practice-exams-2027/)
 - [Vault Associate (003)](https://www.udemy.com/course/hashicorp-vault-associate-003-practice-exams-2026/)
 
 </details>
@@ -151,13 +153,12 @@ I also write practice exams built from the official exam guides, with an explana
 - [SC-900 Microsoft Security Compliance Identity](https://www.udemy.com/course/sc-900-microsoft-security-compliance-identity-practice-exams/)
 
 </details>
-<details><summary><b>Google Cloud</b> · 12</summary>
+<details><summary><b>Google Cloud</b> · 11</summary>
 
 - [Associate Cloud Engineer](https://www.udemy.com/course/google-cloud-associate-cloud-engineer-practice-exams-2026-w/)
 - [Cloud Digital Leader](https://www.udemy.com/course/google-cloud-digital-leader-practice-exams-2026-s/)
 - [GCP Cloud Security Engineer PCSE](https://www.udemy.com/course/google-cloud-professional-cloud-security-engineer-practice-exams-2026/)
 - [Generative AI Leader](https://www.udemy.com/course/google-generative-ai-leader-practice-exams-2026-g/)
-- [Google Cloud Database Engineer](https://www.udemy.com/course/google-cloud-database-engineer-extra-practice-exams-2026/)
 - [Google Cloud Database Engineer PCDE](https://www.udemy.com/course/google-cloud-professional-cloud-database-engineer-practice-exams-2026/)
 - [Google Cloud Professional Cloud Developer](https://www.udemy.com/course/google-cloud-professional-cloud-developer-practice-exams-2026/)
 - [Google Cloud Professional Data Engineer](https://www.udemy.com/course/gcp-professional-data-engineer-pde-practice-exams-2026/)
@@ -167,7 +168,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Professional Cloud DevOps Engineer](https://www.udemy.com/course/google-cloud-devops-engineer-practice-exams-2026/)
 
 </details>
-<details><summary><b>Data and AI</b> · 36</summary>
+<details><summary><b>Data and AI</b> · 38</summary>
 
 - [Apache Airflow 3 DAG Authoring](https://www.udemy.com/course/astronomer-apache-airflow-3-dag-authoring-practice-exams-2027/)
 - [Apache Airflow 3 Fundamentals](https://www.udemy.com/course/apache-airflow-3-fundamentals-practice-exams-2026/)
@@ -189,6 +190,8 @@ I also write practice exams built from the official exam guides, with an explana
 - [Datadog Log Management Fundamentals](https://www.udemy.com/course/datadog-log-management-fundamentals-practice-exams-2027/)
 - [dbt Analytics Engineering](https://www.udemy.com/course/dbt-analytics-engineering-practice-exams-2026/)
 - [Gemini CLI and Code Assist in Practice: Test 2026](https://www.udemy.com/course/gemini-cli-and-code-assist-in-practice-test-2026/)
+- [Huawei HCIA-Datacom H12-811 V2.0](https://www.udemy.com/course/huawei-hcia-datacom-h12-811-v2-practice-exams-2027/)
+- [Huawei HCIP-Datacom-Core H12-821](https://www.udemy.com/course/huawei-hcip-datacom-core-h12-821-practice-exams-2027/)
 - [ISTQB CT-AI v2.0 AI Testing](https://www.udemy.com/course/istqb-ct-ai-v20-ai-testing-practice-exams-2026/)
 - [NVIDIA NCA-AIIO AI Infra and Operations](https://www.udemy.com/course/nvidia-nca-aiio-ai-infrastructure-operations-practice-exams-2026/)
 - [NVIDIA NCA-GENL Generative AI LLMs](https://www.udemy.com/course/nvidia-nca-genl-generative-ai-llm-practice-tests/)
@@ -207,10 +210,12 @@ I also write practice exams built from the official exam guides, with an explana
 - [Splunk Core Certified User SPLK-1001](https://www.udemy.com/course/splunk-core-certified-user-splk-1001-practice-exams-2026/)
 
 </details>
-<details><summary><b>Security and governance</b> · 116</summary>
+<details><summary><b>Security and governance</b> · 120</summary>
 
+- [Arista ACE Associate AN-FN-OP01](https://www.udemy.com/course/arista-ace-associate-network-foundations-practice-exams-2027/)
 - [Associate Google Workspace Administrator](https://www.udemy.com/course/associate-google-workspace-administrator-practice-exams-2026/)
 - [BGP Security RPKI and ROV](https://www.udemy.com/course/bgp-security-rpki-practice-exams-2027/)
+- [Check Point CCCS R81.20 156-561](https://www.udemy.com/course/check-point-cccs-r8120-156-561-practice-exams-2027/)
 - [Check Point CCSA R82 156-215.82](https://www.udemy.com/course/check-point-ccsa-r82-156-215-82-practice-exams-2026/)
 - [Check Point CCSE R82](https://www.udemy.com/course/check-point-ccse-r82-156-315-82-practice-exams-2026/)
 - [Check Point CCTE R82 156-588](https://www.udemy.com/course/check-point-ccte-r82-156-588-practice-exams-2027/)
@@ -223,7 +228,6 @@ I also write practice exams built from the official exam guides, with an explana
 - [Cisco 810-115 OT Security](https://www.udemy.com/course/cisco-810-115-ot-security-practice-exams-2027/)
 - [Cisco CCNA 200-301 Security Services](https://www.udemy.com/course/cisco-ccna-200-301-security-services-practice-exams-2026/)
 - [Cisco CCST Cybersecurity 100-160](https://www.udemy.com/course/cisco-ccst-cybersecurity-100-160-practice-exams-2026/)
-- [Cisco CCST Cybersecurity 100-160 Set 2](https://www.udemy.com/course/cisco-ccst-cybersecurity-100-160-set-2-practice-exams-2026/)
 - [CISM Practice Exams 2026: ISACA 2026 Exam Content Outline](https://www.udemy.com/course/cism-practice-exams-2026-isaca-2026-exam-content-outline/)
 - [CompTIA CySA+ CS0-004](https://www.udemy.com/course/comptia-cysa-cs0-004-practice-exams-2026/)
 - [CompTIA PenTest+ PT0-003](https://www.udemy.com/course/comptia-pentest-pt0-003-practice-exams-2026-j/)
@@ -267,6 +271,8 @@ I also write practice exams built from the official exam guides, with an explana
 - [GitHub Advanced Security GH-500](https://www.udemy.com/course/github-advanced-security-gh-500-practice-exams-2026-r/)
 - [Google Associate Data Practitioner](https://www.udemy.com/course/google-cloud-associate-data-practitioner-practice-exams-2026/)
 - [Google Security Operations Engineer](https://www.udemy.com/course/google-security-operations-engineer-practice-exams-2026/)
+- [HPE Aruba HPE7-A02 Network Security](https://www.udemy.com/course/hpe-aruba-hpe7-a02-network-security-practice-exams-2027/)
+- [Huawei HCIA-Security H12-711 V4.0](https://www.udemy.com/course/huawei-hcia-security-h12-711-v4-practice-exams-2027/)
 - [IAPP AIGP AI Governance Professional](https://www.udemy.com/course/iapp-aigp-ai-governance-professional-practice-tests-2026/)
 - [IAPP CIPP/E European Data Protection](https://www.udemy.com/course/iapp-cipp-e-european-data-protection-gdpr-practice-exams-2026/)
 - [IAPP CIPT Privacy Technologist](https://www.udemy.com/course/iapp-cipt-privacy-technologist-practice-exams-2026/)
@@ -291,6 +297,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [ISO/IEC 42001 Lead Implementer](https://www.udemy.com/course/iso-iec-42001-lead-implementer-ai-management-practice-exams-2026/)
 - [LPI LPIC-3 Security 303-300](https://www.udemy.com/course/lpic-3-security-303-300-practice-exams-2026/)
 - [LPI Security Essentials 020-100](https://www.udemy.com/course/lpi-security-essentials-020-100-practice-exams-2026/)
+- [MongoDB Associate Developer](https://www.udemy.com/course/mongodb-associate-developer-practice-exams-2027/)
 - [Nutanix NCA 7.5 Associate](https://www.udemy.com/course/nutanix-nca-7-5-associate-practice-exams-2027/)
 - [OAuth 2.0 and OpenID Connect](https://www.udemy.com/course/oauth-2-openid-connect-practice-exams-2027/)
 - [OCI Foundations Associate 1Z0-1085](https://www.udemy.com/course/oci-foundations-associate-1z0-1085-practice-exams-2027/)
@@ -327,7 +334,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Zscaler ZDTA](https://www.udemy.com/course/zscaler-zdta-digital-transformation-administrator-practice-exams-2026/)
 
 </details>
-<details><summary><b>Networking and virtualization</b> · 92</summary>
+<details><summary><b>Networking and virtualization</b> · 98</summary>
 
 - [BGP: Path Selection, iBGP and eBGP](https://www.udemy.com/course/bgp-practice-tests-2027-path-selection-ibgp-ebgp/)
 - [CCNP ENARSI 300-410 v1.1](https://www.udemy.com/course/cisco-ccnp-enarsi-300-410-v1-1-practice-exams-2026/)
@@ -348,6 +355,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Cisco 300-615 DCIT](https://www.udemy.com/course/cisco-300-615-dcit-troubleshooting-practice-exams-2027/)
 - [Cisco 300-620 DCACI](https://www.udemy.com/course/cisco-300-620-dcaci-practice-exams-2026/)
 - [Cisco 300-635 DCNAUTO](https://www.udemy.com/course/cisco-300-635-dcnauto-practice-exams-2027/)
+- [Cisco 300-640 DCAI](https://www.udemy.com/course/cisco-300-640-dcai-data-center-ai-practice-exams-2027/)
 - [Cisco 300-745 SDSI](https://www.udemy.com/course/cisco-300-745-sdsi-practice-exams-2027/)
 - [Cisco 300-815 CLACC](https://www.udemy.com/course/cisco-300-815-clacc-practice-exams-2026/)
 - [Cisco 300-830 CLCCE](https://www.udemy.com/course/cisco-300-830-clcce-practice-exams-2027/)
@@ -356,6 +364,7 @@ I also write practice exams built from the official exam guides, with an explana
 - [Cisco 350-601 DCCOR](https://www.udemy.com/course/cisco-350-601-dccor-practice-exams-2026/)
 - [Cisco 350-801 CLCOR](https://www.udemy.com/course/cisco-350-801-clcor-practice-exams-2026/)
 - [Cisco 350-901 AUTOCOR Automation](https://www.udemy.com/course/cisco-350-901-autocor-practice-exams-2027/)
+- [Cisco 810-110 AITECH AI Practitioner](https://www.udemy.com/course/cisco-810-110-aitech-ai-technical-practitioner-practice-exams-2027/)
 - [Cisco CCDE 400-007 Written](https://www.udemy.com/course/cisco-ccde-400-007-written-practice-exams-2027/)
 - [Cisco CCNA 200-301](https://www.udemy.com/course/cisco-ccna-200-301-practice-exams-2026/)
 - [Cisco CCNA 200-301 OSPF VLAN STP](https://www.udemy.com/course/cisco-ccna-200-301-ospf-vlan-stp-practice-exams-2026/)
@@ -363,7 +372,6 @@ I also write practice exams built from the official exam guides, with an explana
 - [Cisco CCNA 200-301 v2.0](https://www.udemy.com/course/cisco-ccna-200-301-v2-practice-exams-2027/)
 - [Cisco CCNA Automation 200-901](https://www.udemy.com/course/cisco-ccna-automation-200-901-ccnaauto-practice-exams-2026/)
 - [Cisco CCST IT Support 100-140](https://www.udemy.com/course/cisco-ccst-it-support-100-140-practice-exams-2027/)
-- [Cisco CCST Networking 100-150](https://www.udemy.com/course/cisco-ccst-networking-100-150-extra-practice-exams-2026/)
 - [Cisco CCST Networking 100-150](https://www.udemy.com/course/cisco-ccst-networking-100-150-practice-exams-2026/)
 - [Cisco Meraki 500-220 ECMS](https://www.udemy.com/course/cisco-meraki-500-220-ecms-practice-exams-2027/)
 - [Cisco SSCA 300-740](https://www.udemy.com/course/cisco-300-740-ssca-secure-cloud-access-practice-exams-2026/)
@@ -373,6 +381,11 @@ I also write practice exams built from the official exam guides, with an explana
 - [CWNP CWNA-110 Wireless Network Administrator](https://www.udemy.com/course/cwna-110-wireless-network-administrator-practice-exams-2026/)
 - [DNS and DNSSEC Deep Dive](https://www.udemy.com/course/dns-dnssec-deep-dive-practice-exams-2027/)
 - [EVPN-VXLAN: Data Center Fabric](https://www.udemy.com/course/evpn-vxlan-practice-tests-2027/)
+- [F5 302 BIG-IP DNS Specialist](https://www.udemy.com/course/f5-302-big-ip-dns-specialist-practice-exams-2027/)
+- [F5CAB1 F5 BIG-IP Install and Upgrade](https://www.udemy.com/course/f5cab1-f5-big-ip-install-upgrade-practice-exams-2027/)
+- [F5CAB2 F5 BIG-IP Data Plane Concepts](https://www.udemy.com/course/f5cab2-f5-big-ip-data-plane-concepts-practice-exams-2027/)
+- [F5CAB3 F5 BIG-IP Data Plane Config](https://www.udemy.com/course/f5cab3-f5-big-ip-data-plane-configuration-practice-exams-2027/)
+- [F5CAB4 F5 BIG-IP Control Plane Admin](https://www.udemy.com/course/f5cab4-f5-big-ip-control-plane-administration-practice-exams-2027/)
 - [HPE Aruba HPE6-A85 Campus Access](https://www.udemy.com/course/hpe-aruba-hpe6-a85-campus-access-practice-exams-2026/)
 - [HPE Aruba HPE7-A01 Campus Access](https://www.udemy.com/course/hpe-aruba-hpe7-a01-campus-access-practice-exams-2027/)
 - [HPE Aruba Switching HPE6-A86](https://www.udemy.com/course/hpe-aruba-networking-switching-associate-hpe6-a86-practice-exams-2026/)
@@ -467,7 +480,7 @@ I also write practice exams built from the official exam guides, with an explana
 
 </details>
 
-<details><summary><b>Portuguese editions: IT certifications</b> · 123</summary>
+<details><summary><b>Portuguese editions: IT certifications</b> · 124</summary>
 
 <details><summary><b>Kubernetes and CNCF</b> · 7</summary>
 
@@ -599,11 +612,12 @@ I also write practice exams built from the official exam guides, with an explana
 - [Palo Alto NGFW Engineer](https://www.udemy.com/course/simulado-palo-alto-ngfw-engineer-2026-portugues/)
 
 </details>
-<details><summary><b>Networking and virtualization</b> · 9</summary>
+<details><summary><b>Networking and virtualization</b> · 10</summary>
 
 - [CCNA 200-301 2026: Cisco](https://www.udemy.com/course/simulado-ccna-200-301-2026-cisco-em-portugues/)
 - [CCNP ENARSI 300-410](https://www.udemy.com/course/simulado-ccnp-enarsi-300-410-em-portugues-2026/)
 - [CCNP ENCOR 350-401](https://www.udemy.com/course/simulado-cisco-ccnp-encor-350-401-portugues/)
+- [Cisco CCNA 200-301 v2.0](https://www.udemy.com/course/simulado-cisco-ccna-200-301-v2-2027-portugues/)
 - [Cisco CCST Networking 100-150](https://www.udemy.com/course/simulado-cisco-ccst-networking-100-150-em-portugues/)
 - [CompTIA Network+ N10-009](https://www.udemy.com/course/simulado-comptia-network-n10-009-2026-em-portugues/)
 - [JNCIA-Junos JN0-106](https://www.udemy.com/course/simulado-juniper-jncia-junos-jn0-106-portugues/)
@@ -830,7 +844,7 @@ Hands-on guides with real lab output, in Brazilian Portuguese:
 Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero* (Terraform Associate 004) are coming to Amazon Kindle.
 
 
-[All 685 practice exams on Udemy](https://www.udemy.com/user/lucas-barros-194/)
+[All 699 practice exams on Udemy](https://www.udemy.com/user/lucas-barros-194/)
 
 
 <!--START_SECTION:activity-->
