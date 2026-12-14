@@ -95,6 +95,10 @@
   "merged_by": "alanfranciscos",
   "thanks": null
  },
+ "https://github.com/Mongey/terraform-provider-kafka/pull/690": {
+  "merged_by": "Mongey",
+  "thanks": null
+ },
  "https://github.com/OHF-Voice/piper1-gpl/pull/353": {
   "merged_by": "synesthesiam",
   "thanks": null
@@ -379,6 +383,10 @@
   "merged_by": "tico24",
   "thanks": null
  },
+ "https://github.com/argoproj/argo-helm/pull/4214": {
+  "merged_by": "tico24",
+  "thanks": null
+ },
  "https://github.com/auth0/terraform-provider-auth0/pull/1788": {
   "merged_by": "duedares-rvj",
   "thanks": null
@@ -397,6 +405,10 @@
  },
  "https://github.com/awslabs/eks-node-viewer/pull/547": {
   "merged_by": "tzneal",
+  "thanks": null
+ },
+ "https://github.com/awslabs/mountpoint-s3-csi-driver/pull/1151": {
+  "merged_by": "yerzhan7",
   "thanks": null
  },
  "https://github.com/aziontech/lib/pull/494": {
@@ -655,6 +667,14 @@
   "merged_by": "duglin",
   "thanks": null
  },
+ "https://github.com/containerd/nerdctl/pull/5331": {
+  "merged_by": "AkihiroSuda",
+  "thanks": {
+   "login": "AkihiroSuda",
+   "quote": "Thanks",
+   "url": "https://github.com/containerd/nerdctl/pull/5331#pullrequestreview-6325613565"
+  }
+ },
  "https://github.com/coredns/coredns/pull/8746": {
   "merged_by": "mqasimsarfraz",
   "thanks": {
@@ -697,6 +717,14 @@
    "login": "hagaibarel",
    "quote": "Thanks for the PR!",
    "url": "https://github.com/coredns/helm/pull/295#issuecomment-6737796956"
+  }
+ },
+ "https://github.com/coredns/helm/pull/306": {
+  "merged_by": "hagaibarel",
+  "thanks": {
+   "login": "hagaibarel",
+   "quote": "Thanks for the PR!",
+   "url": "https://github.com/coredns/helm/pull/306#issuecomment-7693373309"
   }
  },
  "https://github.com/creativeprojects/resticprofile/pull/701": {
@@ -1671,6 +1699,14 @@
    "url": "https://github.com/fluent/fluentd/pull/5636#pullrequestreview-5914013583"
   }
  },
+ "https://github.com/fluent/fluentd/pull/5760": {
+  "merged_by": "Watson1978",
+  "thanks": {
+   "login": "Watson1978",
+   "quote": "Thank you for the fix.",
+   "url": "https://github.com/fluent/fluentd/pull/5760#pullrequestreview-6318473078"
+  }
+ },
  "https://github.com/gestaogovbr/Ro-dou/pull/379": {
   "merged_by": "edulauer",
   "thanks": null
@@ -1797,6 +1833,14 @@
    "login": "cristiGuranIonos",
    "quote": "Thanks for creating this!",
    "url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/pull/1061#issuecomment-6763548400"
+  }
+ },
+ "https://github.com/istio/istio/pull/62680": {
+  "merged_by": "istio-testing",
+  "thanks": {
+   "login": "istio-testing",
+   "quote": "Thanks for your PR.",
+   "url": "https://github.com/istio/istio/pull/62680#issuecomment-6685361453"
   }
  },
  "https://github.com/jenkinsci/explain-error-plugin/pull/267": {
@@ -1962,6 +2006,14 @@
  "https://github.com/knative/eventing/pull/9509": {
   "merged_by": "knative-prow[bot]",
   "thanks": null
+ },
+ "https://github.com/knative/eventing/pull/9514": {
+  "merged_by": "knative-prow[bot]",
+  "thanks": {
+   "login": "creydr",
+   "quote": "Thanks a lot for the fix",
+   "url": "https://github.com/knative/eventing/pull/9514#pullrequestreview-6326918039"
+  }
  },
  "https://github.com/kokuwaio/helm-charts/pull/251": {
   "merged_by": "monotek",
@@ -2391,6 +2443,14 @@
   "merged_by": "kubernetes-prow[bot]",
   "thanks": null
  },
+ "https://github.com/kubeshop/testkube/pull/8794": {
+  "merged_by": "vsukhin",
+  "thanks": {
+   "login": "vsukhin",
+   "quote": "nice improvement great job!",
+   "url": "https://github.com/kubeshop/testkube/pull/8794#pullrequestreview-6333178990"
+  }
+ },
  "https://github.com/kubevirt/containerized-data-importer/pull/4337": {
   "merged_by": "kubevirt-prow[bot]",
   "thanks": null
@@ -2401,6 +2461,14 @@
    "login": "leandroh",
    "quote": "Nice catch!",
    "url": "https://github.com/latitudesh/agent/pull/33#pullrequestreview-5830558918"
+  }
+ },
+ "https://github.com/latitudesh/examples/pull/72": {
+  "merged_by": "LanusseMorais",
+  "thanks": {
+   "login": "LanusseMorais",
+   "quote": "Thanks for the detailed write-up and the testing notes.",
+   "url": "https://github.com/latitudesh/examples/pull/72#issuecomment-7699940644"
   }
  },
  "https://github.com/latitudesh/terraform-provider-latitudesh/pull/263": {
@@ -2644,6 +2712,10 @@
   }
  },
  "https://github.com/openebs/lvm-localpv/pull/528": {
+  "merged_by": "mergify[bot]",
+  "thanks": null
+ },
+ "https://github.com/openebs/lvm-localpv/pull/536": {
   "merged_by": "mergify[bot]",
   "thanks": null
  },
@@ -3142,6 +3214,14 @@
  "https://github.com/stern/stern/pull/410": {
   "merged_by": "superbrothers",
   "thanks": null
+ },
+ "https://github.com/stern/stern/pull/411": {
+  "merged_by": "superbrothers",
+  "thanks": {
+   "login": "superbrothers",
+   "quote": "Thank you for your contribution!",
+   "url": "https://github.com/stern/stern/pull/411#pullrequestreview-6330681377"
+  }
  },
  "https://github.com/stern/stern/pull/412": {
   "merged_by": "tksm",
