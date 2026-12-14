@@ -43,14 +43,15 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/a7189b7afee19432.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/cbac743eeabe52ca.svg" alt="Upstream PRs"> <img src="badges/a12b309761789b3b.svg" alt="Merged"> <img src="badges/5ed81f0de4b4af71.svg" alt="Projects"> <img src="badges/af40d47c8e3ab0e7.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/092d0263c5206238.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/54a518e87f7f928e.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/f94b4d5e0dfcf297.svg" alt="Upstream PRs"> <img src="badges/353a9fc5d10de038.svg" alt="Merged"> <img src="badges/98f3020ba4e0e6ef.svg" alt="Projects"> <img src="badges/af40d47c8e3ab0e7.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/0f58d139723b0e87.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
-39 pull requests merged across 15 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
+40 pull requests merged across 15 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
 
 | Repository | Pull request | Merged | Approved by |
 |---|---|---|---|
+| [kubernetes-sigs/dra-example-driver](https://github.com/kubernetes-sigs/dra-example-driver) <sub>SIG subproject</sub> | [Skip config validation in the webhook on ResourceClaim updates](https://github.com/kubernetes-sigs/dra-example-driver/pull/300) | 2026-12-13 |  |
 | [kubernetes-sigs/kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) <sub>SIG subproject</sub> | [🐛 (API): bind the fallback flags of external plugins so the user args can be parsed](https://github.com/kubernetes-sigs/kubebuilder/pull/6169) | 2026-12-07 |  |
 | [kubernetes-sigs/aws-ebs-csi-driver](https://github.com/kubernetes-sigs/aws-ebs-csi-driver) <sub>SIG subproject</sub> | [Honor leaderElection values for csi-resizer and allow lease tuning in the chart schema](https://github.com/kubernetes-sigs/aws-ebs-csi-driver/pull/3101) | 2026-12-04 | [@ConnorJC3](https://github.com/ConnorJC3) |
 | [kubernetes-sigs/e2e-framework](https://github.com/kubernetes-sigs/e2e-framework) <sub>SIG subproject</sub> | [conditions: wait for observed generation in DaemonSetReady](https://github.com/kubernetes-sigs/e2e-framework/pull/607) | 2026-12-01 | [@vladimirvivien](https://github.com/vladimirvivien) |
@@ -93,7 +94,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 574 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 578 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 20 merged in 8 repos</summary>
 
@@ -153,10 +154,14 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 537 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 541 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| [bpg/terraform-provider-proxmox](https://github.com/bpg/terraform-provider-proxmox) | [fix(vm)!: apply a disk path_in_datastore change to another volume](https://github.com/bpg/terraform-provider-proxmox/pull/3441) | 2026-12-13 | [@bpg-dev](https://github.com/bpg-dev) | 🙏 [@bpg-dev](https://github.com/bpg/terraform-provider-proxmox/pull/3441#pullrequestreview-6322868423): <i>"Hey 👋🏼 Thanks a lot for the fix!"</i> |
+| <img src="badges/0eaf6813db61638f.svg" alt="CloudEvents ecosystem: not the main CloudEvents repository" title="CloudEvents ecosystem: not the main CloudEvents repository"><br>[cloudevents/sdk-go](https://github.com/cloudevents/sdk-go) | [client: do not let Finish mask the handler error in receiveInvoker](https://github.com/cloudevents/sdk-go/pull/1396) | 2026-12-13 | [@duglin](https://github.com/duglin) |  |
+| <img src="badges/9de60dc7c3e0f898.svg" alt="Prometheus ecosystem: not the main Prometheus repository" title="Prometheus ecosystem: not the main Prometheus repository"><br>[prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) | [[prometheus-adapter] Fix service annotations indentation](https://github.com/prometheus-community/helm-charts/pull/7532) | 2026-12-13 | [@steven-sheehy](https://github.com/steven-sheehy) |  |
+| <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/dra-example-driver](https://github.com/kubernetes-sigs/dra-example-driver) | [Skip config validation in the webhook on ResourceClaim updates](https://github.com/kubernetes-sigs/dra-example-driver/pull/300) | 2026-12-13 | bot |  |
 | [kubecolor/kubecolor](https://github.com/kubecolor/kubecolor) | [feat: resolve kuberc aliases to color the command they run](https://github.com/kubecolor/kubecolor/pull/409) | 2026-12-12 | [@applejag](https://github.com/applejag) |  |
 | [gestaogovbr/Ro-dou](https://github.com/gestaogovbr/Ro-dou) | [fix: codifica usuário e senha do PostgreSQL nas conexões do Helm](https://github.com/gestaogovbr/Ro-dou/pull/384) | 2026-12-11 | [@edulauer](https://github.com/edulauer) |  |
 | [fluent-plugins-nursery/fluent-plugin-concat](https://github.com/fluent-plugins-nursery/fluent-plugin-concat) | [Remove the partial fields from records flushed by timeout or at shutdown](https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/175) | 2026-12-11 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent-plugins-nursery/fluent-plugin-concat/pull/175#pullrequestreview-5884834057): <i>"Thanks for this."</i> |
@@ -168,22 +173,18 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [dbt-labs/terraform-provider-dbtcloud](https://github.com/dbt-labs/terraform-provider-dbtcloud) | [fix: remove databricks and spark credentials from state on 404](https://github.com/dbt-labs/terraform-provider-dbtcloud/pull/797) | 2026-12-07 | [@majalegac](https://github.com/majalegac) |  |
 | <img src="badges/9de60dc7c3e0f898.svg" alt="Prometheus ecosystem: not the main Prometheus repository" title="Prometheus ecosystem: not the main Prometheus repository"><br>[prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) | [[prometheus-yet-another-cloudwatch-exporter] Add dnsPolicy and dnsConfig](https://github.com/prometheus-community/helm-charts/pull/7545) | 2026-12-07 | [@andriikushch](https://github.com/andriikushch) | 🙏 [@andriikushch](https://github.com/prometheus-community/helm-charts/pull/7545#issuecomment-7099186162): <i>"Hi and @somaz94 👋 Thanks for the clean PR!"</i> |
 | [Flux159/mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes) | [fix: find the jobs of a cronjob in kubectl_logs](https://github.com/Flux159/mcp-server-kubernetes/pull/400) | 2026-12-07 | [@rr-paras-patel](https://github.com/rr-paras-patel) | 🙏 [@rr-paras-patel](https://github.com/Flux159/mcp-server-kubernetes/pull/400#issuecomment-6889050365): <i>"Thanks for the fix, the owner-reference lookup is the right approach."</i> |
-| [stakater/Reloader](https://github.com/stakater/Reloader) | [fix(handler): keep reloading other workloads when one update fails](https://github.com/stakater/Reloader/pull/1282) | 2026-12-06 | [@msafwankarim](https://github.com/msafwankarim) |  |
-| <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluent-plugin-kafka](https://github.com/fluent/fluent-plugin-kafka) | [out_kafka: Fix the record that hit BufferOverflow being dropped](https://github.com/fluent/fluent-plugin-kafka/pull/639) | 2026-12-05 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent/fluent-plugin-kafka/pull/639#pullrequestreview-6010668423): <i>"Thanks for the fix."</i> |
-| <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluentd-kubernetes-daemonset](https://github.com/fluent/fluentd-kubernetes-daemonset) | [Fix startupscript pos_file ignoring FLUENT_POS_EXTRA_DIR](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1706) | 2026-12-05 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1706#pullrequestreview-6109962802): <i>"Thanks for reverting the generated files."</i> |
-| <img src="badges/818560963278dc1e.svg" alt="Fluentd ecosystem: not the main Fluentd repository" title="Fluentd ecosystem: not the main Fluentd repository"><br>[fluent/fluentd-kubernetes-daemonset](https://github.com/fluent/fluentd-kubernetes-daemonset) | [Fix opensearch https failing with ENOENT when client cert env vars are unset](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1702) | 2026-12-05 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent/fluentd-kubernetes-daemonset/pull/1702#pullrequestreview-6109882303): <i>"Thanks for reverting the generated files."</i> |
 
-[All 537 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 541 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 314 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 324 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
-- Official CNCF Graduated: 34 in 16 repos
+- Official CNCF Graduated: 35 in 17 repos
 - Official CNCF Incubating: 6 in 5 repos
-- Official CNCF Sandbox: 13 in 5 repos
-- CNCF ecosystem: 104 in 56 repos
-- Other: 157 in 107 repos
+- Official CNCF Sandbox: 14 in 6 repos
+- CNCF ecosystem: 110 in 62 repos
+- Other: 159 in 109 repos
 
 <!--END_SECTION:activity-->
 

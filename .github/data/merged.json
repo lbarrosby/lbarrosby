@@ -595,6 +595,14 @@
    "url": "https://github.com/bpg/terraform-provider-proxmox/pull/3342#pullrequestreview-6099068515"
   }
  },
+ "https://github.com/bpg/terraform-provider-proxmox/pull/3441": {
+  "merged_by": "bpg-dev",
+  "thanks": {
+   "login": "bpg-dev",
+   "quote": "Hey 👋🏼 Thanks a lot for the fix!",
+   "url": "https://github.com/bpg/terraform-provider-proxmox/pull/3441#pullrequestreview-6322868423"
+  }
+ },
  "https://github.com/buildkite/terraform-provider-buildkite/pull/1336": {
   "merged_by": "petetomasik",
   "thanks": {
@@ -641,6 +649,10 @@
  },
  "https://github.com/civo/terraform-provider-civo/pull/438": {
   "merged_by": "fulviodenza",
+  "thanks": null
+ },
+ "https://github.com/cloudevents/sdk-go/pull/1396": {
+  "merged_by": "duglin",
   "thanks": null
  },
  "https://github.com/coredns/coredns/pull/8746": {
@@ -2219,6 +2231,10 @@
   "merged_by": "kubernetes-prow[bot]",
   "thanks": null
  },
+ "https://github.com/kubernetes-sigs/dra-example-driver/pull/300": {
+  "merged_by": "kubernetes-prow[bot]",
+  "thanks": null
+ },
  "https://github.com/kubernetes-sigs/e2e-framework/pull/605": {
   "merged_by": "kubernetes-prow[bot]",
   "thanks": {
@@ -2869,6 +2885,10 @@
  },
  "https://github.com/prometheus-community/helm-charts/pull/7531": {
   "merged_by": "zeritti",
+  "thanks": null
+ },
+ "https://github.com/prometheus-community/helm-charts/pull/7532": {
+  "merged_by": "steven-sheehy",
   "thanks": null
  },
  "https://github.com/prometheus-community/helm-charts/pull/7533": {
