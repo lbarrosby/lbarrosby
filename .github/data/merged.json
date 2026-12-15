@@ -719,6 +719,14 @@
    "url": "https://github.com/coredns/helm/pull/295#issuecomment-6737796956"
   }
  },
+ "https://github.com/coredns/helm/pull/301": {
+  "merged_by": "hagaibarel",
+  "thanks": {
+   "login": "hagaibarel",
+   "quote": "Thanks for the PR!",
+   "url": "https://github.com/coredns/helm/pull/301#issuecomment-7727898273"
+  }
+ },
  "https://github.com/coredns/helm/pull/306": {
   "merged_by": "hagaibarel",
   "thanks": {
@@ -942,6 +950,10 @@
    "quote": "Thanks for catching this!",
    "url": "https://github.com/etcd-io/auger/pull/540#issuecomment-6803725395"
   }
+ },
+ "https://github.com/falcosecurity/falcoctl/pull/1131": {
+  "merged_by": "poiana",
+  "thanks": null
  },
  "https://github.com/falcosecurity/falcosidekick/pull/1478": {
   "merged_by": "poiana",
@@ -2415,6 +2427,14 @@
    "url": "https://github.com/kubernetes-sigs/kubebuilder/pull/6170#pullrequestreview-5860926201"
   }
  },
+ "https://github.com/kubernetes-sigs/network-policy-api/pull/437": {
+  "merged_by": "kubernetes-prow[bot]",
+  "thanks": {
+   "login": "npinaeva",
+   "quote": "thanks for the fix!",
+   "url": "https://github.com/kubernetes-sigs/network-policy-api/pull/437#issuecomment-7739156099"
+  }
+ },
  "https://github.com/kubernetes-sigs/node-feature-discovery/pull/2662": {
   "merged_by": "kubernetes-prow[bot]",
   "thanks": {
@@ -2774,6 +2794,26 @@
    "quote": "Thanks for the fix.",
    "url": "https://github.com/openobserve/openobserve-helm-chart/pull/288#issuecomment-6906366069"
   }
+ },
+ "https://github.com/openobserve/openobserve-helm-chart/pull/289": {
+  "merged_by": "prabhatsharma",
+  "thanks": {
+   "login": "vinayakopenobserve",
+   "quote": "Thanks, this looks good.",
+   "url": "https://github.com/openobserve/openobserve-helm-chart/pull/289#issuecomment-6906487569"
+  }
+ },
+ "https://github.com/openobserve/openobserve-helm-chart/pull/290": {
+  "merged_by": "prabhatsharma",
+  "thanks": null
+ },
+ "https://github.com/openobserve/openobserve-helm-chart/pull/291": {
+  "merged_by": "prabhatsharma",
+  "thanks": null
+ },
+ "https://github.com/openobserve/openobserve-helm-chart/pull/292": {
+  "merged_by": "prabhatsharma",
+  "thanks": null
  },
  "https://github.com/openobserve/openobserve-helm-chart/pull/293": {
   "merged_by": "vinayakopenobserve",

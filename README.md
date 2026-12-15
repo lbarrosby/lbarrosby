@@ -43,14 +43,15 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/54a518e87f7f928e.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/67728b15f46129d9.svg" alt="Upstream PRs"> <img src="badges/b172430b5d056e32.svg" alt="Merged"> <img src="badges/8ec0a5ad04051e26.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/670f03b3a9e6f7c1.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ceff9ff9aeac8ec6.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/67728b15f46129d9.svg" alt="Upstream PRs"> <img src="badges/86fc6fb21beb45d5.svg" alt="Merged"> <img src="badges/8ec0a5ad04051e26.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/17620153b2e6b5cc.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
-40 pull requests merged across 15 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
+41 pull requests merged across 16 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
 
 | Repository | Pull request | Merged | Approved by |
 |---|---|---|---|
+| [kubernetes-sigs/network-policy-api](https://github.com/kubernetes-sigs/network-policy-api) <sub>SIG subproject</sub> | [conformance: reject empty implementation contact](https://github.com/kubernetes-sigs/network-policy-api/pull/437) | 2026-12-15 | [@npinaeva](https://github.com/npinaeva) |
 | [kubernetes-sigs/dra-example-driver](https://github.com/kubernetes-sigs/dra-example-driver) <sub>SIG subproject</sub> | [Skip config validation in the webhook on ResourceClaim updates](https://github.com/kubernetes-sigs/dra-example-driver/pull/300) | 2026-12-13 |  |
 | [kubernetes-sigs/kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) <sub>SIG subproject</sub> | [🐛 (API): bind the fallback flags of external plugins so the user args can be parsed](https://github.com/kubernetes-sigs/kubebuilder/pull/6169) | 2026-12-07 |  |
 | [kubernetes-sigs/aws-ebs-csi-driver](https://github.com/kubernetes-sigs/aws-ebs-csi-driver) <sub>SIG subproject</sub> | [Honor leaderElection values for csi-resizer and allow lease tuning in the chart schema](https://github.com/kubernetes-sigs/aws-ebs-csi-driver/pull/3101) | 2026-12-04 | [@ConnorJC3](https://github.com/ConnorJC3) |
@@ -94,7 +95,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 590 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 597 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 22 merged in 9 repos</summary>
 
@@ -156,10 +157,17 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 551 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 558 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/network-policy-api](https://github.com/kubernetes-sigs/network-policy-api) | [conformance: reject empty implementation contact](https://github.com/kubernetes-sigs/network-policy-api/pull/437) | 2026-12-15 | bot | 🙏 [@npinaeva](https://github.com/kubernetes-sigs/network-policy-api/pull/437#issuecomment-7739156099): <i>"thanks for the fix!"</i> |
+| <img src="badges/ee2beb623f37a318.svg" alt="Falco ecosystem: not the main Falco repository" title="Falco ecosystem: not the main Falco repository"><br>[falcosecurity/falcoctl](https://github.com/falcosecurity/falcoctl) | [fix(follower): release wait group when canceled during startup jitter](https://github.com/falcosecurity/falcoctl/pull/1131) | 2026-12-15 | bot |  |
+| <img src="badges/7c5837c2a5195a45.svg" alt="CoreDNS ecosystem: not the main CoreDNS repository" title="CoreDNS ecosystem: not the main CoreDNS repository"><br>[coredns/helm](https://github.com/coredns/helm) | [fix: mount extraSecrets readable by the non-root CoreDNS user](https://github.com/coredns/helm/pull/301) | 2026-12-15 | [@hagaibarel](https://github.com/hagaibarel) | 🙏 [@hagaibarel](https://github.com/coredns/helm/pull/301#issuecomment-7727898273): <i>"Thanks for the PR!"</i> |
+| [openobserve/openobserve-helm-chart](https://github.com/openobserve/openobserve-helm-chart) | [fix(openobserve): honor auth.ZO_REPORT_USER_EMAIL and auth.ZO_REPORT_USER_PASSWORD](https://github.com/openobserve/openobserve-helm-chart/pull/291) | 2026-12-15 | [@prabhatsharma](https://github.com/prabhatsharma) |  |
+| [openobserve/openobserve-helm-chart](https://github.com/openobserve/openobserve-helm-chart) | [fix(openobserve): pass connection pool sizes and ZO_TRACING_EXTRA_ENVS to the ConfigMap](https://github.com/openobserve/openobserve-helm-chart/pull/292) | 2026-12-15 | [@prabhatsharma](https://github.com/prabhatsharma) |  |
+| [openobserve/openobserve-helm-chart](https://github.com/openobserve/openobserve-helm-chart) | [fix(openobserve): apply nodeSelector, affinity, resources and replicaCount to Dex](https://github.com/openobserve/openobserve-helm-chart/pull/290) | 2026-12-15 | [@prabhatsharma](https://github.com/prabhatsharma) |  |
+| [openobserve/openobserve-helm-chart](https://github.com/openobserve/openobserve-helm-chart) | [fix(openobserve,openobserve-standalone): pass group, kind and port to HTTPRoute parentRefs](https://github.com/openobserve/openobserve-helm-chart/pull/289) | 2026-12-15 | [@prabhatsharma](https://github.com/prabhatsharma) | 🙏 [@vinayakopenobserve](https://github.com/openobserve/openobserve-helm-chart/pull/289#issuecomment-6906487569): <i>"Thanks, this looks good."</i> |
 | [Mongey/terraform-provider-kafka](https://github.com/Mongey/terraform-provider-kafka) | [Support importing kafka_quota](https://github.com/Mongey/terraform-provider-kafka/pull/690) | 2026-12-14 | [@Mongey](https://github.com/Mongey) |  |
 | [kubeshop/testkube](https://github.com/kubeshop/testkube) | [fix: reserve explicit step ids before deriving ids from step names](https://github.com/kubeshop/testkube/pull/8794) | 2026-12-14 | [@vsukhin](https://github.com/vsukhin) | 🙏 [@vsukhin](https://github.com/kubeshop/testkube/pull/8794#pullrequestreview-6333178990): <i>"nice improvement great job!"</i> |
 | <img src="badges/a6416b87f43ccb74.svg" alt="Argo ecosystem: not the main Argo repository" title="Argo ecosystem: not the main Argo repository"><br>[argoproj/argo-helm](https://github.com/argoproj/argo-helm) | [fix(argo-cd): read the documented commitServer.extraEnvFrom value](https://github.com/argoproj/argo-helm/pull/4214) | 2026-12-14 | [@tico24](https://github.com/tico24) |  |
@@ -168,25 +176,18 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [stern/stern](https://github.com/stern/stern) | [fix: guard the label map in List against concurrent writes](https://github.com/stern/stern/pull/411) | 2026-12-14 | [@superbrothers](https://github.com/superbrothers) | 🙏 [@superbrothers](https://github.com/stern/stern/pull/411#pullrequestreview-6330681377): <i>"Thank you for your contribution!"</i> |
 | <img src="badges/538cd57f124b2e61.svg" alt="OpenEBS ecosystem: not the main OpenEBS repository" title="OpenEBS ecosystem: not the main OpenEBS repository"><br>[openebs/lvm-localpv](https://github.com/openebs/lvm-localpv) | [fix(snapshot): keep the snapshot when lvs fails during deletion](https://github.com/openebs/lvm-localpv/pull/536) | 2026-12-14 | bot |  |
 | <img src="badges/83cfe672e8f9a6f8.svg" alt="Knative ecosystem: not the main Knative repository" title="Knative ecosystem: not the main Knative repository"><br>[knative/eventing](https://github.com/knative/eventing) | [fix(parallel): drop deleted Parallels from the tracker](https://github.com/knative/eventing/pull/9514) | 2026-12-14 | bot | 🙏 [@creydr](https://github.com/knative/eventing/pull/9514#pullrequestreview-6326918039): <i>"Thanks a lot for the fix"</i> |
-| <img src="badges/7c5837c2a5195a45.svg" alt="CoreDNS ecosystem: not the main CoreDNS repository" title="CoreDNS ecosystem: not the main CoreDNS repository"><br>[coredns/helm](https://github.com/coredns/helm) | [fix: default the metrics containerPort when prometheus has no address](https://github.com/coredns/helm/pull/306) | 2026-12-14 | [@hagaibarel](https://github.com/hagaibarel) | 🙏 [@hagaibarel](https://github.com/coredns/helm/pull/306#issuecomment-7693373309): <i>"Thanks for the PR!"</i> |
-| <img src="badges/11a6efcc65590718.svg" alt="containerd ecosystem: not the main containerd repository" title="containerd ecosystem: not the main containerd repository"><br>[containerd/nerdctl](https://github.com/containerd/nerdctl) | [fix(compose): honor deploy.restart_policy condition on-failure](https://github.com/containerd/nerdctl/pull/5331) | 2026-12-14 | [@AkihiroSuda](https://github.com/AkihiroSuda) | 🙏 [@AkihiroSuda](https://github.com/containerd/nerdctl/pull/5331#pullrequestreview-6325613565): <i>"Thanks"</i> |
-| [bpg/terraform-provider-proxmox](https://github.com/bpg/terraform-provider-proxmox) | [fix(vm)!: apply a disk path_in_datastore change to another volume](https://github.com/bpg/terraform-provider-proxmox/pull/3441) | 2026-12-13 | [@bpg-dev](https://github.com/bpg-dev) | 🙏 [@bpg-dev](https://github.com/bpg/terraform-provider-proxmox/pull/3441#pullrequestreview-6322868423): <i>"Hey 👋🏼 Thanks a lot for the fix!"</i> |
-| <img src="badges/0eaf6813db61638f.svg" alt="CloudEvents ecosystem: not the main CloudEvents repository" title="CloudEvents ecosystem: not the main CloudEvents repository"><br>[cloudevents/sdk-go](https://github.com/cloudevents/sdk-go) | [client: do not let Finish mask the handler error in receiveInvoker](https://github.com/cloudevents/sdk-go/pull/1396) | 2026-12-13 | [@duglin](https://github.com/duglin) |  |
-| <img src="badges/9de60dc7c3e0f898.svg" alt="Prometheus ecosystem: not the main Prometheus repository" title="Prometheus ecosystem: not the main Prometheus repository"><br>[prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) | [[prometheus-adapter] Fix service annotations indentation](https://github.com/prometheus-community/helm-charts/pull/7532) | 2026-12-13 | [@steven-sheehy](https://github.com/steven-sheehy) |  |
-| <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/dra-example-driver](https://github.com/kubernetes-sigs/dra-example-driver) | [Skip config validation in the webhook on ResourceClaim updates](https://github.com/kubernetes-sigs/dra-example-driver/pull/300) | 2026-12-13 | bot |  |
-| [kubecolor/kubecolor](https://github.com/kubecolor/kubecolor) | [feat: resolve kuberc aliases to color the command they run](https://github.com/kubecolor/kubecolor/pull/409) | 2026-12-12 | [@applejag](https://github.com/applejag) |  |
 
-[All 551 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 558 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 330 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 323 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 33 in 16 repos
 - Official CNCF Incubating: 6 in 5 repos
 - Official CNCF Sandbox: 14 in 6 repos
-- CNCF ecosystem: 113 in 69 repos
-- Other: 164 in 115 repos
+- CNCF ecosystem: 110 in 66 repos
+- Other: 160 in 114 repos
 
 <!--END_SECTION:activity-->
 
