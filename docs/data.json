@@ -4628,16 +4628,16 @@
 "org": "elastic",
 "title": "fix(ml_anomaly_detection_job): clear description when removed from config",
 "url": "https://github.com/elastic/terraform-provider-elasticstack/pull/5495",
-"status": "open",
+"status": "merged",
 "level": "other",
 "project": "",
 "scope": "",
 "opened": "2026-11-11",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
+"merged": "2026-12-15",
+"merged_by": "tehbooom",
+"thanks_by": "tehbooom",
+"thanks": "Thank you!",
+"thanks_url": "https://github.com/elastic/terraform-provider-elasticstack/pull/5495#pullrequestreview-6230229282"
 },
 {
 "repo": "petoju/terraform-provider-mysql",
@@ -10990,22 +10990,6 @@
 "thanks_by": "fesanghary",
 "thanks": "Thanks for the clear report and fix!",
 "thanks_url": "https://github.com/bloomberg/causal-ts/pull/96#issuecomment-6689923258"
-},
-{
-"repo": "losisin/helm-values-schema-json",
-"org": "losisin",
-"title": "fix: resolve YAML aliases and merge keys in values",
-"url": "https://github.com/losisin/helm-values-schema-json/pull/417",
-"status": "open",
-"level": "other",
-"project": "",
-"scope": "",
-"opened": "2026-11-06",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
 },
 {
 "repo": "fluent/fluentd-kubernetes-daemonset",

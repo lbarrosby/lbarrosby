@@ -887,6 +887,14 @@
    "url": "https://github.com/elastic/terraform-provider-ec/pull/1125#pullrequestreview-6072046228"
   }
  },
+ "https://github.com/elastic/terraform-provider-elasticstack/pull/5495": {
+  "merged_by": "tehbooom",
+  "thanks": {
+   "login": "tehbooom",
+   "quote": "Thank you!",
+   "url": "https://github.com/elastic/terraform-provider-elasticstack/pull/5495#pullrequestreview-6230229282"
+  }
+ },
  "https://github.com/equinix/cli/pull/68": {
   "merged_by": "ctreatma",
   "thanks": {
