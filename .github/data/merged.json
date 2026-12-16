@@ -2255,6 +2255,10 @@
   "merged_by": "kubernetes-prow[bot]",
   "thanks": null
  },
+ "https://github.com/kubernetes-sigs/cluster-api-provider-azure/pull/6899": {
+  "merged_by": "kubernetes-prow[bot]",
+  "thanks": null
+ },
  "https://github.com/kubernetes-sigs/cluster-inventory-api/pull/100": {
   "merged_by": "kubernetes-prow[bot]",
   "thanks": {
@@ -2784,6 +2788,10 @@
   "thanks": null
  },
  "https://github.com/openebs/zfs-localpv/pull/798": {
+  "merged_by": "mergify[bot]",
+  "thanks": null
+ },
+ "https://github.com/openebs/zfs-localpv/pull/800": {
   "merged_by": "mergify[bot]",
   "thanks": null
  },

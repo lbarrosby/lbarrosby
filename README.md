@@ -43,14 +43,15 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ceff9ff9aeac8ec6.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/6fcee9511d1b0e21.svg" alt="Upstream PRs"> <img src="badges/8afe33ae0c0934e6.svg" alt="Merged"> <img src="badges/a07083fe5955a4d7.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/ddb2e13ae698924d.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/7f88840697e1bdf4.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/6fcee9511d1b0e21.svg" alt="Upstream PRs"> <img src="badges/4b619d9c786357c9.svg" alt="Merged"> <img src="badges/a07083fe5955a4d7.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/ddb2e13ae698924d.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
-41 pull requests merged across 16 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
+42 pull requests merged across 17 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
 
 | Repository | Pull request | Merged | Approved by |
 |---|---|---|---|
+| [kubernetes-sigs/cluster-api-provider-azure](https://github.com/kubernetes-sigs/cluster-api-provider-azure) <sub>SIG subproject</sub> | [Validate VMSS ultra disk support only in requested failure domains](https://github.com/kubernetes-sigs/cluster-api-provider-azure/pull/6899) | 2026-12-16 |  |
 | [kubernetes-sigs/network-policy-api](https://github.com/kubernetes-sigs/network-policy-api) <sub>SIG subproject</sub> | [conformance: reject empty implementation contact](https://github.com/kubernetes-sigs/network-policy-api/pull/437) | 2026-12-15 | [@npinaeva](https://github.com/npinaeva) |
 | [kubernetes-sigs/dra-example-driver](https://github.com/kubernetes-sigs/dra-example-driver) <sub>SIG subproject</sub> | [Skip config validation in the webhook on ResourceClaim updates](https://github.com/kubernetes-sigs/dra-example-driver/pull/300) | 2026-12-13 |  |
 | [kubernetes-sigs/kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) <sub>SIG subproject</sub> | [🐛 (API): bind the fallback flags of external plugins so the user args can be parsed](https://github.com/kubernetes-sigs/kubebuilder/pull/6169) | 2026-12-07 |  |
@@ -95,7 +96,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 598 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 600 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 22 merged in 9 repos</summary>
 
@@ -157,10 +158,12 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 559 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 561 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/cluster-api-provider-azure](https://github.com/kubernetes-sigs/cluster-api-provider-azure) | [Validate VMSS ultra disk support only in requested failure domains](https://github.com/kubernetes-sigs/cluster-api-provider-azure/pull/6899) | 2026-12-16 | bot |  |
+| <img src="badges/538cd57f124b2e61.svg" alt="OpenEBS ecosystem: not the main OpenEBS repository" title="OpenEBS ecosystem: not the main OpenEBS repository"><br>[openebs/zfs-localpv](https://github.com/openebs/zfs-localpv) | [fix(helm): use an existing priority class when priorityClass.create is false](https://github.com/openebs/zfs-localpv/pull/800) | 2026-12-16 | bot |  |
 | [elastic/terraform-provider-elasticstack](https://github.com/elastic/terraform-provider-elasticstack) | [fix(ml_anomaly_detection_job): clear description when removed from config](https://github.com/elastic/terraform-provider-elasticstack/pull/5495) | 2026-12-15 | [@tehbooom](https://github.com/tehbooom) | 🙏 [@tehbooom](https://github.com/elastic/terraform-provider-elasticstack/pull/5495#pullrequestreview-6230229282): <i>"Thank you!"</i> |
 | <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/network-policy-api](https://github.com/kubernetes-sigs/network-policy-api) | [conformance: reject empty implementation contact](https://github.com/kubernetes-sigs/network-policy-api/pull/437) | 2026-12-15 | bot | 🙏 [@npinaeva](https://github.com/kubernetes-sigs/network-policy-api/pull/437#issuecomment-7739156099): <i>"thanks for the fix!"</i> |
 | <img src="badges/ee2beb623f37a318.svg" alt="Falco ecosystem: not the main Falco repository" title="Falco ecosystem: not the main Falco repository"><br>[falcosecurity/falcoctl](https://github.com/falcosecurity/falcoctl) | [fix(follower): release wait group when canceled during startup jitter](https://github.com/falcosecurity/falcoctl/pull/1131) | 2026-12-15 | bot |  |
@@ -174,19 +177,17 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | <img src="badges/a6416b87f43ccb74.svg" alt="Argo ecosystem: not the main Argo repository" title="Argo ecosystem: not the main Argo repository"><br>[argoproj/argo-helm](https://github.com/argoproj/argo-helm) | [fix(argo-cd): read the documented commitServer.extraEnvFrom value](https://github.com/argoproj/argo-helm/pull/4214) | 2026-12-14 | [@tico24](https://github.com/tico24) |  |
 | [awslabs/mountpoint-s3-csi-driver](https://github.com/awslabs/mountpoint-s3-csi-driver) | [Skip empty mount options when parsing Mountpoint arguments](https://github.com/awslabs/mountpoint-s3-csi-driver/pull/1151) | 2026-12-14 | [@yerzhan7](https://github.com/yerzhan7) |  |
 | [latitudesh/examples](https://github.com/latitudesh/examples) | [fix(k8s-demo-app): ship marked and DOMPurify in the frontend ConfigMap](https://github.com/latitudesh/examples/pull/72) | 2026-12-14 | [@LanusseMorais](https://github.com/LanusseMorais) | 🙏 [@LanusseMorais](https://github.com/latitudesh/examples/pull/72#issuecomment-7699940644): <i>"Thanks for the detailed write-up and the testing notes."</i> |
-| [stern/stern](https://github.com/stern/stern) | [fix: guard the label map in List against concurrent writes](https://github.com/stern/stern/pull/411) | 2026-12-14 | [@superbrothers](https://github.com/superbrothers) | 🙏 [@superbrothers](https://github.com/stern/stern/pull/411#pullrequestreview-6330681377): <i>"Thank you for your contribution!"</i> |
-| <img src="badges/538cd57f124b2e61.svg" alt="OpenEBS ecosystem: not the main OpenEBS repository" title="OpenEBS ecosystem: not the main OpenEBS repository"><br>[openebs/lvm-localpv](https://github.com/openebs/lvm-localpv) | [fix(snapshot): keep the snapshot when lvs fails during deletion](https://github.com/openebs/lvm-localpv/pull/536) | 2026-12-14 | bot |  |
 
-[All 559 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 561 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 321 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 319 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 33 in 16 repos
 - Official CNCF Incubating: 6 in 5 repos
 - Official CNCF Sandbox: 14 in 6 repos
-- CNCF ecosystem: 110 in 66 repos
+- CNCF ecosystem: 108 in 65 repos
 - Other: 158 in 112 repos
 
 <!--END_SECTION:activity-->
