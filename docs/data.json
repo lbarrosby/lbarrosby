@@ -10916,16 +10916,16 @@
 "org": "kubernetes",
 "title": "cloud-provider: test route controller triggers and route_sync_total labels",
 "url": "https://github.com/kubernetes/kubernetes/pull/143871",
-"status": "open",
+"status": "merged",
 "level": "graduated",
 "project": "Kubernetes",
 "scope": "core",
 "opened": "2026-11-06",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
+"merged": "2026-12-16",
+"merged_by": "bot",
+"thanks_by": "lukasmetzner",
+"thanks": "thanks for the contribution",
+"thanks_url": "https://github.com/kubernetes/kubernetes/pull/143871#issuecomment-7124998010"
 },
 {
 "repo": "luthermonson/go-proxmox",

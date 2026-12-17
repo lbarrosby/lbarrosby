@@ -2471,6 +2471,14 @@
   "merged_by": "kubernetes-prow[bot]",
   "thanks": null
  },
+ "https://github.com/kubernetes/kubernetes/pull/143871": {
+  "merged_by": "kubernetes-prow[bot]",
+  "thanks": {
+   "login": "lukasmetzner",
+   "quote": "thanks for the contribution",
+   "url": "https://github.com/kubernetes/kubernetes/pull/143871#issuecomment-7124998010"
+  }
+ },
  "https://github.com/kubernetes/kubernetes/pull/143991": {
   "merged_by": "kubernetes-prow[bot]",
   "thanks": null

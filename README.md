@@ -43,14 +43,15 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/7f88840697e1bdf4.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/6fcee9511d1b0e21.svg" alt="Upstream PRs"> <img src="badges/4b619d9c786357c9.svg" alt="Merged"> <img src="badges/a07083fe5955a4d7.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/ddb2e13ae698924d.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/66875a619a3f6bd5.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ad99bd9829e9c97a.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/6fcee9511d1b0e21.svg" alt="Upstream PRs"> <img src="badges/f2fc99cca4f03963.svg" alt="Merged"> <img src="badges/a07083fe5955a4d7.svg" alt="Projects"> <img src="badges/cc9512d0c6c17f41.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/c84a89033142e288.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
-42 pull requests merged across 17 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
+43 pull requests merged across 17 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
 
 | Repository | Pull request | Merged | Approved by |
 |---|---|---|---|
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) <sub>core</sub> | [cloud-provider: test route controller triggers and route_sync_total labels](https://github.com/kubernetes/kubernetes/pull/143871) | 2026-12-16 | [@lukasmetzner](https://github.com/lukasmetzner), [@elmiko](https://github.com/elmiko) |
 | [kubernetes-sigs/cluster-api-provider-azure](https://github.com/kubernetes-sigs/cluster-api-provider-azure) <sub>SIG subproject</sub> | [Validate VMSS ultra disk support only in requested failure domains](https://github.com/kubernetes-sigs/cluster-api-provider-azure/pull/6899) | 2026-12-16 |  |
 | [kubernetes-sigs/network-policy-api](https://github.com/kubernetes-sigs/network-policy-api) <sub>SIG subproject</sub> | [conformance: reject empty implementation contact](https://github.com/kubernetes-sigs/network-policy-api/pull/437) | 2026-12-15 | [@npinaeva](https://github.com/npinaeva) |
 | [kubernetes-sigs/dra-example-driver](https://github.com/kubernetes-sigs/dra-example-driver) <sub>SIG subproject</sub> | [Skip config validation in the webhook on ResourceClaim updates](https://github.com/kubernetes-sigs/dra-example-driver/pull/300) | 2026-12-13 |  |
@@ -96,12 +97,13 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 600 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 601 with filters](https://lbarrosby.github.io/lbarrosby/)
 
-<details open><summary><b>Official CNCF Graduated projects</b> · 22 merged in 9 repos</summary>
+<details open><summary><b>Official CNCF Graduated projects</b> · 23 merged in 9 repos</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| <img src="badges/13186f79da2018f1.svg" alt="Kubernetes: official repository of a CNCF graduated project" title="Kubernetes: official repository of a CNCF graduated project"><br>[kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | [cloud-provider: test route controller triggers and route_sync_total labels](https://github.com/kubernetes/kubernetes/pull/143871) | 2026-12-16 | bot | 🙏 [@lukasmetzner](https://github.com/kubernetes/kubernetes/pull/143871#issuecomment-7124998010): <i>"thanks for the contribution"</i> |
 | <img src="badges/d7b8f8276474ccaa.svg" alt="Istio: official repository of a CNCF graduated project" title="Istio: official repository of a CNCF graduated project"><br>[istio/istio](https://github.com/istio/istio) | [helm: allow network gateway ports in the gateway NetworkPolicy](https://github.com/istio/istio/pull/62680) | 2026-12-14 | [@istio-testing](https://github.com/istio-testing) | 🙏 [@istio-testing](https://github.com/istio/istio/pull/62680#issuecomment-6685361453): <i>"Thanks for your PR."</i> |
 | <img src="badges/ed3d1dd4865eb0d6.svg" alt="Fluentd: official repository of a CNCF graduated project" title="Fluentd: official repository of a CNCF graduated project"><br>[fluent/fluentd](https://github.com/fluent/fluentd) | [in_tail: flush multiline buffer when enable_watch_timer is false](https://github.com/fluent/fluentd/pull/5760) | 2026-12-14 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent/fluentd/pull/5760#pullrequestreview-6318473078): <i>"Thank you for the fix."</i> |
 | <img src="badges/ed3d1dd4865eb0d6.svg" alt="Fluentd: official repository of a CNCF graduated project" title="Fluentd: official repository of a CNCF graduated project"><br>[fluent/fluentd](https://github.com/fluent/fluentd) | [output: Fix rollback_write raising ArgumentError on a <secondary> output](https://github.com/fluent/fluentd/pull/5636) | 2026-12-05 | [@Watson1978](https://github.com/Watson1978) | 🙏 [@Watson1978](https://github.com/fluent/fluentd/pull/5636#pullrequestreview-5914013583): <i>"Thank you for the fix and the clear reproduction."</i> |
@@ -182,9 +184,9 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-**In review** · 319 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 318 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
-- Official CNCF Graduated: 33 in 16 repos
+- Official CNCF Graduated: 32 in 16 repos
 - Official CNCF Incubating: 6 in 5 repos
 - Official CNCF Sandbox: 14 in 6 repos
 - CNCF ecosystem: 108 in 65 repos
