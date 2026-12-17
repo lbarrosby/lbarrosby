@@ -2927,6 +2927,10 @@
   "merged_by": "jdetroyes",
   "thanks": null
  },
+ "https://github.com/otwld/ollama-helm/pull/297": {
+  "merged_by": "jdetroyes",
+  "thanks": null
+ },
  "https://github.com/ovh/terraform-provider-ovh/pull/1597": {
   "merged_by": "amstuta",
   "thanks": {
