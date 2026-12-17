@@ -43,7 +43,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ad99bd9829e9c97a.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/6fcee9511d1b0e21.svg" alt="Upstream PRs"> <img src="badges/1100448b2084e297.svg" alt="Merged"> <img src="badges/a07083fe5955a4d7.svg" alt="Projects"> <img src="badges/cc9512d0c6c17f41.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/c84a89033142e288.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ad99bd9829e9c97a.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/6fcee9511d1b0e21.svg" alt="Upstream PRs"> <img src="badges/afd348eef3c6f21a.svg" alt="Merged"> <img src="badges/a07083fe5955a4d7.svg" alt="Projects"> <img src="badges/cc9512d0c6c17f41.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/c84a89033142e288.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -97,7 +97,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 602 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 603 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 23 merged in 9 repos</summary>
 
@@ -160,10 +160,11 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 562 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 563 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| [otwld/ollama-helm](https://github.com/otwld/ollama-helm) | [fix: write models.create templates without shell expansion](https://github.com/otwld/ollama-helm/pull/298) | 2026-12-17 | [@jdetroyes](https://github.com/jdetroyes) |  |
 | [otwld/ollama-helm](https://github.com/otwld/ollama-helm) | [fix: mount each configMapRef Modelfile on its own path](https://github.com/otwld/ollama-helm/pull/297) | 2026-12-17 | [@jdetroyes](https://github.com/jdetroyes) |  |
 | <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/cluster-api-provider-azure](https://github.com/kubernetes-sigs/cluster-api-provider-azure) | [Validate VMSS ultra disk support only in requested failure domains](https://github.com/kubernetes-sigs/cluster-api-provider-azure/pull/6899) | 2026-12-16 | bot |  |
 | <img src="badges/538cd57f124b2e61.svg" alt="OpenEBS ecosystem: not the main OpenEBS repository" title="OpenEBS ecosystem: not the main OpenEBS repository"><br>[openebs/zfs-localpv](https://github.com/openebs/zfs-localpv) | [fix(helm): use an existing priority class when priorityClass.create is false](https://github.com/openebs/zfs-localpv/pull/800) | 2026-12-16 | bot |  |
@@ -178,19 +179,18 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [Mongey/terraform-provider-kafka](https://github.com/Mongey/terraform-provider-kafka) | [Support importing kafka_quota](https://github.com/Mongey/terraform-provider-kafka/pull/690) | 2026-12-14 | [@Mongey](https://github.com/Mongey) |  |
 | [kubeshop/testkube](https://github.com/kubeshop/testkube) | [fix: reserve explicit step ids before deriving ids from step names](https://github.com/kubeshop/testkube/pull/8794) | 2026-12-14 | [@vsukhin](https://github.com/vsukhin) | 🙏 [@vsukhin](https://github.com/kubeshop/testkube/pull/8794#pullrequestreview-6333178990): <i>"nice improvement great job!"</i> |
 | <img src="badges/a6416b87f43ccb74.svg" alt="Argo ecosystem: not the main Argo repository" title="Argo ecosystem: not the main Argo repository"><br>[argoproj/argo-helm](https://github.com/argoproj/argo-helm) | [fix(argo-cd): read the documented commitServer.extraEnvFrom value](https://github.com/argoproj/argo-helm/pull/4214) | 2026-12-14 | [@tico24](https://github.com/tico24) |  |
-| [awslabs/mountpoint-s3-csi-driver](https://github.com/awslabs/mountpoint-s3-csi-driver) | [Skip empty mount options when parsing Mountpoint arguments](https://github.com/awslabs/mountpoint-s3-csi-driver/pull/1151) | 2026-12-14 | [@yerzhan7](https://github.com/yerzhan7) |  |
 
-[All 562 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 563 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 317 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 316 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 32 in 16 repos
 - Official CNCF Incubating: 6 in 5 repos
 - Official CNCF Sandbox: 14 in 6 repos
 - CNCF ecosystem: 108 in 65 repos
-- Other: 157 in 112 repos
+- Other: 156 in 111 repos
 
 <!--END_SECTION:activity-->
 
