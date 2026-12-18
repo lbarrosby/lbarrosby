@@ -959,6 +959,14 @@
    "url": "https://github.com/etcd-io/auger/pull/540#issuecomment-6803725395"
   }
  },
+ "https://github.com/exoscale/terraform-provider-exoscale/pull/642": {
+  "merged_by": "quentinalbertone",
+  "thanks": {
+   "login": "quentinalbertone",
+   "quote": "Hi, thanks a lot for this!",
+   "url": "https://github.com/exoscale/terraform-provider-exoscale/pull/642#pullrequestreview-6276408471"
+  }
+ },
  "https://github.com/falcosecurity/falcoctl/pull/1131": {
   "merged_by": "poiana",
   "thanks": null

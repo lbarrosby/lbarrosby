@@ -12884,16 +12884,16 @@
 "org": "exoscale",
 "title": "fix(block_storage_volume_snapshot): remove from state when deleted outside of Terraform",
 "url": "https://github.com/exoscale/terraform-provider-exoscale/pull/642",
-"status": "open",
+"status": "merged",
 "level": "other",
 "project": "",
 "scope": "",
 "opened": "2026-11-05",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
+"merged": "2026-12-18",
+"merged_by": "quentinalbertone",
+"thanks_by": "quentinalbertone",
+"thanks": "Hi, thanks a lot for this!",
+"thanks_url": "https://github.com/exoscale/terraform-provider-exoscale/pull/642#pullrequestreview-6276408471"
 },
 {
 "repo": "kubernetes-sigs/e2e-framework",
