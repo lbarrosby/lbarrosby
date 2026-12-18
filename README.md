@@ -43,7 +43,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ad99bd9829e9c97a.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/6fcee9511d1b0e21.svg" alt="Upstream PRs"> <img src="badges/afd348eef3c6f21a.svg" alt="Merged"> <img src="badges/a07083fe5955a4d7.svg" alt="Projects"> <img src="badges/cc9512d0c6c17f41.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/c84a89033142e288.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ad99bd9829e9c97a.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/6fcee9511d1b0e21.svg" alt="Upstream PRs"> <img src="badges/c892b01af877478d.svg" alt="Merged"> <img src="badges/a07083fe5955a4d7.svg" alt="Projects"> <img src="badges/cc9512d0c6c17f41.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/2392cf2f98bb6c8a.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -97,7 +97,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 603 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 604 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 23 merged in 9 repos</summary>
 
@@ -129,10 +129,11 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details open><summary><b>Official CNCF Incubating projects</b> · 9 merged in 3 repos</summary>
+<details open><summary><b>Official CNCF Incubating projects</b> · 10 merged in 3 repos</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| <img src="badges/a3d970d64c74f408.svg" alt="Lima: official repository of a CNCF incubating project" title="Lima: official repository of a CNCF incubating project"><br>[lima-vm/lima](https://github.com/lima-vm/lima) | [cidata: only compare the Lima block of /etc/environment](https://github.com/lima-vm/lima/pull/5762) | 2026-12-18 | [@jandubois](https://github.com/jandubois) | 🙏 [@jandubois](https://github.com/lima-vm/lima/pull/5762#pullrequestreview-6405106503): <i>"Thanks, LGTM"</i> |
 | <img src="badges/a3d970d64c74f408.svg" alt="Lima: official repository of a CNCF incubating project" title="Lima: official repository of a CNCF incubating project"><br>[lima-vm/lima](https://github.com/lima-vm/lima) | [limactl shell: add --allow-env and --block-env](https://github.com/lima-vm/lima/pull/5776) | 2026-12-07 | [@jandubois](https://github.com/jandubois) | 🙏 [@jandubois](https://github.com/lima-vm/lima/pull/5776#pullrequestreview-5948702622): <i>"Thanks, LGTM Please squash commits and rebase on top of master once #5822 has been…"</i> |
 | <img src="badges/a3d970d64c74f408.svg" alt="Lima: official repository of a CNCF incubating project" title="Lima: official repository of a CNCF incubating project"><br>[lima-vm/lima](https://github.com/lima-vm/lima) | [guestagent: don't run kubectl when no kubeconfig is found](https://github.com/lima-vm/lima/pull/5746) | 2026-12-07 | [@AkihiroSuda](https://github.com/AkihiroSuda) | 🙏 [@jandubois](https://github.com/lima-vm/lima/pull/5746#pullrequestreview-5909268682): <i>"Thanks, LGTM I think the two checks with if kubeconfig!= '' in this file will now…"</i> |
 | <img src="badges/a3d970d64c74f408.svg" alt="Lima: official repository of a CNCF incubating project" title="Lima: official repository of a CNCF incubating project"><br>[lima-vm/lima](https://github.com/lima-vm/lima) | [downloader: don't leave a partial file at the local path](https://github.com/lima-vm/lima/pull/5751) | 2026-11-15 | [@jandubois](https://github.com/jandubois) | 🙏 [@jandubois](https://github.com/lima-vm/lima/pull/5751#pullrequestreview-5908833280): <i>"Thanks, LGTM"</i> |
@@ -184,10 +185,10 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-**In review** · 316 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 315 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 32 in 16 repos
-- Official CNCF Incubating: 6 in 5 repos
+- Official CNCF Incubating: 5 in 5 repos
 - Official CNCF Sandbox: 14 in 6 repos
 - CNCF ecosystem: 108 in 65 repos
 - Other: 156 in 111 repos

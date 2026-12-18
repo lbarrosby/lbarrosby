@@ -2555,6 +2555,14 @@
    "url": "https://github.com/lima-vm/lima/pull/5751#pullrequestreview-5908833280"
   }
  },
+ "https://github.com/lima-vm/lima/pull/5762": {
+  "merged_by": "jandubois",
+  "thanks": {
+   "login": "jandubois",
+   "quote": "Thanks, LGTM",
+   "url": "https://github.com/lima-vm/lima/pull/5762#pullrequestreview-6405106503"
+  }
+ },
  "https://github.com/lima-vm/lima/pull/5776": {
   "merged_by": "jandubois",
   "thanks": {
