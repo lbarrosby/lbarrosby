@@ -43,7 +43,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ad99bd9829e9c97a.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/6fcee9511d1b0e21.svg" alt="Upstream PRs"> <img src="badges/2a6a97af9c591245.svg" alt="Merged"> <img src="badges/a07083fe5955a4d7.svg" alt="Projects"> <img src="badges/cc9512d0c6c17f41.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/d7a38d7ca7bbbcab.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ad99bd9829e9c97a.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/6fcee9511d1b0e21.svg" alt="Upstream PRs"> <img src="badges/dc9cc1448c12f461.svg" alt="Merged"> <img src="badges/a07083fe5955a4d7.svg" alt="Projects"> <img src="badges/cc9512d0c6c17f41.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/d7a38d7ca7bbbcab.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -97,7 +97,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 607 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 608 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 23 merged in 9 repos</summary>
 
@@ -161,10 +161,11 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 566 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 567 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| <img src="badges/05cf55303ab581f8.svg" alt="Carvel ecosystem: not the main Carvel repository" title="Carvel ecosystem: not the main Carvel repository"><br>[carvel-dev/kapp](https://github.com/carvel-dev/kapp) | [Fix StringMatcher panic on bare glob or empty pattern](https://github.com/carvel-dev/kapp/pull/1155) | 2026-12-19 | [@joaopapereira](https://github.com/joaopapereira) |  |
 | [ansible-collections/community.general](https://github.com/ansible-collections/community.general) | [ufw: read default policies from /etc/default/ufw when inactive](https://github.com/ansible-collections/community.general/pull/13245) | 2026-12-18 | [@felixfontein](https://github.com/felixfontein) | 🙏 [@felixfontein](https://github.com/ansible-collections/community.general/pull/13245#issuecomment-7856195819): <i>"thanks for your contribution!"</i> |
 | [ansible-collections/community.general](https://github.com/ansible-collections/community.general) | [kernel_blacklist: do not create the blacklist file in check mode](https://github.com/ansible-collections/community.general/pull/13594) | 2026-12-18 | [@felixfontein](https://github.com/felixfontein) | 🙏 [@felixfontein](https://github.com/ansible-collections/community.general/pull/13594#issuecomment-7856168426): <i>"thanks for fixing this!"</i> |
 | [exoscale/terraform-provider-exoscale](https://github.com/exoscale/terraform-provider-exoscale) | [fix(block_storage_volume_snapshot): remove from state when deleted outside of Terraform](https://github.com/exoscale/terraform-provider-exoscale/pull/642) | 2026-12-18 | [@quentinalbertone](https://github.com/quentinalbertone) | 🙏 [@quentinalbertone](https://github.com/exoscale/terraform-provider-exoscale/pull/642#pullrequestreview-6276408471): <i>"Hi, thanks a lot for this!"</i> |
@@ -179,18 +180,17 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [openobserve/openobserve-helm-chart](https://github.com/openobserve/openobserve-helm-chart) | [fix(openobserve): honor auth.ZO_REPORT_USER_EMAIL and auth.ZO_REPORT_USER_PASSWORD](https://github.com/openobserve/openobserve-helm-chart/pull/291) | 2026-12-15 | [@prabhatsharma](https://github.com/prabhatsharma) |  |
 | [openobserve/openobserve-helm-chart](https://github.com/openobserve/openobserve-helm-chart) | [fix(openobserve): pass connection pool sizes and ZO_TRACING_EXTRA_ENVS to the ConfigMap](https://github.com/openobserve/openobserve-helm-chart/pull/292) | 2026-12-15 | [@prabhatsharma](https://github.com/prabhatsharma) |  |
 | [openobserve/openobserve-helm-chart](https://github.com/openobserve/openobserve-helm-chart) | [fix(openobserve): apply nodeSelector, affinity, resources and replicaCount to Dex](https://github.com/openobserve/openobserve-helm-chart/pull/290) | 2026-12-15 | [@prabhatsharma](https://github.com/prabhatsharma) |  |
-| [openobserve/openobserve-helm-chart](https://github.com/openobserve/openobserve-helm-chart) | [fix(openobserve,openobserve-standalone): pass group, kind and port to HTTPRoute parentRefs](https://github.com/openobserve/openobserve-helm-chart/pull/289) | 2026-12-15 | [@prabhatsharma](https://github.com/prabhatsharma) | 🙏 [@vinayakopenobserve](https://github.com/openobserve/openobserve-helm-chart/pull/289#issuecomment-6906487569): <i>"Thanks, this looks good."</i> |
 
-[All 566 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 567 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 312 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 311 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 32 in 16 repos
 - Official CNCF Incubating: 5 in 5 repos
 - Official CNCF Sandbox: 14 in 6 repos
-- CNCF ecosystem: 108 in 65 repos
+- CNCF ecosystem: 107 in 64 repos
 - Other: 153 in 109 repos
 
 <!--END_SECTION:activity-->

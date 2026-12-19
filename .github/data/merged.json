@@ -663,6 +663,10 @@
    "url": "https://github.com/bytebase/terraform-provider-bytebase/pull/218#pullrequestreview-6070320292"
   }
  },
+ "https://github.com/carvel-dev/kapp/pull/1155": {
+  "merged_by": "joaopapereira",
+  "thanks": null
+ },
  "https://github.com/cert-manager/cert-manager/pull/9556": {
   "merged_by": "cert-manager-prow[bot]",
   "thanks": null
