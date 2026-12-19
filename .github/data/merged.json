@@ -323,12 +323,28 @@
    "url": "https://github.com/aminueza/terraform-provider-minio/pull/1352#pullrequestreview-6014890397"
   }
  },
+ "https://github.com/ansible-collections/community.general/pull/13245": {
+  "merged_by": "felixfontein",
+  "thanks": {
+   "login": "felixfontein",
+   "quote": "thanks for your contribution!",
+   "url": "https://github.com/ansible-collections/community.general/pull/13245#issuecomment-7856195819"
+  }
+ },
  "https://github.com/ansible-collections/community.general/pull/13246": {
   "merged_by": "felixfontein",
   "thanks": {
    "login": "felixfontein",
    "quote": "thanks for your contribution!",
    "url": "https://github.com/ansible-collections/community.general/pull/13246#issuecomment-7034081656"
+  }
+ },
+ "https://github.com/ansible-collections/community.general/pull/13594": {
+  "merged_by": "felixfontein",
+  "thanks": {
+   "login": "felixfontein",
+   "quote": "thanks for fixing this!",
+   "url": "https://github.com/ansible-collections/community.general/pull/13594#issuecomment-7856168426"
   }
  },
  "https://github.com/ansible-collections/community.proxmox/pull/559": {
