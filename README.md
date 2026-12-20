@@ -43,14 +43,16 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ad99bd9829e9c97a.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/2a333be63d69c3ce.svg" alt="Upstream PRs"> <img src="badges/dc9cc1448c12f461.svg" alt="Merged"> <img src="badges/078d6382fa485469.svg" alt="Projects"> <img src="badges/cc9512d0c6c17f41.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/d7a38d7ca7bbbcab.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/db34cdf4b3d37f35.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/5279615f3bdfa5bd.svg" alt="Upstream PRs"> <img src="badges/1bb96e803c0e60a6.svg" alt="Merged"> <img src="badges/2d77dc46a32a192f.svg" alt="Projects"> <img src="badges/cc9512d0c6c17f41.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/4eac6f4f9a2595fb.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
-43 pull requests merged across 17 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
+45 pull requests merged across 17 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
 
 | Repository | Pull request | Merged | Approved by |
 |---|---|---|---|
+| [kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset) <sub>SIG subproject</sub> | [Keep elastic scaling within the int32 pod count limits](https://github.com/kubernetes-sigs/jobset/pull/1397) | 2026-12-20 |  |
+| [kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset) <sub>SIG subproject</sub> | [Validate spec.coordinator when it changes on update](https://github.com/kubernetes-sigs/jobset/pull/1395) | 2026-12-20 | [@kannon92](https://github.com/kannon92) |
 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) <sub>core</sub> | [cloud-provider: test route controller triggers and route_sync_total labels](https://github.com/kubernetes/kubernetes/pull/143871) | 2026-12-16 | [@lukasmetzner](https://github.com/lukasmetzner), [@elmiko](https://github.com/elmiko) |
 | [kubernetes-sigs/cluster-api-provider-azure](https://github.com/kubernetes-sigs/cluster-api-provider-azure) <sub>SIG subproject</sub> | [Validate VMSS ultra disk support only in requested failure domains](https://github.com/kubernetes-sigs/cluster-api-provider-azure/pull/6899) | 2026-12-16 |  |
 | [kubernetes-sigs/network-policy-api](https://github.com/kubernetes-sigs/network-policy-api) <sub>SIG subproject</sub> | [conformance: reject empty implementation contact](https://github.com/kubernetes-sigs/network-policy-api/pull/437) | 2026-12-15 | [@npinaeva](https://github.com/npinaeva) |
@@ -97,7 +99,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 608 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 611 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 23 merged in 9 repos</summary>
 
@@ -129,10 +131,11 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details open><summary><b>Official CNCF Incubating projects</b> · 10 merged in 3 repos</summary>
+<details open><summary><b>Official CNCF Incubating projects</b> · 11 merged in 3 repos</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| <img src="badges/8f6922db595b1bff.svg" alt="Contour: official repository of a CNCF incubating project" title="Contour: official repository of a CNCF incubating project"><br>[projectcontour/contour](https://github.com/projectcontour/contour) | [internal/envoy: include health check and upstream validation fields in cluster name](https://github.com/projectcontour/contour/pull/7836) | 2026-12-20 | [@tsaarni](https://github.com/tsaarni) | 🙏 [@tsaarni](https://github.com/projectcontour/contour/pull/7836#issuecomment-7888129843): <i>"Thanks for contributing!"</i> |
 | <img src="badges/a3d970d64c74f408.svg" alt="Lima: official repository of a CNCF incubating project" title="Lima: official repository of a CNCF incubating project"><br>[lima-vm/lima](https://github.com/lima-vm/lima) | [cidata: only compare the Lima block of /etc/environment](https://github.com/lima-vm/lima/pull/5762) | 2026-12-18 | [@jandubois](https://github.com/jandubois) | 🙏 [@jandubois](https://github.com/lima-vm/lima/pull/5762#pullrequestreview-6405106503): <i>"Thanks, LGTM"</i> |
 | <img src="badges/a3d970d64c74f408.svg" alt="Lima: official repository of a CNCF incubating project" title="Lima: official repository of a CNCF incubating project"><br>[lima-vm/lima](https://github.com/lima-vm/lima) | [limactl shell: add --allow-env and --block-env](https://github.com/lima-vm/lima/pull/5776) | 2026-12-07 | [@jandubois](https://github.com/jandubois) | 🙏 [@jandubois](https://github.com/lima-vm/lima/pull/5776#pullrequestreview-5948702622): <i>"Thanks, LGTM Please squash commits and rebase on top of master once #5822 has been…"</i> |
 | <img src="badges/a3d970d64c74f408.svg" alt="Lima: official repository of a CNCF incubating project" title="Lima: official repository of a CNCF incubating project"><br>[lima-vm/lima](https://github.com/lima-vm/lima) | [guestagent: don't run kubectl when no kubeconfig is found](https://github.com/lima-vm/lima/pull/5746) | 2026-12-07 | [@AkihiroSuda](https://github.com/AkihiroSuda) | 🙏 [@jandubois](https://github.com/lima-vm/lima/pull/5746#pullrequestreview-5909268682): <i>"Thanks, LGTM I think the two checks with if kubeconfig!= '' in this file will now…"</i> |
@@ -161,10 +164,12 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 567 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 569 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset) | [Keep elastic scaling within the int32 pod count limits](https://github.com/kubernetes-sigs/jobset/pull/1397) | 2026-12-20 | bot |  |
+| <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset) | [Validate spec.coordinator when it changes on update](https://github.com/kubernetes-sigs/jobset/pull/1395) | 2026-12-20 | bot |  |
 | <img src="badges/05cf55303ab581f8.svg" alt="Carvel ecosystem: not the main Carvel repository" title="Carvel ecosystem: not the main Carvel repository"><br>[carvel-dev/kapp](https://github.com/carvel-dev/kapp) | [Fix StringMatcher panic on bare glob or empty pattern](https://github.com/carvel-dev/kapp/pull/1155) | 2026-12-19 | [@joaopapereira](https://github.com/joaopapereira) |  |
 | [ansible-collections/community.general](https://github.com/ansible-collections/community.general) | [ufw: read default policies from /etc/default/ufw when inactive](https://github.com/ansible-collections/community.general/pull/13245) | 2026-12-18 | [@felixfontein](https://github.com/felixfontein) | 🙏 [@felixfontein](https://github.com/ansible-collections/community.general/pull/13245#issuecomment-7856195819): <i>"thanks for your contribution!"</i> |
 | [ansible-collections/community.general](https://github.com/ansible-collections/community.general) | [kernel_blacklist: do not create the blacklist file in check mode](https://github.com/ansible-collections/community.general/pull/13594) | 2026-12-18 | [@felixfontein](https://github.com/felixfontein) | 🙏 [@felixfontein](https://github.com/ansible-collections/community.general/pull/13594#issuecomment-7856168426): <i>"thanks for fixing this!"</i> |
@@ -178,20 +183,18 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | <img src="badges/ee2beb623f37a318.svg" alt="Falco ecosystem: not the main Falco repository" title="Falco ecosystem: not the main Falco repository"><br>[falcosecurity/falcoctl](https://github.com/falcosecurity/falcoctl) | [fix(follower): release wait group when canceled during startup jitter](https://github.com/falcosecurity/falcoctl/pull/1131) | 2026-12-15 | bot |  |
 | <img src="badges/7c5837c2a5195a45.svg" alt="CoreDNS ecosystem: not the main CoreDNS repository" title="CoreDNS ecosystem: not the main CoreDNS repository"><br>[coredns/helm](https://github.com/coredns/helm) | [fix: mount extraSecrets readable by the non-root CoreDNS user](https://github.com/coredns/helm/pull/301) | 2026-12-15 | [@hagaibarel](https://github.com/hagaibarel) | 🙏 [@hagaibarel](https://github.com/coredns/helm/pull/301#issuecomment-7727898273): <i>"Thanks for the PR!"</i> |
 | [openobserve/openobserve-helm-chart](https://github.com/openobserve/openobserve-helm-chart) | [fix(openobserve): honor auth.ZO_REPORT_USER_EMAIL and auth.ZO_REPORT_USER_PASSWORD](https://github.com/openobserve/openobserve-helm-chart/pull/291) | 2026-12-15 | [@prabhatsharma](https://github.com/prabhatsharma) |  |
-| [openobserve/openobserve-helm-chart](https://github.com/openobserve/openobserve-helm-chart) | [fix(openobserve): pass connection pool sizes and ZO_TRACING_EXTRA_ENVS to the ConfigMap](https://github.com/openobserve/openobserve-helm-chart/pull/292) | 2026-12-15 | [@prabhatsharma](https://github.com/prabhatsharma) |  |
-| [openobserve/openobserve-helm-chart](https://github.com/openobserve/openobserve-helm-chart) | [fix(openobserve): apply nodeSelector, affinity, resources and replicaCount to Dex](https://github.com/openobserve/openobserve-helm-chart/pull/290) | 2026-12-15 | [@prabhatsharma](https://github.com/prabhatsharma) |  |
 
-[All 567 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 569 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 332 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 331 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
-- Official CNCF Graduated: 34 in 16 repos
-- Official CNCF Incubating: 5 in 5 repos
+- Official CNCF Graduated: 35 in 16 repos
+- Official CNCF Incubating: 4 in 4 repos
 - Official CNCF Sandbox: 18 in 8 repos
-- CNCF ecosystem: 115 in 70 repos
-- Other: 160 in 115 repos
+- CNCF ecosystem: 113 in 69 repos
+- Other: 161 in 116 repos
 
 <!--END_SECTION:activity-->
 

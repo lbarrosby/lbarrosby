@@ -2407,6 +2407,10 @@
    "url": "https://github.com/kubernetes-sigs/jobset/pull/1394#issuecomment-6907220734"
   }
  },
+ "https://github.com/kubernetes-sigs/jobset/pull/1395": {
+  "merged_by": "kubernetes-prow[bot]",
+  "thanks": null
+ },
  "https://github.com/kubernetes-sigs/jobset/pull/1396": {
   "merged_by": "kubernetes-prow[bot]",
   "thanks": {
@@ -2414,6 +2418,10 @@
    "quote": "Thanks for the fix!",
    "url": "https://github.com/kubernetes-sigs/jobset/pull/1396#issuecomment-6908224011"
   }
+ },
+ "https://github.com/kubernetes-sigs/jobset/pull/1397": {
+  "merged_by": "kubernetes-prow[bot]",
+  "thanks": null
  },
  "https://github.com/kubernetes-sigs/jobset/pull/1398": {
   "merged_by": "kubernetes-prow[bot]",
@@ -3037,6 +3045,14 @@
    "login": "tsaarni",
    "quote": "Thank you for contributing!",
    "url": "https://github.com/projectcontour/contour/pull/7821#pullrequestreview-5803527120"
+  }
+ },
+ "https://github.com/projectcontour/contour/pull/7836": {
+  "merged_by": "tsaarni",
+  "thanks": {
+   "login": "tsaarni",
+   "quote": "Thanks for contributing!",
+   "url": "https://github.com/projectcontour/contour/pull/7836#issuecomment-7888129843"
   }
  },
  "https://github.com/prometheus-community/helm-charts/pull/7505": {
