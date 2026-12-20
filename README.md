@@ -43,7 +43,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ad99bd9829e9c97a.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/9a1dd0475e599c0b.svg" alt="Upstream PRs"> <img src="badges/dc9cc1448c12f461.svg" alt="Merged"> <img src="badges/4bd691bf1fd7196a.svg" alt="Projects"> <img src="badges/cc9512d0c6c17f41.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/d7a38d7ca7bbbcab.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ad99bd9829e9c97a.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/2a333be63d69c3ce.svg" alt="Upstream PRs"> <img src="badges/dc9cc1448c12f461.svg" alt="Merged"> <img src="badges/078d6382fa485469.svg" alt="Projects"> <img src="badges/cc9512d0c6c17f41.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/d7a38d7ca7bbbcab.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -185,13 +185,13 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-**In review** · 323 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 332 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 34 in 16 repos
 - Official CNCF Incubating: 5 in 5 repos
-- Official CNCF Sandbox: 15 in 7 repos
-- CNCF ecosystem: 110 in 66 repos
-- Other: 159 in 114 repos
+- Official CNCF Sandbox: 18 in 8 repos
+- CNCF ecosystem: 115 in 70 repos
+- Other: 160 in 115 repos
 
 <!--END_SECTION:activity-->
 
