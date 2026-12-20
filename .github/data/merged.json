@@ -2427,6 +2427,10 @@
   "merged_by": "kubernetes-prow[bot]",
   "thanks": null
  },
+ "https://github.com/kubernetes-sigs/kube-network-policies/pull/462": {
+  "merged_by": "kubernetes-prow[bot]",
+  "thanks": null
+ },
  "https://github.com/kubernetes-sigs/kubebuilder/pull/6160": {
   "merged_by": "kubernetes-prow[bot]",
   "thanks": {
