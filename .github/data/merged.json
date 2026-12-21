@@ -2099,6 +2099,10 @@
    "url": "https://github.com/knative/eventing/pull/9514#pullrequestreview-6326918039"
   }
  },
+ "https://github.com/knative/eventing/pull/9515": {
+  "merged_by": "knative-prow[bot]",
+  "thanks": null
+ },
  "https://github.com/knative/eventing/pull/9517": {
   "merged_by": "knative-prow[bot]",
   "thanks": null
