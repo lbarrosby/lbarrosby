@@ -1883,6 +1883,14 @@
    "url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/pull/1061#issuecomment-6763548400"
   }
  },
+ "https://github.com/istio/istio/pull/62659": {
+  "merged_by": "istio-testing",
+  "thanks": {
+   "login": "istio-policy-bot",
+   "quote": "Thanks for contributing!",
+   "url": "https://github.com/istio/istio/pull/62659#issuecomment-6650365777"
+  }
+ },
  "https://github.com/istio/istio/pull/62680": {
   "merged_by": "istio-testing",
   "thanks": {
