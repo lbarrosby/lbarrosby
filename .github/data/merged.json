@@ -399,6 +399,10 @@
   "merged_by": "tico24",
   "thanks": null
  },
+ "https://github.com/argoproj/argo-helm/pull/4212": {
+  "merged_by": "tico24",
+  "thanks": null
+ },
  "https://github.com/argoproj/argo-helm/pull/4214": {
   "merged_by": "tico24",
   "thanks": null
@@ -682,6 +686,22 @@
  "https://github.com/civo/terraform-provider-civo/pull/438": {
   "merged_by": "fulviodenza",
   "thanks": null
+ },
+ "https://github.com/civo/terraform-provider-civo/pull/441": {
+  "merged_by": "fulviodenza",
+  "thanks": {
+   "login": "fulviodenza",
+   "quote": "Thanks, nice catch.",
+   "url": "https://github.com/civo/terraform-provider-civo/pull/441#pullrequestreview-6374322608"
+  }
+ },
+ "https://github.com/civo/terraform-provider-civo/pull/442": {
+  "merged_by": "fulviodenza",
+  "thanks": {
+   "login": "fulviodenza",
+   "quote": "Thanks, both problems are real and the split is right.",
+   "url": "https://github.com/civo/terraform-provider-civo/pull/442#pullrequestreview-6374323155"
+  }
  },
  "https://github.com/cloudevents/sdk-go/pull/1396": {
   "merged_by": "duglin",
@@ -2063,6 +2083,14 @@
   "merged_by": "knative-prow[bot]",
   "thanks": null
  },
+ "https://github.com/knative/eventing/pull/9511": {
+  "merged_by": "knative-prow[bot]",
+  "thanks": null
+ },
+ "https://github.com/knative/eventing/pull/9513": {
+  "merged_by": "knative-prow[bot]",
+  "thanks": null
+ },
  "https://github.com/knative/eventing/pull/9514": {
   "merged_by": "knative-prow[bot]",
   "thanks": {
@@ -2070,6 +2098,10 @@
    "quote": "Thanks a lot for the fix",
    "url": "https://github.com/knative/eventing/pull/9514#pullrequestreview-6326918039"
   }
+ },
+ "https://github.com/knative/eventing/pull/9517": {
+  "merged_by": "knative-prow[bot]",
+  "thanks": null
  },
  "https://github.com/kokuwaio/helm-charts/pull/251": {
   "merged_by": "monotek",
@@ -2537,6 +2569,14 @@
    "login": "vsukhin",
    "quote": "nice improvement great job!",
    "url": "https://github.com/kubeshop/testkube/pull/8794#pullrequestreview-6333178990"
+  }
+ },
+ "https://github.com/kubeshop/testkube/pull/8807": {
+  "merged_by": "vsukhin",
+  "thanks": {
+   "login": "vsukhin",
+   "quote": "thank you nice catch!",
+   "url": "https://github.com/kubeshop/testkube/pull/8807#pullrequestreview-6438711528"
   }
  },
  "https://github.com/kubevirt/containerized-data-importer/pull/4337": {

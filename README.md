@@ -43,7 +43,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/9c13dc29c742e6e3.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/71bfd9ad40358a3f.svg" alt="Upstream PRs"> <img src="badges/4d21ae17d430d1a8.svg" alt="Merged"> <img src="badges/7498f6606fa5e887.svg" alt="Projects"> <img src="badges/8dd06df20d2bec08.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/a3acb56cff9fcfce.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/9c13dc29c742e6e3.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/6513d2a9bfab3b06.svg" alt="Upstream PRs"> <img src="badges/88b240cbffe148d9.svg" alt="Merged"> <img src="badges/bcb96a0c833ac8e8.svg" alt="Projects"> <img src="badges/8dd06df20d2bec08.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/fb7bd27800ecb1d3.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -100,7 +100,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 613 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 619 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 24 merged in 9 repos</summary>
 
@@ -166,10 +166,17 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 570 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 576 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| <img src="badges/83cfe672e8f9a6f8.svg" alt="Knative ecosystem: not the main Knative repository" title="Knative ecosystem: not the main Knative repository"><br>[knative/eventing](https://github.com/knative/eventing) | [fix(apiserversource): drop deleted ApiServerSources from the tracker](https://github.com/knative/eventing/pull/9511) | 2026-12-21 | bot |  |
+| <img src="badges/83cfe672e8f9a6f8.svg" alt="Knative ecosystem: not the main Knative repository" title="Knative ecosystem: not the main Knative repository"><br>[knative/eventing](https://github.com/knative/eventing) | [fix(pingsource): drop deleted PingSources from the tracker](https://github.com/knative/eventing/pull/9513) | 2026-12-21 | bot |  |
+| <img src="badges/a6416b87f43ccb74.svg" alt="Argo ecosystem: not the main Argo repository" title="Argo ecosystem: not the main Argo repository"><br>[argoproj/argo-helm](https://github.com/argoproj/argo-helm) | [fix(argocd-image-updater): render service.externalIPs as a list](https://github.com/argoproj/argo-helm/pull/4212) | 2026-12-21 | [@tico24](https://github.com/tico24) |  |
+| [civo/terraform-provider-civo](https://github.com/civo/terraform-provider-civo) | [fix(network): drop a network deleted outside Terraform from state](https://github.com/civo/terraform-provider-civo/pull/442) | 2026-12-21 | [@fulviodenza](https://github.com/fulviodenza) | 🙏 [@fulviodenza](https://github.com/civo/terraform-provider-civo/pull/442#pullrequestreview-6374323155): <i>"Thanks, both problems are real and the split is right."</i> |
+| [civo/terraform-provider-civo](https://github.com/civo/terraform-provider-civo) | [fix(kubernetes): drop a node pool deleted outside Terraform from state](https://github.com/civo/terraform-provider-civo/pull/441) | 2026-12-21 | [@fulviodenza](https://github.com/fulviodenza) | 🙏 [@fulviodenza](https://github.com/civo/terraform-provider-civo/pull/441#pullrequestreview-6374322608): <i>"Thanks, nice catch."</i> |
+| [kubeshop/testkube](https://github.com/kubeshop/testkube) | [fix(expressions): keep every digit of integers above 2^53 in jq()](https://github.com/kubeshop/testkube/pull/8807) | 2026-12-21 | [@vsukhin](https://github.com/vsukhin) | 🙏 [@vsukhin](https://github.com/kubeshop/testkube/pull/8807#pullrequestreview-6438711528): <i>"thank you nice catch!"</i> |
+| <img src="badges/83cfe672e8f9a6f8.svg" alt="Knative ecosystem: not the main Knative repository" title="Knative ecosystem: not the main Knative repository"><br>[knative/eventing](https://github.com/knative/eventing) | [fix(eventpolicy): drop deleted EventPolicies from the tracker](https://github.com/knative/eventing/pull/9517) | 2026-12-21 | bot |  |
 | <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/kube-network-policies](https://github.com/kubernetes-sigs/kube-network-policies) | [network: check TCP header length before reading it in ParsePacket](https://github.com/kubernetes-sigs/kube-network-policies/pull/462) | 2026-12-20 | bot |  |
 | <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset) | [Keep elastic scaling within the int32 pod count limits](https://github.com/kubernetes-sigs/jobset/pull/1397) | 2026-12-20 | bot |  |
 | <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset) | [Validate spec.coordinator when it changes on update](https://github.com/kubernetes-sigs/jobset/pull/1395) | 2026-12-20 | bot |  |
@@ -178,25 +185,18 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [ansible-collections/community.general](https://github.com/ansible-collections/community.general) | [kernel_blacklist: do not create the blacklist file in check mode](https://github.com/ansible-collections/community.general/pull/13594) | 2026-12-18 | [@felixfontein](https://github.com/felixfontein) | 🙏 [@felixfontein](https://github.com/ansible-collections/community.general/pull/13594#issuecomment-7856168426): <i>"thanks for fixing this!"</i> |
 | [exoscale/terraform-provider-exoscale](https://github.com/exoscale/terraform-provider-exoscale) | [fix(block_storage_volume_snapshot): remove from state when deleted outside of Terraform](https://github.com/exoscale/terraform-provider-exoscale/pull/642) | 2026-12-18 | [@quentinalbertone](https://github.com/quentinalbertone) | 🙏 [@quentinalbertone](https://github.com/exoscale/terraform-provider-exoscale/pull/642#pullrequestreview-6276408471): <i>"Hi, thanks a lot for this!"</i> |
 | [otwld/ollama-helm](https://github.com/otwld/ollama-helm) | [fix: write models.create templates without shell expansion](https://github.com/otwld/ollama-helm/pull/298) | 2026-12-17 | [@jdetroyes](https://github.com/jdetroyes) |  |
-| [otwld/ollama-helm](https://github.com/otwld/ollama-helm) | [fix: mount each configMapRef Modelfile on its own path](https://github.com/otwld/ollama-helm/pull/297) | 2026-12-17 | [@jdetroyes](https://github.com/jdetroyes) |  |
-| <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/cluster-api-provider-azure](https://github.com/kubernetes-sigs/cluster-api-provider-azure) | [Validate VMSS ultra disk support only in requested failure domains](https://github.com/kubernetes-sigs/cluster-api-provider-azure/pull/6899) | 2026-12-16 | bot |  |
-| <img src="badges/538cd57f124b2e61.svg" alt="OpenEBS ecosystem: not the main OpenEBS repository" title="OpenEBS ecosystem: not the main OpenEBS repository"><br>[openebs/zfs-localpv](https://github.com/openebs/zfs-localpv) | [fix(helm): use an existing priority class when priorityClass.create is false](https://github.com/openebs/zfs-localpv/pull/800) | 2026-12-16 | bot |  |
-| [elastic/terraform-provider-elasticstack](https://github.com/elastic/terraform-provider-elasticstack) | [fix(ml_anomaly_detection_job): clear description when removed from config](https://github.com/elastic/terraform-provider-elasticstack/pull/5495) | 2026-12-15 | [@tehbooom](https://github.com/tehbooom) | 🙏 [@tehbooom](https://github.com/elastic/terraform-provider-elasticstack/pull/5495#pullrequestreview-6230229282): <i>"Thank you!"</i> |
-| <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/network-policy-api](https://github.com/kubernetes-sigs/network-policy-api) | [conformance: reject empty implementation contact](https://github.com/kubernetes-sigs/network-policy-api/pull/437) | 2026-12-15 | bot | 🙏 [@npinaeva](https://github.com/kubernetes-sigs/network-policy-api/pull/437#issuecomment-7739156099): <i>"thanks for the fix!"</i> |
-| <img src="badges/ee2beb623f37a318.svg" alt="Falco ecosystem: not the main Falco repository" title="Falco ecosystem: not the main Falco repository"><br>[falcosecurity/falcoctl](https://github.com/falcosecurity/falcoctl) | [fix(follower): release wait group when canceled during startup jitter](https://github.com/falcosecurity/falcoctl/pull/1131) | 2026-12-15 | bot |  |
-| <img src="badges/7c5837c2a5195a45.svg" alt="CoreDNS ecosystem: not the main CoreDNS repository" title="CoreDNS ecosystem: not the main CoreDNS repository"><br>[coredns/helm](https://github.com/coredns/helm) | [fix: mount extraSecrets readable by the non-root CoreDNS user](https://github.com/coredns/helm/pull/301) | 2026-12-15 | [@hagaibarel](https://github.com/hagaibarel) | 🙏 [@hagaibarel](https://github.com/coredns/helm/pull/301#issuecomment-7727898273): <i>"Thanks for the PR!"</i> |
 
-[All 570 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 576 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 333 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 326 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
-- Official CNCF Graduated: 32 in 15 repos
+- Official CNCF Graduated: 26 in 14 repos
 - Official CNCF Incubating: 4 in 4 repos
 - Official CNCF Sandbox: 17 in 8 repos
-- CNCF ecosystem: 113 in 70 repos
-- Other: 167 in 120 repos
+- CNCF ecosystem: 113 in 72 repos
+- Other: 166 in 120 repos
 
 <!--END_SECTION:activity-->
 
