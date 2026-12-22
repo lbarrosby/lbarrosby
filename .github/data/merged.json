@@ -1831,6 +1831,14 @@
    "url": "https://github.com/goreleaser/goreleaser/pull/7320#pullrequestreview-5911870085"
   }
  },
+ "https://github.com/grpc-ecosystem/go-grpc-middleware/pull/854": {
+  "merged_by": "johanbrandhorst",
+  "thanks": {
+   "login": "johanbrandhorst",
+   "quote": "LGTM, thanks!",
+   "url": "https://github.com/grpc-ecosystem/go-grpc-middleware/pull/854#pullrequestreview-6451394906"
+  }
+ },
  "https://github.com/helmfile/helmfile/pull/2873": {
   "merged_by": "yxxhero",
   "thanks": null
