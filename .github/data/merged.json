@@ -707,6 +707,14 @@
   "merged_by": "duglin",
   "thanks": null
  },
+ "https://github.com/clusterpedia-io/clusterpedia/pull/936": {
+  "merged_by": "Iceber",
+  "thanks": {
+   "login": "Iceber",
+   "quote": "LGTM, Thanks for you contribution!",
+   "url": "https://github.com/clusterpedia-io/clusterpedia/pull/936#pullrequestreview-6456429073"
+  }
+ },
  "https://github.com/containerd/nerdctl/pull/5331": {
   "merged_by": "AkihiroSuda",
   "thanks": {
@@ -1831,6 +1839,14 @@
    "url": "https://github.com/goreleaser/goreleaser/pull/7320#pullrequestreview-5911870085"
   }
  },
+ "https://github.com/grafana-community/helm-charts/pull/998": {
+  "merged_by": "jkroepke",
+  "thanks": {
+   "login": "jkroepke",
+   "quote": "Thanks for the detailed write-up and the test.",
+   "url": "https://github.com/grafana-community/helm-charts/pull/998#pullrequestreview-6431657755"
+  }
+ },
  "https://github.com/grpc-ecosystem/go-grpc-middleware/pull/854": {
   "merged_by": "johanbrandhorst",
   "thanks": {
@@ -1996,6 +2012,10 @@
   "thanks": null
  },
  "https://github.com/jenkinsci/helm-charts/pull/1824": {
+  "merged_by": "timja",
+  "thanks": null
+ },
+ "https://github.com/jenkinsci/helm-charts/pull/1946": {
   "merged_by": "timja",
   "thanks": null
  },
@@ -3529,6 +3549,14 @@
    "login": "mloiseleur",
    "quote": "LGTM, thanks.",
    "url": "https://github.com/traefik/traefik-helm-chart/pull/2107#pullrequestreview-5922009274"
+  }
+ },
+ "https://github.com/traefik/traefik-helm-chart/pull/2176": {
+  "merged_by": "traefiker",
+  "thanks": {
+   "login": "darkweaver87",
+   "quote": "LGTM, thanks for the fix!",
+   "url": "https://github.com/traefik/traefik-helm-chart/pull/2176#pullrequestreview-6455996490"
   }
  },
  "https://github.com/tsuru/charts/pull/53": {
