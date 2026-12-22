@@ -371,6 +371,14 @@
    "url": "https://github.com/ansible-collections/community.proxmox/pull/563#issuecomment-6712757206"
   }
  },
+ "https://github.com/ansible-collections/community.proxmox/pull/564": {
+  "merged_by": "Thulium-Drake",
+  "thanks": {
+   "login": "Thulium-Drake",
+   "quote": "Thank you for this!",
+   "url": "https://github.com/ansible-collections/community.proxmox/pull/564#issuecomment-7955859284"
+  }
+ },
  "https://github.com/ansible-collections/community.proxmox/pull/565": {
   "merged_by": "IamLunchbox",
   "thanks": null
@@ -2743,6 +2751,14 @@
   "merged_by": "luthermonson",
   "thanks": null
  },
+ "https://github.com/metallb/metallb/pull/3182": {
+  "merged_by": "oribon",
+  "thanks": {
+   "login": "oribon",
+   "quote": "thanks for fixing the unit test!",
+   "url": "https://github.com/metallb/metallb/pull/3182#issuecomment-7890703152"
+  }
+ },
  "https://github.com/moov-io/fed/pull/488": {
   "merged_by": "adamdecaf",
   "thanks": null
@@ -3211,12 +3227,24 @@
   "merged_by": "simonpasquier",
   "thanks": null
  },
+ "https://github.com/prometheus-operator/prometheus-operator/pull/9095": {
+  "merged_by": "simonpasquier",
+  "thanks": null
+ },
  "https://github.com/proxmoxer/proxmoxer/pull/233": {
   "merged_by": "jhollowe",
   "thanks": null
  },
  "https://github.com/qdrant/qdrant-helm/pull/531": {
   "merged_by": "bashofmann",
+  "thanks": null
+ },
+ "https://github.com/qdrant/qdrant-helm/pull/543": {
+  "merged_by": "bashofmann",
+  "thanks": null
+ },
+ "https://github.com/rancher/rke2/pull/12227": {
+  "merged_by": "dereknola",
   "thanks": null
  },
  "https://github.com/rancher/wrangler/pull/782": {
