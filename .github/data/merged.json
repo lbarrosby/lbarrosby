@@ -2123,6 +2123,14 @@
    "url": "https://github.com/keycloak/terraform-provider-keycloak/pull/1803#pullrequestreview-5855090331"
   }
  },
+ "https://github.com/keycloak/terraform-provider-keycloak/pull/1808": {
+  "merged_by": "sschu",
+  "thanks": {
+   "login": "sschu",
+   "quote": "Thanks for your contribution!",
+   "url": "https://github.com/keycloak/terraform-provider-keycloak/pull/1808#issuecomment-7945959773"
+  }
+ },
  "https://github.com/knative/eventing/pull/9509": {
   "merged_by": "knative-prow[bot]",
   "thanks": null
@@ -2565,6 +2573,14 @@
    "login": "camilamacedo86",
    "quote": "Great work 🥇",
    "url": "https://github.com/kubernetes-sigs/kubebuilder/pull/6170#pullrequestreview-5860926201"
+  }
+ },
+ "https://github.com/kubernetes-sigs/kustomize/pull/6354": {
+  "merged_by": "kubernetes-prow[bot]",
+  "thanks": {
+   "login": "koba1t",
+   "quote": "Thank you for your contribution!",
+   "url": "https://github.com/kubernetes-sigs/kustomize/pull/6354#issuecomment-7998753175"
   }
  },
  "https://github.com/kubernetes-sigs/network-policy-api/pull/437": {
@@ -3232,6 +3248,10 @@
   "thanks": null
  },
  "https://github.com/prometheus-community/prom-label-proxy/pull/456": {
+  "merged_by": "simonpasquier",
+  "thanks": null
+ },
+ "https://github.com/prometheus-community/prom-label-proxy/pull/459": {
   "merged_by": "simonpasquier",
   "thanks": null
  },

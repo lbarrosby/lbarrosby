@@ -43,14 +43,15 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/7f88840697e1bdf4.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/6513d2a9bfab3b06.svg" alt="Upstream PRs"> <img src="badges/1bb96e803c0e60a6.svg" alt="Merged"> <img src="badges/d8acf0e09ac4622e.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/6fa4a23f42b25940.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ad99bd9829e9c97a.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/389b8e6e6add7f4e.svg" alt="Upstream PRs"> <img src="badges/daaa75ecf4e578be.svg" alt="Merged"> <img src="badges/7498f6606fa5e887.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/9dc342bd7b3b0d42.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
-42 pull requests merged across 17 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
+43 pull requests merged across 18 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
 
 | Repository | Pull request | Merged | Approved by |
 |---|---|---|---|
+| [kubernetes-sigs/kustomize](https://github.com/kubernetes-sigs/kustomize) <sub>SIG subproject</sub> | [Make sure ResetOpenAPI() is called in tests, even if the tests failed](https://github.com/kubernetes-sigs/kustomize/pull/6354) | 2026-12-23 | [@koba1t](https://github.com/koba1t) |
 | [kubernetes-sigs/kube-network-policies](https://github.com/kubernetes-sigs/kube-network-policies) <sub>SIG subproject</sub> | [network: check TCP header length before reading it in ParsePacket](https://github.com/kubernetes-sigs/kube-network-policies/pull/462) | 2026-12-20 | [@aojea](https://github.com/aojea) |
 | [kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset) <sub>SIG subproject</sub> | [Keep elastic scaling within the int32 pod count limits](https://github.com/kubernetes-sigs/jobset/pull/1397) | 2026-12-20 |  |
 | [kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset) <sub>SIG subproject</sub> | [Validate spec.coordinator when it changes on update](https://github.com/kubernetes-sigs/jobset/pull/1395) | 2026-12-20 | [@kannon92](https://github.com/kannon92) |
@@ -96,7 +97,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 611 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 612 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 22 merged in 9 repos</summary>
 
@@ -156,10 +157,13 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 574 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 575 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/kustomize](https://github.com/kubernetes-sigs/kustomize) | [Make sure ResetOpenAPI() is called in tests, even if the tests failed](https://github.com/kubernetes-sigs/kustomize/pull/6354) | 2026-12-23 | bot | 🙏 [@koba1t](https://github.com/kubernetes-sigs/kustomize/pull/6354#issuecomment-7998753175): <i>"Thank you for your contribution!"</i> |
+| <img src="badges/9de60dc7c3e0f898.svg" alt="Prometheus ecosystem: not the main Prometheus repository" title="Prometheus ecosystem: not the main Prometheus repository"><br>[prometheus-community/prom-label-proxy](https://github.com/prometheus-community/prom-label-proxy) | [fix: don't sort the shared static label values in place](https://github.com/prometheus-community/prom-label-proxy/pull/459) | 2026-12-23 | [@simonpasquier](https://github.com/simonpasquier) |  |
+| <img src="badges/dd4874f26a8646ec.svg" alt="Keycloak ecosystem: not the main Keycloak repository" title="Keycloak ecosystem: not the main Keycloak repository"><br>[keycloak/terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) | [fix: read unset client scope booleans as true, like Keycloak](https://github.com/keycloak/terraform-provider-keycloak/pull/1808) | 2026-12-23 | [@sschu](https://github.com/sschu) | 🙏 [@sschu](https://github.com/keycloak/terraform-provider-keycloak/pull/1808#issuecomment-7945959773): <i>"Thanks for your contribution!"</i> |
 | <img src="badges/ee2beb623f37a318.svg" alt="Falco ecosystem: not the main Falco repository" title="Falco ecosystem: not the main Falco repository"><br>[falcosecurity/falco-talon](https://github.com/falcosecurity/falco-talon) | [fix: allow hyphens in match tags](https://github.com/falcosecurity/falco-talon/pull/843) | 2026-12-23 | bot | 🙏 [@Issif](https://github.com/falcosecurity/falco-talon/pull/843#pullrequestreview-6478482505): <i>"Nice catch, thanks"</i> |
 | [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) | [fix(hpa): keep minReplicas when set to 0](https://github.com/traefik/traefik-helm-chart/pull/2186) | 2026-12-23 | [@traefiker](https://github.com/traefiker) | 🙏 [@darkweaver87](https://github.com/traefik/traefik-helm-chart/pull/2186#pullrequestreview-6477541870): <i>"LGTM, thanks!"</i> |
 | [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [fix: case-insensitively vm name](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/354) | 2026-12-23 | bot | 🙏 [@sergelogvinov](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/354#issuecomment-7983607850): <i>"Thank you!"</i> |
@@ -172,21 +176,18 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [prometheus-operator/prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) | [alertmanager: reject email threading with References/In-Reply-To headers](https://github.com/prometheus-operator/prometheus-operator/pull/9095) | 2026-12-22 | [@simonpasquier](https://github.com/simonpasquier) |  |
 | [qdrant/qdrant-helm](https://github.com/qdrant/qdrant-helm) | [Fix helm test with a generated or external api key](https://github.com/qdrant/qdrant-helm/pull/543) | 2026-12-22 | [@bashofmann](https://github.com/bashofmann) |  |
 | [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) | [fix(jenkins): keep pipeline state files when overwriting configuration](https://github.com/jenkinsci/helm-charts/pull/1946) | 2026-12-22 | [@timja](https://github.com/timja) |  |
-| [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) | [[grafana] Hash the stored admin password in checksum/secret](https://github.com/grafana-community/helm-charts/pull/998) | 2026-12-22 | [@jkroepke](https://github.com/jkroepke) | 🙏 [@jkroepke](https://github.com/grafana-community/helm-charts/pull/998#pullrequestreview-6431657755): <i>"Thanks for the detailed write-up and the test."</i> |
-| [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) | [fix(podtemplate): keep terminationGracePeriodSeconds when set to 0](https://github.com/traefik/traefik-helm-chart/pull/2176) | 2026-12-22 | [@traefiker](https://github.com/traefiker) | 🙏 [@darkweaver87](https://github.com/traefik/traefik-helm-chart/pull/2176#pullrequestreview-6455996490): <i>"LGTM, thanks for the fix!"</i> |
-| [grpc-ecosystem/go-grpc-middleware](https://github.com/grpc-ecosystem/go-grpc-middleware) | [logging: fix Fields.Delete panic when the matched key has no value](https://github.com/grpc-ecosystem/go-grpc-middleware/pull/854) | 2026-12-22 | [@johanbrandhorst](https://github.com/johanbrandhorst) | 🙏 [@johanbrandhorst](https://github.com/grpc-ecosystem/go-grpc-middleware/pull/854#pullrequestreview-6451394906): <i>"LGTM, thanks!"</i> |
 
-[All 574 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 575 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 334 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 337 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 25 in 13 repos
 - Official CNCF Incubating: 4 in 4 repos
-- Official CNCF Sandbox: 15 in 7 repos
-- CNCF ecosystem: 122 in 74 repos
-- Other: 168 in 118 repos
+- Official CNCF Sandbox: 16 in 8 repos
+- CNCF ecosystem: 121 in 72 repos
+- Other: 171 in 120 repos
 
 <!--END_SECTION:activity-->
 
