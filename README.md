@@ -43,7 +43,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/7f88840697e1bdf4.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/71bfd9ad40358a3f.svg" alt="Upstream PRs"> <img src="badges/114ed5db6b4ecaf2.svg" alt="Merged"> <img src="badges/d8acf0e09ac4622e.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/a3acb56cff9fcfce.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/7f88840697e1bdf4.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/6513d2a9bfab3b06.svg" alt="Upstream PRs"> <img src="badges/6e9ec8825f3bbc04.svg" alt="Merged"> <img src="badges/023250c31b2d6dad.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/a3acb56cff9fcfce.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -96,7 +96,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 609 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 606 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 22 merged in 9 repos</summary>
 
@@ -156,7 +156,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 572 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 569 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
@@ -176,17 +176,17 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [civo/terraform-provider-civo](https://github.com/civo/terraform-provider-civo) | [fix(kubernetes): drop a node pool deleted outside Terraform from state](https://github.com/civo/terraform-provider-civo/pull/441) | 2026-12-21 | [@fulviodenza](https://github.com/fulviodenza) | 🙏 [@fulviodenza](https://github.com/civo/terraform-provider-civo/pull/441#pullrequestreview-6374322608): <i>"Thanks, nice catch."</i> |
 | [kubeshop/testkube](https://github.com/kubeshop/testkube) | [fix(expressions): keep every digit of integers above 2^53 in jq()](https://github.com/kubeshop/testkube/pull/8807) | 2026-12-21 | [@vsukhin](https://github.com/vsukhin) | 🙏 [@vsukhin](https://github.com/kubeshop/testkube/pull/8807#pullrequestreview-6438711528): <i>"thank you nice catch!"</i> |
 
-[All 572 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 569 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 337 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 339 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 25 in 13 repos
 - Official CNCF Incubating: 4 in 4 repos
 - Official CNCF Sandbox: 15 in 7 repos
-- CNCF ecosystem: 124 in 75 repos
-- Other: 169 in 116 repos
+- CNCF ecosystem: 124 in 74 repos
+- Other: 171 in 118 repos
 
 <!--END_SECTION:activity-->
 
