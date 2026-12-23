@@ -1023,6 +1023,14 @@
    "url": "https://github.com/exoscale/terraform-provider-exoscale/pull/642#pullrequestreview-6276408471"
   }
  },
+ "https://github.com/falcosecurity/falco-talon/pull/843": {
+  "merged_by": "poiana",
+  "thanks": {
+   "login": "Issif",
+   "quote": "Nice catch, thanks",
+   "url": "https://github.com/falcosecurity/falco-talon/pull/843#pullrequestreview-6478482505"
+  }
+ },
  "https://github.com/falcosecurity/falcoctl/pull/1131": {
   "merged_by": "poiana",
   "thanks": null
@@ -3407,6 +3415,34 @@
    "url": "https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/350#issuecomment-6661857505"
   }
  },
+ "https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/352": {
+  "merged_by": "mybuildchatops[bot]",
+  "thanks": null
+ },
+ "https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/353": {
+  "merged_by": "mybuildchatops[bot]",
+  "thanks": null
+ },
+ "https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/354": {
+  "merged_by": "mybuildchatops[bot]",
+  "thanks": {
+   "login": "sergelogvinov",
+   "quote": "Thank you!",
+   "url": "https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/354#issuecomment-7983607850"
+  }
+ },
+ "https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/355": {
+  "merged_by": "mybuildchatops[bot]",
+  "thanks": null
+ },
+ "https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/356": {
+  "merged_by": "mybuildchatops[bot]",
+  "thanks": {
+   "login": "sergelogvinov",
+   "quote": "Thank you.",
+   "url": "https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/356#issuecomment-7981547465"
+  }
+ },
  "https://github.com/spacelift-io/terraform-provider-spacelift/pull/882": {
   "merged_by": "mbialon",
   "thanks": null
@@ -3585,6 +3621,14 @@
    "login": "darkweaver87",
    "quote": "LGTM, thanks for the fix!",
    "url": "https://github.com/traefik/traefik-helm-chart/pull/2176#pullrequestreview-6455996490"
+  }
+ },
+ "https://github.com/traefik/traefik-helm-chart/pull/2186": {
+  "merged_by": "traefiker",
+  "thanks": {
+   "login": "darkweaver87",
+   "quote": "LGTM, thanks!",
+   "url": "https://github.com/traefik/traefik-helm-chart/pull/2186#pullrequestreview-6477541870"
   }
  },
  "https://github.com/tsuru/charts/pull/53": {

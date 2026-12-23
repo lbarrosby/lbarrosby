@@ -43,7 +43,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/7f88840697e1bdf4.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/6513d2a9bfab3b06.svg" alt="Upstream PRs"> <img src="badges/6e9ec8825f3bbc04.svg" alt="Merged"> <img src="badges/023250c31b2d6dad.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/a3acb56cff9fcfce.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/7f88840697e1bdf4.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/6513d2a9bfab3b06.svg" alt="Upstream PRs"> <img src="badges/1bb96e803c0e60a6.svg" alt="Merged"> <img src="badges/d8acf0e09ac4622e.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/6fa4a23f42b25940.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -96,7 +96,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 606 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 611 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 22 merged in 9 repos</summary>
 
@@ -156,10 +156,17 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 569 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 574 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| <img src="badges/ee2beb623f37a318.svg" alt="Falco ecosystem: not the main Falco repository" title="Falco ecosystem: not the main Falco repository"><br>[falcosecurity/falco-talon](https://github.com/falcosecurity/falco-talon) | [fix: allow hyphens in match tags](https://github.com/falcosecurity/falco-talon/pull/843) | 2026-12-23 | bot | 🙏 [@Issif](https://github.com/falcosecurity/falco-talon/pull/843#pullrequestreview-6478482505): <i>"Nice catch, thanks"</i> |
+| [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) | [fix(hpa): keep minReplicas when set to 0](https://github.com/traefik/traefik-helm-chart/pull/2186) | 2026-12-23 | [@traefiker](https://github.com/traefiker) | 🙏 [@darkweaver87](https://github.com/traefik/traefik-helm-chart/pull/2186#pullrequestreview-6477541870): <i>"LGTM, thanks!"</i> |
+| [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [fix: case-insensitively vm name](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/354) | 2026-12-23 | bot | 🙏 [@sergelogvinov](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/354#issuecomment-7983607850): <i>"Thank you!"</i> |
+| [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [fix: honor exclusions in external_ip_cidrs](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/353) | 2026-12-23 | bot |  |
+| [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [fix: reject unknown provider types in the cloud config](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/355) | 2026-12-23 | bot |  |
+| [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [fix: skip ipv4 link-local addresses from the qemu agent](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/352) | 2026-12-23 | bot |  |
+| [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [docs: nest network options under features.network](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/356) | 2026-12-23 | bot | 🙏 [@sergelogvinov](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/356#issuecomment-7981547465): <i>"Thank you."</i> |
 | [rancher/rke2](https://github.com/rancher/rke2) | [Honor ro/rw option in extra mounts that specify a host path type](https://github.com/rancher/rke2/pull/12227) | 2026-12-22 | [@dereknola](https://github.com/dereknola) |  |
 | [ansible-collections/community.proxmox](https://github.com/ansible-collections/community.proxmox) | [fix(proxmox_kvm): wait for the template conversion task](https://github.com/ansible-collections/community.proxmox/pull/564) | 2026-12-22 | [@Thulium-Drake](https://github.com/Thulium-Drake) | 🙏 [@Thulium-Drake](https://github.com/ansible-collections/community.proxmox/pull/564#issuecomment-7955859284): <i>"Thank you for this!"</i> |
 | [prometheus-operator/prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) | [alertmanager: reject email threading with References/In-Reply-To headers](https://github.com/prometheus-operator/prometheus-operator/pull/9095) | 2026-12-22 | [@simonpasquier](https://github.com/simonpasquier) |  |
@@ -168,25 +175,18 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) | [[grafana] Hash the stored admin password in checksum/secret](https://github.com/grafana-community/helm-charts/pull/998) | 2026-12-22 | [@jkroepke](https://github.com/jkroepke) | 🙏 [@jkroepke](https://github.com/grafana-community/helm-charts/pull/998#pullrequestreview-6431657755): <i>"Thanks for the detailed write-up and the test."</i> |
 | [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) | [fix(podtemplate): keep terminationGracePeriodSeconds when set to 0](https://github.com/traefik/traefik-helm-chart/pull/2176) | 2026-12-22 | [@traefiker](https://github.com/traefiker) | 🙏 [@darkweaver87](https://github.com/traefik/traefik-helm-chart/pull/2176#pullrequestreview-6455996490): <i>"LGTM, thanks for the fix!"</i> |
 | [grpc-ecosystem/go-grpc-middleware](https://github.com/grpc-ecosystem/go-grpc-middleware) | [logging: fix Fields.Delete panic when the matched key has no value](https://github.com/grpc-ecosystem/go-grpc-middleware/pull/854) | 2026-12-22 | [@johanbrandhorst](https://github.com/johanbrandhorst) | 🙏 [@johanbrandhorst](https://github.com/grpc-ecosystem/go-grpc-middleware/pull/854#pullrequestreview-6451394906): <i>"LGTM, thanks!"</i> |
-| <img src="badges/83cfe672e8f9a6f8.svg" alt="Knative ecosystem: not the main Knative repository" title="Knative ecosystem: not the main Knative repository"><br>[knative/eventing](https://github.com/knative/eventing) | [fix(sequence): drop deleted Sequences from the tracker](https://github.com/knative/eventing/pull/9515) | 2026-12-21 | bot |  |
-| <img src="badges/83cfe672e8f9a6f8.svg" alt="Knative ecosystem: not the main Knative repository" title="Knative ecosystem: not the main Knative repository"><br>[knative/eventing](https://github.com/knative/eventing) | [fix(apiserversource): drop deleted ApiServerSources from the tracker](https://github.com/knative/eventing/pull/9511) | 2026-12-21 | bot |  |
-| <img src="badges/83cfe672e8f9a6f8.svg" alt="Knative ecosystem: not the main Knative repository" title="Knative ecosystem: not the main Knative repository"><br>[knative/eventing](https://github.com/knative/eventing) | [fix(pingsource): drop deleted PingSources from the tracker](https://github.com/knative/eventing/pull/9513) | 2026-12-21 | bot |  |
-| <img src="badges/a6416b87f43ccb74.svg" alt="Argo ecosystem: not the main Argo repository" title="Argo ecosystem: not the main Argo repository"><br>[argoproj/argo-helm](https://github.com/argoproj/argo-helm) | [fix(argocd-image-updater): render service.externalIPs as a list](https://github.com/argoproj/argo-helm/pull/4212) | 2026-12-21 | [@tico24](https://github.com/tico24) |  |
-| [civo/terraform-provider-civo](https://github.com/civo/terraform-provider-civo) | [fix(network): drop a network deleted outside Terraform from state](https://github.com/civo/terraform-provider-civo/pull/442) | 2026-12-21 | [@fulviodenza](https://github.com/fulviodenza) | 🙏 [@fulviodenza](https://github.com/civo/terraform-provider-civo/pull/442#pullrequestreview-6374323155): <i>"Thanks, both problems are real and the split is right."</i> |
-| [civo/terraform-provider-civo](https://github.com/civo/terraform-provider-civo) | [fix(kubernetes): drop a node pool deleted outside Terraform from state](https://github.com/civo/terraform-provider-civo/pull/441) | 2026-12-21 | [@fulviodenza](https://github.com/fulviodenza) | 🙏 [@fulviodenza](https://github.com/civo/terraform-provider-civo/pull/441#pullrequestreview-6374322608): <i>"Thanks, nice catch."</i> |
-| [kubeshop/testkube](https://github.com/kubeshop/testkube) | [fix(expressions): keep every digit of integers above 2^53 in jq()](https://github.com/kubeshop/testkube/pull/8807) | 2026-12-21 | [@vsukhin](https://github.com/vsukhin) | 🙏 [@vsukhin](https://github.com/kubeshop/testkube/pull/8807#pullrequestreview-6438711528): <i>"thank you nice catch!"</i> |
 
-[All 569 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 574 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 339 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 334 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 25 in 13 repos
 - Official CNCF Incubating: 4 in 4 repos
 - Official CNCF Sandbox: 15 in 7 repos
-- CNCF ecosystem: 124 in 74 repos
-- Other: 171 in 118 repos
+- CNCF ecosystem: 122 in 74 repos
+- Other: 168 in 118 repos
 
 <!--END_SECTION:activity-->
 
