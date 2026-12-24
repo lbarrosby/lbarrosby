@@ -43,7 +43,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ad99bd9829e9c97a.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/389b8e6e6add7f4e.svg" alt="Upstream PRs"> <img src="badges/daaa75ecf4e578be.svg" alt="Merged"> <img src="badges/7498f6606fa5e887.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/9dc342bd7b3b0d42.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ad99bd9829e9c97a.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/26803fdd258c3802.svg" alt="Upstream PRs"> <img src="badges/1bb96e803c0e60a6.svg" alt="Merged"> <img src="badges/bcb96a0c833ac8e8.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/9dc342bd7b3b0d42.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -97,7 +97,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 612 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 611 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 22 merged in 9 repos</summary>
 
@@ -157,7 +157,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 575 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 574 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
@@ -177,17 +177,17 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [qdrant/qdrant-helm](https://github.com/qdrant/qdrant-helm) | [Fix helm test with a generated or external api key](https://github.com/qdrant/qdrant-helm/pull/543) | 2026-12-22 | [@bashofmann](https://github.com/bashofmann) |  |
 | [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) | [fix(jenkins): keep pipeline state files when overwriting configuration](https://github.com/jenkinsci/helm-charts/pull/1946) | 2026-12-22 | [@timja](https://github.com/timja) |  |
 
-[All 575 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 574 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 337 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 339 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 25 in 13 repos
 - Official CNCF Incubating: 4 in 4 repos
 - Official CNCF Sandbox: 16 in 8 repos
 - CNCF ecosystem: 121 in 72 repos
-- Other: 171 in 120 repos
+- Other: 173 in 121 repos
 
 <!--END_SECTION:activity-->
 

@@ -1,5 +1,37 @@
 [
 {
+"repo": "kopia/kopia",
+"org": "kopia",
+"title": "fix(providers): return an error instead of panicking when an Azure list response has no blobs",
+"url": "https://github.com/kopia/kopia/pull/5982",
+"status": "open",
+"level": "other",
+"project": "",
+"scope": "",
+"opened": "2026-12-23",
+"merged": "",
+"merged_by": "",
+"thanks_by": "",
+"thanks": "",
+"thanks_url": ""
+},
+{
+"repo": "kubecolor/kubecolor",
+"org": "kubecolor",
+"title": "fix: support short hex colors with 0x prefix",
+"url": "https://github.com/kubecolor/kubecolor/pull/429",
+"status": "open",
+"level": "other",
+"project": "",
+"scope": "",
+"opened": "2026-12-23",
+"merged": "",
+"merged_by": "",
+"thanks_by": "",
+"thanks": "",
+"thanks_url": ""
+},
+{
 "repo": "ansible/ansible-lint",
 "org": "ansible",
 "title": "fix: avoid crash guessing kind of YAML lists with non-mapping items",
@@ -15166,21 +15198,5 @@
 "thanks_by": "jose-filho-azion",
 "thanks": "'Thanks for the contribution!",
 "thanks_url": "https://github.com/aziontech/lib/pull/494#issuecomment-7422634593"
-},
-{
-"repo": "AsyncFuncAI/deepwiki-open",
-"org": "AsyncFuncAI",
-"title": "fix(docker): actually install certificates from CUSTOM_CERT_DIR",
-"url": "https://github.com/AsyncFuncAI/deepwiki-open/pull/623",
-"status": "merged",
-"level": "other",
-"project": "",
-"scope": "",
-"opened": "2026-11-05",
-"merged": "2026-11-15",
-"merged_by": "sng-asyncfunc",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
 }
 ]
