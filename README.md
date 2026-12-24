@@ -43,11 +43,11 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ad99bd9829e9c97a.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/26803fdd258c3802.svg" alt="Upstream PRs"> <img src="badges/1bb96e803c0e60a6.svg" alt="Merged"> <img src="badges/bcb96a0c833ac8e8.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/9dc342bd7b3b0d42.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/7f88840697e1bdf4.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/2927dec20f3a3fdb.svg" alt="Upstream PRs"> <img src="badges/daaa75ecf4e578be.svg" alt="Merged"> <img src="badges/7498f6606fa5e887.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/9dc342bd7b3b0d42.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
-43 pull requests merged across 18 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
+42 pull requests merged across 18 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
 
 | Repository | Pull request | Merged | Approved by |
 |---|---|---|---|
@@ -93,11 +93,10 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [kubernetes-sigs/external-dns](https://github.com/kubernetes-sigs/external-dns) <sub>SIG subproject</sub> | [refactor(validation): return field.ErrorList from config validators](https://github.com/kubernetes-sigs/external-dns/pull/6929) | 2026-11-06 | [@ivankatliarchuk](https://github.com/ivankatliarchuk) |
 | [kubernetes-sigs/cluster-inventory-api](https://github.com/kubernetes-sigs/cluster-inventory-api) <sub>SIG subproject</sub> | [access: do not modify the provider exec config](https://github.com/kubernetes-sigs/cluster-inventory-api/pull/93) | 2026-11-06 | [@kahirokunn](https://github.com/kahirokunn) |
 | [kubernetes-sigs/cluster-inventory-api](https://github.com/kubernetes-sigs/cluster-inventory-api) <sub>SIG subproject</sub> | [access: sort profile-sourced exec env vars by name](https://github.com/kubernetes-sigs/cluster-inventory-api/pull/96) | 2026-11-06 | [@kahirokunn](https://github.com/kahirokunn) |
-| [kubernetes-sigs/dra-example-driver](https://github.com/kubernetes-sigs/dra-example-driver) <sub>SIG subproject</sub> | [Reject GPU sharing configs that omit the strategy config instead of panicking](https://github.com/kubernetes-sigs/dra-example-driver/pull/296) | 2026-11-05 |  |
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 611 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 612 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 22 merged in 9 repos</summary>
 
@@ -157,10 +156,15 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 574 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 575 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| [sergelogvinov/proxmox-csi-plugin](https://github.com/sergelogvinov/proxmox-csi-plugin) | [fix: skip fstrim in NodeUnstageVolume when staging path is not mounted](https://github.com/sergelogvinov/proxmox-csi-plugin/pull/729) | 2026-12-24 | bot | 🙏 [@sergelogvinov](https://github.com/sergelogvinov/proxmox-csi-plugin/pull/729#issuecomment-8024472059): <i>"Thank you"</i> |
+| [terraform-linters/tflint-ruleset-aws](https://github.com/terraform-linters/tflint-ruleset-aws) | [Check aws_iam_policy_document data sources in gov_friendly_arns](https://github.com/terraform-linters/tflint-ruleset-aws/pull/1215) | 2026-12-24 | [@bendrucker](https://github.com/bendrucker) |  |
+| <img src="badges/9de60dc7c3e0f898.svg" alt="Prometheus ecosystem: not the main Prometheus repository" title="Prometheus ecosystem: not the main Prometheus repository"><br>[prometheus-community/postgres_exporter](https://github.com/prometheus-community/postgres_exporter) | [fix(stat_progress_vacuum): read dead tuple params by server version](https://github.com/prometheus-community/postgres_exporter/pull/1452) | 2026-12-24 | [@sysadmind](https://github.com/sysadmind) | 🙏 [@megative](https://github.com/prometheus-community/postgres_exporter/pull/1452#pullrequestreview-6489242734): <i>"Thanks for the quick fix!"</i> |
+| [grpc-ecosystem/go-grpc-middleware](https://github.com/grpc-ecosystem/go-grpc-middleware) | [backoffutils: clamp JitterUp at MaxInt64 instead of wrapping negative](https://github.com/grpc-ecosystem/go-grpc-middleware/pull/859) | 2026-12-24 | [@johanbrandhorst](https://github.com/johanbrandhorst) |  |
+| [databus23/helm-diff](https://github.com/databus23/helm-diff) | [fix: only strip empty labels/annotations inside the metadata block](https://github.com/databus23/helm-diff/pull/1142) | 2026-12-24 | [@yxxhero](https://github.com/yxxhero) |  |
 | <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/kustomize](https://github.com/kubernetes-sigs/kustomize) | [Make sure ResetOpenAPI() is called in tests, even if the tests failed](https://github.com/kubernetes-sigs/kustomize/pull/6354) | 2026-12-23 | bot | 🙏 [@koba1t](https://github.com/kubernetes-sigs/kustomize/pull/6354#issuecomment-7998753175): <i>"Thank you for your contribution!"</i> |
 | <img src="badges/9de60dc7c3e0f898.svg" alt="Prometheus ecosystem: not the main Prometheus repository" title="Prometheus ecosystem: not the main Prometheus repository"><br>[prometheus-community/prom-label-proxy](https://github.com/prometheus-community/prom-label-proxy) | [fix: don't sort the shared static label values in place](https://github.com/prometheus-community/prom-label-proxy/pull/459) | 2026-12-23 | [@simonpasquier](https://github.com/simonpasquier) |  |
 | <img src="badges/dd4874f26a8646ec.svg" alt="Keycloak ecosystem: not the main Keycloak repository" title="Keycloak ecosystem: not the main Keycloak repository"><br>[keycloak/terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) | [fix: read unset client scope booleans as true, like Keycloak](https://github.com/keycloak/terraform-provider-keycloak/pull/1808) | 2026-12-23 | [@sschu](https://github.com/sschu) | 🙏 [@sschu](https://github.com/keycloak/terraform-provider-keycloak/pull/1808#issuecomment-7945959773): <i>"Thanks for your contribution!"</i> |
@@ -171,23 +175,18 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [fix: reject unknown provider types in the cloud config](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/355) | 2026-12-23 | bot |  |
 | [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [fix: skip ipv4 link-local addresses from the qemu agent](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/352) | 2026-12-23 | bot |  |
 | [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [docs: nest network options under features.network](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/356) | 2026-12-23 | bot | 🙏 [@sergelogvinov](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/356#issuecomment-7981547465): <i>"Thank you."</i> |
-| [rancher/rke2](https://github.com/rancher/rke2) | [Honor ro/rw option in extra mounts that specify a host path type](https://github.com/rancher/rke2/pull/12227) | 2026-12-22 | [@dereknola](https://github.com/dereknola) |  |
-| [ansible-collections/community.proxmox](https://github.com/ansible-collections/community.proxmox) | [fix(proxmox_kvm): wait for the template conversion task](https://github.com/ansible-collections/community.proxmox/pull/564) | 2026-12-22 | [@Thulium-Drake](https://github.com/Thulium-Drake) | 🙏 [@Thulium-Drake](https://github.com/ansible-collections/community.proxmox/pull/564#issuecomment-7955859284): <i>"Thank you for this!"</i> |
-| [prometheus-operator/prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) | [alertmanager: reject email threading with References/In-Reply-To headers](https://github.com/prometheus-operator/prometheus-operator/pull/9095) | 2026-12-22 | [@simonpasquier](https://github.com/simonpasquier) |  |
-| [qdrant/qdrant-helm](https://github.com/qdrant/qdrant-helm) | [Fix helm test with a generated or external api key](https://github.com/qdrant/qdrant-helm/pull/543) | 2026-12-22 | [@bashofmann](https://github.com/bashofmann) |  |
-| [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) | [fix(jenkins): keep pipeline state files when overwriting configuration](https://github.com/jenkinsci/helm-charts/pull/1946) | 2026-12-22 | [@timja](https://github.com/timja) |  |
 
-[All 574 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 575 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
 **In review** · 339 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
-- Official CNCF Graduated: 25 in 13 repos
+- Official CNCF Graduated: 26 in 13 repos
 - Official CNCF Incubating: 4 in 4 repos
 - Official CNCF Sandbox: 16 in 8 repos
-- CNCF ecosystem: 121 in 72 repos
-- Other: 173 in 121 repos
+- CNCF ecosystem: 122 in 71 repos
+- Other: 171 in 118 repos
 
 <!--END_SECTION:activity-->
 

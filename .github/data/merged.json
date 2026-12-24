@@ -823,6 +823,10 @@
   "merged_by": "czerwonk",
   "thanks": null
  },
+ "https://github.com/databus23/helm-diff/pull/1142": {
+  "merged_by": "yxxhero",
+  "thanks": null
+ },
  "https://github.com/dbt-labs/terraform-provider-dbtcloud/pull/797": {
   "merged_by": "majalegac",
   "thanks": null
@@ -1870,6 +1874,10 @@
    "quote": "LGTM, thanks!",
    "url": "https://github.com/grpc-ecosystem/go-grpc-middleware/pull/854#pullrequestreview-6451394906"
   }
+ },
+ "https://github.com/grpc-ecosystem/go-grpc-middleware/pull/859": {
+  "merged_by": "johanbrandhorst",
+  "thanks": null
  },
  "https://github.com/helmfile/helmfile/pull/2873": {
   "merged_by": "yxxhero",
@@ -3247,6 +3255,14 @@
   "merged_by": "rpahli",
   "thanks": null
  },
+ "https://github.com/prometheus-community/postgres_exporter/pull/1452": {
+  "merged_by": "sysadmind",
+  "thanks": {
+   "login": "megative",
+   "quote": "Thanks for the quick fix!",
+   "url": "https://github.com/prometheus-community/postgres_exporter/pull/1452#pullrequestreview-6489242734"
+  }
+ },
  "https://github.com/prometheus-community/prom-label-proxy/pull/456": {
   "merged_by": "simonpasquier",
   "thanks": null
@@ -3463,6 +3479,14 @@
    "url": "https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/356#issuecomment-7981547465"
   }
  },
+ "https://github.com/sergelogvinov/proxmox-csi-plugin/pull/729": {
+  "merged_by": "mybuildchatops[bot]",
+  "thanks": {
+   "login": "sergelogvinov",
+   "quote": "Thank you",
+   "url": "https://github.com/sergelogvinov/proxmox-csi-plugin/pull/729#issuecomment-8024472059"
+  }
+ },
  "https://github.com/spacelift-io/terraform-provider-spacelift/pull/882": {
   "merged_by": "mbialon",
   "thanks": null
@@ -3594,6 +3618,10 @@
    "quote": "> This PR is included in version 6.9.2 🎉 Thank you!",
    "url": "https://github.com/terraform-aws-modules/terraform-aws-iam/pull/671#issuecomment-6931942076"
   }
+ },
+ "https://github.com/terraform-linters/tflint-ruleset-aws/pull/1215": {
+  "merged_by": "bendrucker",
+  "thanks": null
  },
  "https://github.com/terraform-linters/tflint/pull/2688": {
   "merged_by": "wata727",
