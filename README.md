@@ -43,7 +43,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/7f88840697e1bdf4.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/2927dec20f3a3fdb.svg" alt="Upstream PRs"> <img src="badges/daaa75ecf4e578be.svg" alt="Merged"> <img src="badges/7498f6606fa5e887.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/9dc342bd7b3b0d42.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/7f88840697e1bdf4.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/2927dec20f3a3fdb.svg" alt="Upstream PRs"> <img src="badges/1bb96e803c0e60a6.svg" alt="Merged"> <img src="badges/7498f6606fa5e887.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/ca71816f6bb3afc5.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -96,7 +96,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 612 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 611 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 22 merged in 9 repos</summary>
 
@@ -156,10 +156,11 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 575 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 574 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) | [fix(providers): keep kubernetesIngressNGINX integer options when set to 0](https://github.com/traefik/traefik-helm-chart/pull/2191) | 2026-12-24 | [@traefiker](https://github.com/traefiker) | 🙏 [@darkweaver87](https://github.com/traefik/traefik-helm-chart/pull/2191#pullrequestreview-6494140236): <i>"Thanks for the fix and the clear description!"</i> |
 | [sergelogvinov/proxmox-csi-plugin](https://github.com/sergelogvinov/proxmox-csi-plugin) | [fix: skip fstrim in NodeUnstageVolume when staging path is not mounted](https://github.com/sergelogvinov/proxmox-csi-plugin/pull/729) | 2026-12-24 | bot | 🙏 [@sergelogvinov](https://github.com/sergelogvinov/proxmox-csi-plugin/pull/729#issuecomment-8024472059): <i>"Thank you"</i> |
 | [terraform-linters/tflint-ruleset-aws](https://github.com/terraform-linters/tflint-ruleset-aws) | [Check aws_iam_policy_document data sources in gov_friendly_arns](https://github.com/terraform-linters/tflint-ruleset-aws/pull/1215) | 2026-12-24 | [@bendrucker](https://github.com/bendrucker) |  |
 | <img src="badges/9de60dc7c3e0f898.svg" alt="Prometheus ecosystem: not the main Prometheus repository" title="Prometheus ecosystem: not the main Prometheus repository"><br>[prometheus-community/postgres_exporter](https://github.com/prometheus-community/postgres_exporter) | [fix(stat_progress_vacuum): read dead tuple params by server version](https://github.com/prometheus-community/postgres_exporter/pull/1452) | 2026-12-24 | [@sysadmind](https://github.com/sysadmind) | 🙏 [@megative](https://github.com/prometheus-community/postgres_exporter/pull/1452#pullrequestreview-6489242734): <i>"Thanks for the quick fix!"</i> |
@@ -174,15 +175,14 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [fix: honor exclusions in external_ip_cidrs](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/353) | 2026-12-23 | bot |  |
 | [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [fix: reject unknown provider types in the cloud config](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/355) | 2026-12-23 | bot |  |
 | [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [fix: skip ipv4 link-local addresses from the qemu agent](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/352) | 2026-12-23 | bot |  |
-| [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [docs: nest network options under features.network](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/356) | 2026-12-23 | bot | 🙏 [@sergelogvinov](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/356#issuecomment-7981547465): <i>"Thank you."</i> |
 
-[All 575 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 574 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 339 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 340 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
-- Official CNCF Graduated: 26 in 13 repos
+- Official CNCF Graduated: 27 in 13 repos
 - Official CNCF Incubating: 4 in 4 repos
 - Official CNCF Sandbox: 16 in 8 repos
 - CNCF ecosystem: 122 in 71 repos

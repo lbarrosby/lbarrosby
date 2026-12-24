@@ -3679,6 +3679,14 @@
    "url": "https://github.com/traefik/traefik-helm-chart/pull/2186#pullrequestreview-6477541870"
   }
  },
+ "https://github.com/traefik/traefik-helm-chart/pull/2191": {
+  "merged_by": "traefiker",
+  "thanks": {
+   "login": "darkweaver87",
+   "quote": "Thanks for the fix and the clear description!",
+   "url": "https://github.com/traefik/traefik-helm-chart/pull/2191#pullrequestreview-6494140236"
+  }
+ },
  "https://github.com/tsuru/charts/pull/53": {
   "merged_by": "ravilock",
   "thanks": null
