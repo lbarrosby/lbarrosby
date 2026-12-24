@@ -679,6 +679,10 @@
   "merged_by": "joaopapereira",
   "thanks": null
  },
+ "https://github.com/carvel-dev/kapp/pull/1158": {
+  "merged_by": "joaopapereira",
+  "thanks": null
+ },
  "https://github.com/cert-manager/cert-manager/pull/9556": {
   "merged_by": "cert-manager-prow[bot]",
   "thanks": null
@@ -3322,6 +3326,10 @@
    "quote": "Looks good, thanks",
    "url": "https://github.com/remsky/Kokoro-FastAPI/pull/599#issuecomment-6863127815"
   }
+ },
+ "https://github.com/remsky/Kokoro-FastAPI/pull/610": {
+  "merged_by": "remsky",
+  "thanks": null
  },
  "https://github.com/rook/rook/pull/18686": {
   "merged_by": "arttor",

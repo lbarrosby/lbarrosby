@@ -43,11 +43,11 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/7f88840697e1bdf4.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/2927dec20f3a3fdb.svg" alt="Upstream PRs"> <img src="badges/1bb96e803c0e60a6.svg" alt="Merged"> <img src="badges/7498f6606fa5e887.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/ca71816f6bb3afc5.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ceff9ff9aeac8ec6.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/2927dec20f3a3fdb.svg" alt="Upstream PRs"> <img src="badges/1bb96e803c0e60a6.svg" alt="Merged"> <img src="badges/8519469209df7a19.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/ca71816f6bb3afc5.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
-42 pull requests merged across 18 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
+41 pull requests merged across 18 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
 
 | Repository | Pull request | Merged | Approved by |
 |---|---|---|---|
@@ -86,7 +86,6 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) <sub>SIG subproject</sub> | [fix(go-sdk): apply RequestTimeout to Run on sandboxd](https://github.com/kubernetes-sigs/agent-sandbox/pull/2221) | 2026-11-08 | [@aditya-shantanu](https://github.com/aditya-shantanu) |
 | [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) <sub>SIG subproject</sub> | [fix(sandboxd): delete a symlink itself, not its target](https://github.com/kubernetes-sigs/agent-sandbox/pull/2218) | 2026-11-08 | [@aditya-shantanu](https://github.com/aditya-shantanu) |
 | [kubernetes-sigs/kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) <sub>SIG subproject</sub> | [🐛 (API): keep the target's line endings in UncommentCode and CommentCode](https://github.com/kubernetes-sigs/kubebuilder/pull/6160) | 2026-11-07 |  |
-| [kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset) <sub>SIG subproject</sub> | [helm: default the ServiceMonitor client cert to the release's metrics secret](https://github.com/kubernetes-sigs/jobset/pull/1389) | 2026-11-07 | [@kannon92](https://github.com/kannon92) |
 | [kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset) <sub>SIG subproject</sub> | [Reject a ReplicatedJob that depends on itself](https://github.com/kubernetes-sigs/jobset/pull/1392) | 2026-11-06 | [@kannon92](https://github.com/kannon92) |
 | [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) <sub>SIG subproject</sub> | [fix(sandbox-router): keep the request body open across dial retries](https://github.com/kubernetes-sigs/agent-sandbox/pull/2202) | 2026-11-06 | [@aditya-shantanu](https://github.com/aditya-shantanu) |
 | [kubernetes-sigs/gateway-api-inference-extension](https://github.com/kubernetes-sigs/gateway-api-inference-extension) <sub>SIG subproject</sub> | [fix(lwepp): respond with 503 when no endpoint is eligible](https://github.com/kubernetes-sigs/gateway-api-inference-extension/pull/3084) | 2026-11-06 | [@nicolexin](https://github.com/nicolexin) |
@@ -160,6 +159,8 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| [remsky/Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) | [fix(normalizer): read money with the minus sign after the currency symbol](https://github.com/remsky/Kokoro-FastAPI/pull/610) | 2026-12-24 | [@remsky](https://github.com/remsky) |  |
+| <img src="badges/05cf55303ab581f8.svg" alt="Carvel ecosystem: not the main Carvel repository" title="Carvel ecosystem: not the main Carvel repository"><br>[carvel-dev/kapp](https://github.com/carvel-dev/kapp) | [Fix panic in copy rebase rule when source array is shorter](https://github.com/carvel-dev/kapp/pull/1158) | 2026-12-24 | [@joaopapereira](https://github.com/joaopapereira) |  |
 | [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) | [fix(providers): keep kubernetesIngressNGINX integer options when set to 0](https://github.com/traefik/traefik-helm-chart/pull/2191) | 2026-12-24 | [@traefiker](https://github.com/traefiker) | 🙏 [@darkweaver87](https://github.com/traefik/traefik-helm-chart/pull/2191#pullrequestreview-6494140236): <i>"Thanks for the fix and the clear description!"</i> |
 | [sergelogvinov/proxmox-csi-plugin](https://github.com/sergelogvinov/proxmox-csi-plugin) | [fix: skip fstrim in NodeUnstageVolume when staging path is not mounted](https://github.com/sergelogvinov/proxmox-csi-plugin/pull/729) | 2026-12-24 | bot | 🙏 [@sergelogvinov](https://github.com/sergelogvinov/proxmox-csi-plugin/pull/729#issuecomment-8024472059): <i>"Thank you"</i> |
 | [terraform-linters/tflint-ruleset-aws](https://github.com/terraform-linters/tflint-ruleset-aws) | [Check aws_iam_policy_document data sources in gov_friendly_arns](https://github.com/terraform-linters/tflint-ruleset-aws/pull/1215) | 2026-12-24 | [@bendrucker](https://github.com/bendrucker) |  |
@@ -173,8 +174,6 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) | [fix(hpa): keep minReplicas when set to 0](https://github.com/traefik/traefik-helm-chart/pull/2186) | 2026-12-23 | [@traefiker](https://github.com/traefiker) | 🙏 [@darkweaver87](https://github.com/traefik/traefik-helm-chart/pull/2186#pullrequestreview-6477541870): <i>"LGTM, thanks!"</i> |
 | [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [fix: case-insensitively vm name](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/354) | 2026-12-23 | bot | 🙏 [@sergelogvinov](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/354#issuecomment-7983607850): <i>"Thank you!"</i> |
 | [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [fix: honor exclusions in external_ip_cidrs](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/353) | 2026-12-23 | bot |  |
-| [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [fix: reject unknown provider types in the cloud config](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/355) | 2026-12-23 | bot |  |
-| [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [fix: skip ipv4 link-local addresses from the qemu agent](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/352) | 2026-12-23 | bot |  |
 
 [All 574 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
@@ -185,8 +184,8 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 - Official CNCF Graduated: 27 in 13 repos
 - Official CNCF Incubating: 4 in 4 repos
 - Official CNCF Sandbox: 16 in 8 repos
-- CNCF ecosystem: 122 in 71 repos
-- Other: 171 in 118 repos
+- CNCF ecosystem: 121 in 71 repos
+- Other: 172 in 120 repos
 
 <!--END_SECTION:activity-->
 
