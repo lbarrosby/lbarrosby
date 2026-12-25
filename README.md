@@ -43,7 +43,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ceff9ff9aeac8ec6.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/2927dec20f3a3fdb.svg" alt="Upstream PRs"> <img src="badges/1bb96e803c0e60a6.svg" alt="Merged"> <img src="badges/8519469209df7a19.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/ca71816f6bb3afc5.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ceff9ff9aeac8ec6.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/2927dec20f3a3fdb.svg" alt="Upstream PRs"> <img src="badges/c3274a75cb324ea9.svg" alt="Merged"> <img src="badges/8519469209df7a19.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/98c44d653d55356f.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -95,7 +95,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 611 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 610 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 22 merged in 9 repos</summary>
 
@@ -143,10 +143,11 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details open><summary><b>Official CNCF Sandbox projects</b> · 5 merged in 4 repos</summary>
+<details open><summary><b>Official CNCF Sandbox projects</b> · 6 merged in 5 repos</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| <img src="badges/59d61bd0a04de1ba.svg" alt="Carvel: official repository of a CNCF sandbox project" title="Carvel: official repository of a CNCF sandbox project"><br>[carvel-dev/ytt](https://github.com/carvel-dev/ytt) | [Report non-string data value keys as an error instead of panicking](https://github.com/carvel-dev/ytt/pull/1038) | 2026-12-24 | [@joaopapereira](https://github.com/joaopapereira) | 🙏 [@joaopapereira](https://github.com/carvel-dev/ytt/pull/1038#pullrequestreview-6445637447): <i>"Thanks for this."</i> |
 | <img src="badges/61be6b4cd8530da7.svg" alt="MetalLB: official repository of a CNCF sandbox project" title="MetalLB: official repository of a CNCF sandbox project"><br>[metallb/metallb](https://github.com/metallb/metallb) | [config: detect duplicate BGPPeers that only differ by name](https://github.com/metallb/metallb/pull/3182) | 2026-12-22 | [@oribon](https://github.com/oribon) | 🙏 [@oribon](https://github.com/metallb/metallb/pull/3182#issuecomment-7890703152): <i>"thanks for fixing the unit test!"</i> |
 | <img src="badges/90386bc29e4da973.svg" alt="Clusterpedia: official repository of a CNCF sandbox project" title="Clusterpedia: official repository of a CNCF sandbox project"><br>[clusterpedia-io/clusterpedia](https://github.com/clusterpedia-io/clusterpedia) | [api: fix off-by-one in quoted field name parsing](https://github.com/clusterpedia-io/clusterpedia/pull/936) | 2026-12-22 | [@Iceber](https://github.com/Iceber) | 🙏 [@Iceber](https://github.com/clusterpedia-io/clusterpedia/pull/936#pullrequestreview-6456429073): <i>"LGTM, Thanks for you contribution!"</i> |
 | <img src="badges/1544ca4e025b6e25.svg" alt="K8sGPT: official repository of a CNCF sandbox project" title="K8sGPT: official repository of a CNCF sandbox project"><br>[k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | [fix: declare the limit parameter on the MCP list-resources tool](https://github.com/k8sgpt-ai/k8sgpt/pull/1923) | 2026-11-19 | [@AlexsJones](https://github.com/AlexsJones) | 🙏 [@AlexsJones](https://github.com/k8sgpt-ai/k8sgpt/pull/1923#pullrequestreview-5810724055): <i>"Nice find, : the handler already binds limit, so this is the missing half rather than…"</i> |
@@ -155,7 +156,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 574 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 572 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
@@ -175,16 +176,16 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [fix: case-insensitively vm name](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/354) | 2026-12-23 | bot | 🙏 [@sergelogvinov](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/354#issuecomment-7983607850): <i>"Thank you!"</i> |
 | [sergelogvinov/proxmox-cloud-controller-manager](https://github.com/sergelogvinov/proxmox-cloud-controller-manager) | [fix: honor exclusions in external_ip_cidrs](https://github.com/sergelogvinov/proxmox-cloud-controller-manager/pull/353) | 2026-12-23 | bot |  |
 
-[All 574 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 572 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 340 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 341 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 27 in 13 repos
 - Official CNCF Incubating: 4 in 4 repos
-- Official CNCF Sandbox: 16 in 8 repos
-- CNCF ecosystem: 121 in 71 repos
+- Official CNCF Sandbox: 15 in 8 repos
+- CNCF ecosystem: 123 in 72 repos
 - Other: 172 in 120 repos
 
 <!--END_SECTION:activity-->
