@@ -1919,6 +1919,10 @@
   "merged_by": "yxxhero",
   "thanks": null
  },
+ "https://github.com/helmfile/helmfile/pull/3000": {
+  "merged_by": "yxxhero",
+  "thanks": null
+ },
  "https://github.com/hetznercloud/hcloud-cloud-controller-manager/pull/1411": {
   "merged_by": "lukasmetzner",
   "thanks": {
@@ -2940,6 +2944,10 @@
   }
  },
  "https://github.com/openebs/lvm-localpv/pull/528": {
+  "merged_by": "mergify[bot]",
+  "thanks": null
+ },
+ "https://github.com/openebs/lvm-localpv/pull/534": {
   "merged_by": "mergify[bot]",
   "thanks": null
  },
