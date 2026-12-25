@@ -151,6 +151,14 @@
    "url": "https://github.com/PrefectHQ/terraform-provider-prefect/pull/737#pullrequestreview-6119237911"
   }
  },
+ "https://github.com/actions/actions-runner-controller/pull/4785": {
+  "merged_by": "nikola-jokic",
+  "thanks": {
+   "login": "nikola-jokic",
+   "quote": "Thanks!",
+   "url": "https://github.com/actions/actions-runner-controller/pull/4785#pullrequestreview-6506188754"
+  }
+ },
  "https://github.com/adriannovegil/awesome-observability/pull/203": {
   "merged_by": "adriannovegil",
   "thanks": {
@@ -683,6 +691,10 @@
   "merged_by": "joaopapereira",
   "thanks": null
  },
+ "https://github.com/carvel-dev/kapp/pull/1159": {
+  "merged_by": "joaopapereira",
+  "thanks": null
+ },
  "https://github.com/carvel-dev/ytt/pull/1038": {
   "merged_by": "joaopapereira",
   "thanks": {
@@ -1046,6 +1058,10 @@
    "quote": "Nice catch, thanks",
    "url": "https://github.com/falcosecurity/falco-talon/pull/843#pullrequestreview-6478482505"
   }
+ },
+ "https://github.com/falcosecurity/falco-talon/pull/846": {
+  "merged_by": "poiana",
+  "thanks": null
  },
  "https://github.com/falcosecurity/falcoctl/pull/1131": {
   "merged_by": "poiana",
