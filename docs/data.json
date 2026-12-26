@@ -1,5 +1,21 @@
 [
 {
+"repo": "aquasecurity/tracee",
+"org": "aquasecurity",
+"title": "fix(dns): skip expired parents and children in cache queries",
+"url": "https://github.com/aquasecurity/tracee/pull/5403",
+"status": "open",
+"level": "other",
+"project": "",
+"scope": "",
+"opened": "2026-12-26",
+"merged": "",
+"merged_by": "",
+"thanks_by": "",
+"thanks": "",
+"thanks_url": ""
+},
+{
 "repo": "prometheus-community/prom-label-proxy",
 "org": "prometheus-community",
 "title": "fix: don't reject compatible matchers when the enforced regexp isn't a list",
@@ -1828,13 +1844,13 @@
 "org": "patroni",
 "title": "Use PostgreSQL 19 default for max_locks_per_transaction",
 "url": "https://github.com/patroni/patroni/pull/3874",
-"status": "open",
+"status": "merged",
 "level": "other",
 "project": "",
 "scope": "",
 "opened": "2026-12-20",
-"merged": "",
-"merged_by": "",
+"merged": "2026-12-26",
+"merged_by": "hughcapet",
 "thanks_by": "",
 "thanks": "",
 "thanks_url": ""
@@ -15182,21 +15198,5 @@
 "thanks_by": "bpg-dev",
 "thanks": "Hey 👋🏼 Thanks for this one too!",
 "thanks_url": "https://github.com/bpg/terraform-provider-proxmox/pull/3259#pullrequestreview-5816178424"
-},
-{
-"repo": "hetznercloud/hcloud-go",
-"org": "hetznercloud",
-"title": "fix(exp): escape backslashes in TXT records and keep escapes in one chunk",
-"url": "https://github.com/hetznercloud/hcloud-go/pull/963",
-"status": "open",
-"level": "other",
-"project": "",
-"scope": "",
-"opened": "2026-11-05",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
 }
 ]

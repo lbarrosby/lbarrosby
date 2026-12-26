@@ -3167,6 +3167,10 @@
    "url": "https://github.com/ovh/terraform-provider-ovh/pull/1597#pullrequestreview-5922591953"
   }
  },
+ "https://github.com/patroni/patroni/pull/3874": {
+  "merged_by": "hughcapet",
+  "thanks": null
+ },
  "https://github.com/pengovbr/mod-wssei/pull/136": {
   "merged_by": "caduvieira",
   "thanks": null
