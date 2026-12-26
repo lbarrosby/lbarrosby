@@ -1,5 +1,21 @@
 [
 {
+"repo": "aquasecurity/tfsec",
+"org": "aquasecurity",
+"title": "fix: migrate renamed rule IDs in --migrate-ignores",
+"url": "https://github.com/aquasecurity/tfsec/pull/2209",
+"status": "open",
+"level": "other",
+"project": "",
+"scope": "",
+"opened": "2026-12-26",
+"merged": "",
+"merged_by": "",
+"thanks_by": "",
+"thanks": "",
+"thanks_url": ""
+},
+{
 "repo": "kube-logging/logging-operator",
 "org": "kube-logging",
 "title": "fix(kubetool): avoid panic on long names with invalid characters",
@@ -180,16 +196,16 @@
 "org": "ansible-collections",
 "title": "snap: read full tracking channel when `snap list` shortens it",
 "url": "https://github.com/ansible-collections/community.general/pull/13661",
-"status": "open",
+"status": "merged",
 "level": "other",
 "project": "",
 "scope": "",
 "opened": "2026-12-24",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
+"merged": "2026-12-25",
+"merged_by": "felixfontein",
+"thanks_by": "felixfontein",
+"thanks": "thanks for your contribution!",
+"thanks_url": "https://github.com/ansible-collections/community.general/pull/13661#issuecomment-8079003543"
 },
 {
 "repo": "nats-io/nack",
@@ -212,13 +228,13 @@
 "org": "argoproj",
 "title": "fix: trim trailing hyphen after truncating DNS label",
 "url": "https://github.com/argoproj/argo-events/pull/4450",
-"status": "open",
+"status": "merged",
 "level": "ecosystem",
 "project": "Argo",
 "scope": "org",
 "opened": "2026-12-24",
-"merged": "",
-"merged_by": "",
+"merged": "2026-12-26",
+"merged_by": "whynowy",
 "thanks_by": "",
 "thanks": "",
 "thanks_url": ""
@@ -15182,21 +15198,5 @@
 "thanks_by": "",
 "thanks": "",
 "thanks_url": ""
-},
-{
-"repo": "aws-ia/terraform-aws-eks-blueprints-addons",
-"org": "aws-ia",
-"title": "fix: Keep nested prefixes in the Velero backup location",
-"url": "https://github.com/aws-ia/terraform-aws-eks-blueprints-addons/pull/524",
-"status": "merged",
-"level": "other",
-"project": "",
-"scope": "",
-"opened": "2026-11-05",
-"merged": "2026-11-25",
-"merged_by": "allamand",
-"thanks_by": "allamand",
-"thanks": "Thanks for the fix.",
-"thanks_url": "https://github.com/aws-ia/terraform-aws-eks-blueprints-addons/pull/524#pullrequestreview-5993560072"
 }
 ]

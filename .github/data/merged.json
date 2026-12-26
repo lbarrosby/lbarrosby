@@ -355,6 +355,14 @@
    "url": "https://github.com/ansible-collections/community.general/pull/13594#issuecomment-7856168426"
   }
  },
+ "https://github.com/ansible-collections/community.general/pull/13661": {
+  "merged_by": "felixfontein",
+  "thanks": {
+   "login": "felixfontein",
+   "quote": "thanks for your contribution!",
+   "url": "https://github.com/ansible-collections/community.general/pull/13661#issuecomment-8079003543"
+  }
+ },
  "https://github.com/ansible-collections/community.proxmox/pull/559": {
   "merged_by": "Thulium-Drake",
   "thanks": {
@@ -401,6 +409,10 @@
  },
  "https://github.com/ansible-collections/community.proxmox/pull/568": {
   "merged_by": "IamLunchbox",
+  "thanks": null
+ },
+ "https://github.com/argoproj/argo-events/pull/4450": {
+  "merged_by": "whynowy",
   "thanks": null
  },
  "https://github.com/argoproj/argo-helm/pull/4204": {
