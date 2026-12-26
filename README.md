@@ -43,7 +43,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ceff9ff9aeac8ec6.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/26803fdd258c3802.svg" alt="Upstream PRs"> <img src="badges/4d21ae17d430d1a8.svg" alt="Merged"> <img src="badges/8519469209df7a19.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/9dc342bd7b3b0d42.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ceff9ff9aeac8ec6.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/26803fdd258c3802.svg" alt="Upstream PRs"> <img src="badges/1bb96e803c0e60a6.svg" alt="Merged"> <img src="badges/8519469209df7a19.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/41e44d91642aece4.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -95,7 +95,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 613 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 611 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 22 merged in 9 repos</summary>
 
@@ -156,7 +156,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 575 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 573 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
@@ -176,17 +176,17 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [grpc-ecosystem/go-grpc-middleware](https://github.com/grpc-ecosystem/go-grpc-middleware) | [backoffutils: clamp JitterUp at MaxInt64 instead of wrapping negative](https://github.com/grpc-ecosystem/go-grpc-middleware/pull/859) | 2026-12-24 | [@johanbrandhorst](https://github.com/johanbrandhorst) |  |
 | [databus23/helm-diff](https://github.com/databus23/helm-diff) | [fix: only strip empty labels/annotations inside the metadata block](https://github.com/databus23/helm-diff/pull/1142) | 2026-12-24 | [@yxxhero](https://github.com/yxxhero) |  |
 
-[All 575 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 573 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 337 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 339 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 28 in 14 repos
 - Official CNCF Incubating: 4 in 4 repos
 - Official CNCF Sandbox: 16 in 9 repos
-- CNCF ecosystem: 120 in 71 repos
-- Other: 169 in 117 repos
+- CNCF ecosystem: 123 in 72 repos
+- Other: 168 in 116 repos
 
 <!--END_SECTION:activity-->
 
