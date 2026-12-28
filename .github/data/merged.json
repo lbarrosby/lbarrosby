@@ -1063,6 +1063,10 @@
    "url": "https://github.com/exoscale/terraform-provider-exoscale/pull/642#pullrequestreview-6276408471"
   }
  },
+ "https://github.com/falcosecurity/falco-talon/pull/842": {
+  "merged_by": "poiana",
+  "thanks": null
+ },
  "https://github.com/falcosecurity/falco-talon/pull/843": {
   "merged_by": "poiana",
   "thanks": {
