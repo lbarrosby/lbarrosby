@@ -363,6 +363,14 @@
    "url": "https://github.com/ansible-collections/community.general/pull/13661#issuecomment-8079003543"
   }
  },
+ "https://github.com/ansible-collections/community.grafana/pull/459": {
+  "merged_by": "mikemorency",
+  "thanks": {
+   "login": "mikemorency",
+   "quote": "hi Thanks for the submission.",
+   "url": "https://github.com/ansible-collections/community.grafana/pull/459#issuecomment-7630224088"
+  }
+ },
  "https://github.com/ansible-collections/community.proxmox/pull/559": {
   "merged_by": "Thulium-Drake",
   "thanks": {

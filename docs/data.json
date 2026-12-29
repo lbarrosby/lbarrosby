@@ -13476,16 +13476,16 @@
 "org": "ansible-collections",
 "title": "fix(grafana_contact_point): ignore provenance when checking for changes",
 "url": "https://github.com/ansible-collections/community.grafana/pull/459",
-"status": "open",
+"status": "merged",
 "level": "other",
 "project": "",
 "scope": "",
 "opened": "2026-11-05",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
+"merged": "2026-12-29",
+"merged_by": "mikemorency",
+"thanks_by": "mikemorency",
+"thanks": "hi Thanks for the submission.",
+"thanks_url": "https://github.com/ansible-collections/community.grafana/pull/459#issuecomment-7630224088"
 },
 {
 "repo": "wal-g/wal-g",
