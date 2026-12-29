@@ -43,7 +43,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ceff9ff9aeac8ec6.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/26803fdd258c3802.svg" alt="Upstream PRs"> <img src="badges/4d21ae17d430d1a8.svg" alt="Merged"> <img src="badges/8519469209df7a19.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/41e44d91642aece4.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ceff9ff9aeac8ec6.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/26803fdd258c3802.svg" alt="Upstream PRs"> <img src="badges/827477de4a7f8ce7.svg" alt="Merged"> <img src="badges/8519469209df7a19.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/41e44d91642aece4.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -95,7 +95,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 613 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 616 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 22 merged in 9 repos</summary>
 
@@ -156,10 +156,13 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 575 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 578 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| <img src="badges/538cd57f124b2e61.svg" alt="OpenEBS ecosystem: not the main OpenEBS repository" title="OpenEBS ecosystem: not the main OpenEBS repository"><br>[openebs/lvm-localpv](https://github.com/openebs/lvm-localpv) | [fix(block): do not panic when the block target file cannot be created](https://github.com/openebs/lvm-localpv/pull/535) | 2026-12-28 | bot |  |
+| [stakater/Reloader](https://github.com/stakater/Reloader) | [fix(workload): keep the manual selector when recreating a Job](https://github.com/stakater/Reloader/pull/1337) | 2026-12-28 | [@msafwankarim](https://github.com/msafwankarim) |  |
+| [remsky/Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) | [fix(normalizer): skip zero seconds and keep o'clock in times with seconds](https://github.com/remsky/Kokoro-FastAPI/pull/602) | 2026-12-28 | [@remsky](https://github.com/remsky) |  |
 | <img src="badges/ee2beb623f37a318.svg" alt="Falco ecosystem: not the main Falco repository" title="Falco ecosystem: not the main Falco repository"><br>[falcosecurity/falco-talon](https://github.com/falcosecurity/falco-talon) | [fix: keep match priority and source when a rule override omits them](https://github.com/falcosecurity/falco-talon/pull/842) | 2026-12-28 | bot |  |
 | [patroni/patroni](https://github.com/patroni/patroni) | [Use PostgreSQL 19 default for max_locks_per_transaction](https://github.com/patroni/patroni/pull/3874) | 2026-12-26 | [@hughcapet](https://github.com/hughcapet) |  |
 | <img src="badges/a6416b87f43ccb74.svg" alt="Argo ecosystem: not the main Argo repository" title="Argo ecosystem: not the main Argo repository"><br>[argoproj/argo-events](https://github.com/argoproj/argo-events) | [fix: trim trailing hyphen after truncating DNS label](https://github.com/argoproj/argo-events/pull/4450) | 2026-12-26 | [@whynowy](https://github.com/whynowy) |  |
@@ -172,21 +175,18 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | [remsky/Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) | [fix(normalizer): read money with the minus sign after the currency symbol](https://github.com/remsky/Kokoro-FastAPI/pull/610) | 2026-12-24 | [@remsky](https://github.com/remsky) |  |
 | <img src="badges/05cf55303ab581f8.svg" alt="Carvel ecosystem: not the main Carvel repository" title="Carvel ecosystem: not the main Carvel repository"><br>[carvel-dev/kapp](https://github.com/carvel-dev/kapp) | [Fix panic in copy rebase rule when source array is shorter](https://github.com/carvel-dev/kapp/pull/1158) | 2026-12-24 | [@joaopapereira](https://github.com/joaopapereira) |  |
 | [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) | [fix(providers): keep kubernetesIngressNGINX integer options when set to 0](https://github.com/traefik/traefik-helm-chart/pull/2191) | 2026-12-24 | [@traefiker](https://github.com/traefiker) | 🙏 [@darkweaver87](https://github.com/traefik/traefik-helm-chart/pull/2191#pullrequestreview-6494140236): <i>"Thanks for the fix and the clear description!"</i> |
-| [sergelogvinov/proxmox-csi-plugin](https://github.com/sergelogvinov/proxmox-csi-plugin) | [fix: skip fstrim in NodeUnstageVolume when staging path is not mounted](https://github.com/sergelogvinov/proxmox-csi-plugin/pull/729) | 2026-12-24 | bot | 🙏 [@sergelogvinov](https://github.com/sergelogvinov/proxmox-csi-plugin/pull/729#issuecomment-8024472059): <i>"Thank you"</i> |
-| [terraform-linters/tflint-ruleset-aws](https://github.com/terraform-linters/tflint-ruleset-aws) | [Check aws_iam_policy_document data sources in gov_friendly_arns](https://github.com/terraform-linters/tflint-ruleset-aws/pull/1215) | 2026-12-24 | [@bendrucker](https://github.com/bendrucker) |  |
-| <img src="badges/9de60dc7c3e0f898.svg" alt="Prometheus ecosystem: not the main Prometheus repository" title="Prometheus ecosystem: not the main Prometheus repository"><br>[prometheus-community/postgres_exporter](https://github.com/prometheus-community/postgres_exporter) | [fix(stat_progress_vacuum): read dead tuple params by server version](https://github.com/prometheus-community/postgres_exporter/pull/1452) | 2026-12-24 | [@sysadmind](https://github.com/sysadmind) | 🙏 [@megative](https://github.com/prometheus-community/postgres_exporter/pull/1452#pullrequestreview-6489242734): <i>"Thanks for the quick fix!"</i> |
 
-[All 575 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 578 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 337 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 334 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 28 in 14 repos
 - Official CNCF Incubating: 4 in 4 repos
 - Official CNCF Sandbox: 16 in 9 repos
-- CNCF ecosystem: 122 in 71 repos
-- Other: 167 in 115 repos
+- CNCF ecosystem: 121 in 70 repos
+- Other: 165 in 113 repos
 
 <!--END_SECTION:activity-->
 

@@ -2983,6 +2983,10 @@
   "merged_by": "mergify[bot]",
   "thanks": null
  },
+ "https://github.com/openebs/lvm-localpv/pull/535": {
+  "merged_by": "mergify[bot]",
+  "thanks": null
+ },
  "https://github.com/openebs/lvm-localpv/pull/536": {
   "merged_by": "mergify[bot]",
   "thanks": null
@@ -3379,6 +3383,10 @@
    "url": "https://github.com/remsky/Kokoro-FastAPI/pull/599#issuecomment-6863127815"
   }
  },
+ "https://github.com/remsky/Kokoro-FastAPI/pull/602": {
+  "merged_by": "remsky",
+  "thanks": null
+ },
  "https://github.com/remsky/Kokoro-FastAPI/pull/610": {
   "merged_by": "remsky",
   "thanks": null
@@ -3568,6 +3576,10 @@
   "thanks": null
  },
  "https://github.com/stakater/Reloader/pull/1282": {
+  "merged_by": "msafwankarim",
+  "thanks": null
+ },
+ "https://github.com/stakater/Reloader/pull/1337": {
   "merged_by": "msafwankarim",
   "thanks": null
  },
