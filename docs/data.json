@@ -11552,22 +11552,6 @@
 "thanks_url": ""
 },
 {
-"repo": "newrelic/newrelic-quickstarts",
-"org": "newrelic",
-"title": "feat: add vLLM quickstart",
-"url": "https://github.com/newrelic/newrelic-quickstarts/pull/2980",
-"status": "open",
-"level": "other",
-"project": "",
-"scope": "",
-"opened": "2026-11-07",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
-},
-{
 "repo": "xorbitsai/inference",
 "org": "xorbitsai",
 "title": "fix(image): apply default_generate_config to inpainting",
