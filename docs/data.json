@@ -1732,16 +1732,16 @@
 "org": "kubernetes-sigs",
 "title": "frontend: project: Keep long names that truncate on a dash",
 "url": "https://github.com/kubernetes-sigs/headlamp/pull/9737",
-"status": "open",
+"status": "merged",
 "level": "sandbox",
 "project": "Headlamp",
 "scope": "core",
 "opened": "2026-12-20",
-"merged": "",
-"merged_by": "",
-"thanks_by": "",
-"thanks": "",
-"thanks_url": ""
+"merged": "2026-12-30",
+"merged_by": "illume",
+"thanks_by": "illume",
+"thanks": "🎉 thanks!",
+"thanks_url": "https://github.com/kubernetes-sigs/headlamp/pull/9737#pullrequestreview-6560078681"
 },
 {
 "repo": "open-policy-agent/conftest",

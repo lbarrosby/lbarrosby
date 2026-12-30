@@ -43,14 +43,15 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/ceff9ff9aeac8ec6.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/389b8e6e6add7f4e.svg" alt="Upstream PRs"> <img src="badges/f877df61462082d1.svg" alt="Merged"> <img src="badges/bcb96a0c833ac8e8.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/9dc342bd7b3b0d42.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/7f88840697e1bdf4.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/389b8e6e6add7f4e.svg" alt="Upstream PRs"> <img src="badges/379fef857bba0647.svg" alt="Merged"> <img src="badges/bcb96a0c833ac8e8.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/ca71816f6bb3afc5.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
-41 pull requests merged across 18 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
+42 pull requests merged across 19 repositories of the Kubernetes project (`kubernetes` and `kubernetes-sigs`), reviewed and approved by Kubernetes maintainers.
 
 | Repository | Pull request | Merged | Approved by |
 |---|---|---|---|
+| [kubernetes-sigs/headlamp](https://github.com/kubernetes-sigs/headlamp) <sub>SIG subproject</sub> | [frontend: project: Keep long names that truncate on a dash](https://github.com/kubernetes-sigs/headlamp/pull/9737) | 2026-12-30 | [@illume](https://github.com/illume) |
 | [kubernetes-sigs/kustomize](https://github.com/kubernetes-sigs/kustomize) <sub>SIG subproject</sub> | [Make sure ResetOpenAPI() is called in tests, even if the tests failed](https://github.com/kubernetes-sigs/kustomize/pull/6354) | 2026-12-23 | [@koba1t](https://github.com/koba1t) |
 | [kubernetes-sigs/kube-network-policies](https://github.com/kubernetes-sigs/kube-network-policies) <sub>SIG subproject</sub> | [network: check TCP header length before reading it in ParsePacket](https://github.com/kubernetes-sigs/kube-network-policies/pull/462) | 2026-12-20 | [@aojea](https://github.com/aojea) |
 | [kubernetes-sigs/jobset](https://github.com/kubernetes-sigs/jobset) <sub>SIG subproject</sub> | [Keep elastic scaling within the int32 pod count limits](https://github.com/kubernetes-sigs/jobset/pull/1397) | 2026-12-20 |  |
@@ -95,7 +96,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 617 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 618 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 22 merged in 9 repos</summary>
 
@@ -143,10 +144,11 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details open><summary><b>Official CNCF Sandbox projects</b> · 6 merged in 5 repos</summary>
+<details open><summary><b>Official CNCF Sandbox projects</b> · 7 merged in 6 repos</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| <img src="badges/a68a46f27a4ecda8.svg" alt="Headlamp: official repository of a CNCF sandbox project" title="Headlamp: official repository of a CNCF sandbox project"><br>[kubernetes-sigs/headlamp](https://github.com/kubernetes-sigs/headlamp) | [frontend: project: Keep long names that truncate on a dash](https://github.com/kubernetes-sigs/headlamp/pull/9737) | 2026-12-30 | [@illume](https://github.com/illume) | 🙏 [@illume](https://github.com/kubernetes-sigs/headlamp/pull/9737#pullrequestreview-6560078681): <i>"🎉 thanks!"</i> |
 | <img src="badges/59d61bd0a04de1ba.svg" alt="Carvel: official repository of a CNCF sandbox project" title="Carvel: official repository of a CNCF sandbox project"><br>[carvel-dev/ytt](https://github.com/carvel-dev/ytt) | [Report non-string data value keys as an error instead of panicking](https://github.com/carvel-dev/ytt/pull/1038) | 2026-12-24 | [@joaopapereira](https://github.com/joaopapereira) | 🙏 [@joaopapereira](https://github.com/carvel-dev/ytt/pull/1038#pullrequestreview-6445637447): <i>"Thanks for this."</i> |
 | <img src="badges/61be6b4cd8530da7.svg" alt="MetalLB: official repository of a CNCF sandbox project" title="MetalLB: official repository of a CNCF sandbox project"><br>[metallb/metallb](https://github.com/metallb/metallb) | [config: detect duplicate BGPPeers that only differ by name](https://github.com/metallb/metallb/pull/3182) | 2026-12-22 | [@oribon](https://github.com/oribon) | 🙏 [@oribon](https://github.com/metallb/metallb/pull/3182#issuecomment-7890703152): <i>"thanks for fixing the unit test!"</i> |
 | <img src="badges/90386bc29e4da973.svg" alt="Clusterpedia: official repository of a CNCF sandbox project" title="Clusterpedia: official repository of a CNCF sandbox project"><br>[clusterpedia-io/clusterpedia](https://github.com/clusterpedia-io/clusterpedia) | [api: fix off-by-one in quoted field name parsing](https://github.com/clusterpedia-io/clusterpedia/pull/936) | 2026-12-22 | [@Iceber](https://github.com/Iceber) | 🙏 [@Iceber](https://github.com/clusterpedia-io/clusterpedia/pull/936#pullrequestreview-6456429073): <i>"LGTM, Thanks for you contribution!"</i> |
@@ -180,11 +182,11 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-**In review** · 332 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 331 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 28 in 14 repos
 - Official CNCF Incubating: 4 in 4 repos
-- Official CNCF Sandbox: 16 in 9 repos
+- Official CNCF Sandbox: 15 in 8 repos
 - CNCF ecosystem: 121 in 70 repos
 - Other: 163 in 111 repos
 

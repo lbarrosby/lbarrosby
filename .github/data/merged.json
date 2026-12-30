@@ -2547,6 +2547,14 @@
    "url": "https://github.com/kubernetes-sigs/headlamp/pull/8262#pullrequestreview-5785420953"
   }
  },
+ "https://github.com/kubernetes-sigs/headlamp/pull/9737": {
+  "merged_by": "illume",
+  "thanks": {
+   "login": "illume",
+   "quote": "🎉 thanks!",
+   "url": "https://github.com/kubernetes-sigs/headlamp/pull/9737#pullrequestreview-6560078681"
+  }
+ },
  "https://github.com/kubernetes-sigs/jobset/pull/1389": {
   "merged_by": "kubernetes-prow[bot]",
   "thanks": null
