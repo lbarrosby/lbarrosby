@@ -2499,6 +2499,14 @@
   "merged_by": "kubernetes-prow[bot]",
   "thanks": null
  },
+ "https://github.com/kubernetes-sigs/e2e-framework/pull/603": {
+  "merged_by": "kubernetes-prow[bot]",
+  "thanks": {
+   "login": "vladimirvivien",
+   "quote": "Thanks so much for catching this and adding unit tests for klient/k8s/watcher, — the…",
+   "url": "https://github.com/kubernetes-sigs/e2e-framework/pull/603#issuecomment-7219581357"
+  }
+ },
  "https://github.com/kubernetes-sigs/e2e-framework/pull/605": {
   "merged_by": "kubernetes-prow[bot]",
   "thanks": {
@@ -2510,6 +2518,14 @@
  "https://github.com/kubernetes-sigs/e2e-framework/pull/607": {
   "merged_by": "kubernetes-prow[bot]",
   "thanks": null
+ },
+ "https://github.com/kubernetes-sigs/e2e-framework/pull/628": {
+  "merged_by": "kubernetes-prow[bot]",
+  "thanks": {
+   "login": "vladimirvivien",
+   "quote": "Thanks for catching this and adding a clean fix and test!",
+   "url": "https://github.com/kubernetes-sigs/e2e-framework/pull/628#issuecomment-8228433102"
+  }
  },
  "https://github.com/kubernetes-sigs/external-dns/pull/6929": {
   "merged_by": "kubernetes-prow[bot]",
