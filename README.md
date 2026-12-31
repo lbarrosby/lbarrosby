@@ -43,7 +43,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 
 <!--START_SECTION:activity-->
-<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/022246a52b563cbb.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/389b8e6e6add7f4e.svg" alt="Upstream PRs"> <img src="badges/b2d333fb54e9acf0.svg" alt="Merged"> <img src="badges/bcb96a0c833ac8e8.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/d91f1a26d3795b89.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
+<a href="https://github.com/search?q=author%3Albarrosby+is%3Apr+is%3Amerged+org%3Akubernetes+org%3Akubernetes-sigs&type=pullrequests"><img src="badges/022246a52b563cbb.svg" alt="Merged in the Kubernetes project"></a><br><img src="badges/389b8e6e6add7f4e.svg" alt="Upstream PRs"> <img src="badges/ab6684a441b7796c.svg" alt="Merged"> <img src="badges/bcb96a0c833ac8e8.svg" alt="Projects"> <img src="badges/cfaa1ba8189be209.svg" alt="Merged in repositories the CNCF lists for graduated projects"> <a href="https://lbarrosby.github.io/lbarrosby/"><img src="badges/6d7d221d62de220b.svg" alt="Filter and search all PRs"></a> <img src="badges/8a82b7fa3ca7db81.svg" alt="Thanked by maintainers"> <a href="https://github.com/kubernetes/kubernetes/pulls?q=is%3Apr+author%3Albarrosby+is%3Amerged"><img src="badges/1bc2c1974ffcd2a1.svg" alt="Merged in kubernetes/kubernetes"></a>
 
 ### <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" width="26" height="26" align="top" alt="Kubernetes"> Kubernetes
 
@@ -98,7 +98,7 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 ---
 
-**Merged** · official CNCF project repositories first · [see all 620 with filters](https://lbarrosby.github.io/lbarrosby/)
+**Merged** · official CNCF project repositories first · [see all 622 with filters](https://lbarrosby.github.io/lbarrosby/)
 
 <details open><summary><b>Official CNCF Graduated projects</b> · 22 merged in 9 repos</summary>
 
@@ -160,10 +160,12 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 
 </details>
 
-<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 581 (ecosystem, Terraform providers, Helm charts, tools)</summary>
+<details><summary><b>Latest merges elsewhere</b> · 15 most recent of 583 (ecosystem, Terraform providers, Helm charts, tools)</summary>
 
 | Project | Pull request | Merged | Merged by | Kind words |
 |---|---|---|---|---|
+| [open-webui/helm-charts](https://github.com/open-webui/helm-charts) | [fix(terminals): match operator labels in default terminalPodSelector](https://github.com/open-webui/helm-charts/pull/459) | 2026-12-31 | [@james-westbrook](https://github.com/james-westbrook) |  |
+| <img src="badges/ee2beb623f37a318.svg" alt="Falco ecosystem: not the main Falco repository" title="Falco ecosystem: not the main Falco repository"><br>[falcosecurity/falcoctl](https://github.com/falcosecurity/falcoctl) | [fix(pkg/index): return an error on empty index entries instead of panicking](https://github.com/falcosecurity/falcoctl/pull/1186) | 2026-12-31 | bot | 🙏 [@alacuku](https://github.com/falcosecurity/falcoctl/pull/1186#pullrequestreview-6568396707): <i>"Thanks!"</i> |
 | <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/e2e-framework](https://github.com/kubernetes-sigs/e2e-framework) | [flags: read values of flags registered before ParseArgs](https://github.com/kubernetes-sigs/e2e-framework/pull/628) | 2026-12-30 | bot | 🙏 [@vladimirvivien](https://github.com/kubernetes-sigs/e2e-framework/pull/628#issuecomment-8228433102): <i>"Thanks for catching this and adding a clean fix and test!"</i> |
 | <img src="badges/54d60e1bd200caf0.svg" alt="Kubernetes SIG subproject: not the main Kubernetes repository" title="Kubernetes SIG subproject: not the main Kubernetes repository"><br>[kubernetes-sigs/e2e-framework](https://github.com/kubernetes-sigs/e2e-framework) | [watcher: stop the event loop when the watch ends](https://github.com/kubernetes-sigs/e2e-framework/pull/603) | 2026-12-30 | bot | 🙏 [@vladimirvivien](https://github.com/kubernetes-sigs/e2e-framework/pull/603#issuecomment-7219581357): <i>"Thanks so much for catching this and adding unit tests for klient/k8s/watcher, — the…"</i> |
 | [ansible-collections/community.grafana](https://github.com/ansible-collections/community.grafana) | [fix(grafana_contact_point): ignore provenance when checking for changes](https://github.com/ansible-collections/community.grafana/pull/459) | 2026-12-29 | [@mikemorency](https://github.com/mikemorency) | 🙏 [@mikemorency](https://github.com/ansible-collections/community.grafana/pull/459#issuecomment-7630224088): <i>"hi Thanks for the submission."</i> |
@@ -177,20 +179,18 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 | <img src="badges/05cf55303ab581f8.svg" alt="Carvel ecosystem: not the main Carvel repository" title="Carvel ecosystem: not the main Carvel repository"><br>[carvel-dev/kapp](https://github.com/carvel-dev/kapp) | [Update versioned explicit refs when no template rule matches](https://github.com/carvel-dev/kapp/pull/1159) | 2026-12-25 | [@joaopapereira](https://github.com/joaopapereira) |  |
 | <img src="badges/ee2beb623f37a318.svg" alt="Falco ecosystem: not the main Falco repository" title="Falco ecosystem: not the main Falco repository"><br>[falcosecurity/falco-talon](https://github.com/falcosecurity/falco-talon) | [fix(rules): do not nest list parameters added by an action override](https://github.com/falcosecurity/falco-talon/pull/846) | 2026-12-25 | bot |  |
 | [actions/actions-runner-controller](https://github.com/actions/actions-runner-controller) | [Parse job_workflow_ref refs that contain @](https://github.com/actions/actions-runner-controller/pull/4785) | 2026-12-25 | [@nikola-jokic](https://github.com/nikola-jokic) | 🙏 [@nikola-jokic](https://github.com/actions/actions-runner-controller/pull/4785#pullrequestreview-6506188754): <i>"Thanks!"</i> |
-| <img src="badges/538cd57f124b2e61.svg" alt="OpenEBS ecosystem: not the main OpenEBS repository" title="OpenEBS ecosystem: not the main OpenEBS repository"><br>[openebs/lvm-localpv](https://github.com/openebs/lvm-localpv) | [fix(chart): render lvmNode and lvmController labels](https://github.com/openebs/lvm-localpv/pull/534) | 2026-12-25 | bot |  |
-| [helmfile/helmfile](https://github.com/helmfile/helmfile) | [fix: return an error instead of panicking on an empty --state-values-set key](https://github.com/helmfile/helmfile/pull/3000) | 2026-12-25 | [@yxxhero](https://github.com/yxxhero) |  |
 
-[All 581 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
+[All 583 of them, with filters](https://lbarrosby.github.io/lbarrosby/)
 
 </details>
 
-**In review** · 329 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
+**In review** · 327 open pull requests · [browse and filter](https://lbarrosby.github.io/lbarrosby/)
 
 - Official CNCF Graduated: 28 in 14 repos
 - Official CNCF Incubating: 4 in 4 repos
 - Official CNCF Sandbox: 15 in 8 repos
-- CNCF ecosystem: 119 in 69 repos
-- Other: 163 in 111 repos
+- CNCF ecosystem: 118 in 68 repos
+- Other: 162 in 110 repos
 
 <!--END_SECTION:activity-->
 

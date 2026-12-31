@@ -1091,6 +1091,14 @@
   "merged_by": "poiana",
   "thanks": null
  },
+ "https://github.com/falcosecurity/falcoctl/pull/1186": {
+  "merged_by": "poiana",
+  "thanks": {
+   "login": "alacuku",
+   "quote": "Thanks!",
+   "url": "https://github.com/falcosecurity/falcoctl/pull/1186#pullrequestreview-6568396707"
+  }
+ },
  "https://github.com/falcosecurity/falcosidekick/pull/1478": {
   "merged_by": "poiana",
   "thanks": null
@@ -2982,6 +2990,10 @@
    "quote": "Thank you!",
    "url": "https://github.com/open-policy-agent/java-opa-sdk/pull/269#pullrequestreview-5922992866"
   }
+ },
+ "https://github.com/open-webui/helm-charts/pull/459": {
+  "merged_by": "james-westbrook",
+  "thanks": null
  },
  "https://github.com/openbq-org/OpenBB/pull/7818": {
   "merged_by": "dlee-bq",
