@@ -189,8 +189,8 @@ Books *Kubernetes do Zero* (648 pages, CKA, CKAD and CKS) and *Terraform do Zero
 - Official CNCF Graduated: 28 in 14 repos
 - Official CNCF Incubating: 4 in 4 repos
 - Official CNCF Sandbox: 15 in 8 repos
-- CNCF ecosystem: 118 in 68 repos
-- Other: 162 in 110 repos
+- CNCF ecosystem: 117 in 67 repos
+- Other: 163 in 111 repos
 
 <!--END_SECTION:activity-->
 
